@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05 02:41:12",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 5,
+  "news": [
+    {
+      "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
+      "link": "https://www.ithome.com/1/037/316.htm",
+      "summary": "IT之家 12 月 5 日消息，英伟达 CEO 黄仁勋当地时间 12 月 3 日出席美国参议院银行委员会听证会时，证实黄乐（Alice Huang）曾在两人婚外关系结束后向英伟达寻求工作机会。 黄仁勋表示，黄乐提出与其团队会面、介绍自己的想法，黄仁勋将其提议转交公司团队，但团队评估后最终决定不予录用。 据 CBS News 报道，共和党参议员戴夫 · 麦考...",
+      "publishedRaw": "Fri, 04 Dec 2026 16:26:04 GMT",
+      "date": "2026-12-05",
+      "source": "IT之家 RSS"
+    },
+    {
+      "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
+      "link": "https://www.ithome.com/1/037/315.htm",
+      "summary": "IT之家 12 月 5 日消息，拉瑞安工作室正在为新作《神界》（Divinity）打造更加开放、复杂的世界交互系统。 拉瑞安创始人兼 CEO 斯温 · 文克（Swen Vincke）表示，相比此前的《博德之门 3》，《神界》的世界设计将更加自由，玩家的行动甚至可能改变整个游戏世界。 在 PC Gamer 举办的 PC Gaming Show：Most Wa...",
+      "publishedRaw": "Fri, 04 Dec 2026 16:02:40 GMT",
+      "date": "2026-12-05",
+      "source": "IT之家 RSS"
+    },
+    {
+      "title": "国内航线燃油附加费今日起调整：800 公里以上涨 10 元，800 公里及以下不变",
+      "link": "https://www.ithome.com/1/037/314.htm",
+      "summary": "IT之家 12 月 5 日消息，自 2026 年 12 月 5 日起，国内航线旅客运输燃油附加费征收标准调整。 对于出票日期自 2026 年 12 月 5 日零时起的国内客票： 800 公里（含）以下航线，每位旅客燃油附加征收标准调整为 80 元，保持不变 800 公里以上航线，每位旅客燃油附加征收标准调整为 150 元，上涨 10 元 婴儿旅客免收燃油附...",
+      "publishedRaw": "Fri, 04 Dec 2026 16:01:07 GMT",
+      "date": "2026-12-05",
+      "source": "IT之家 RSS"
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "link": "https://an.dywa.ng/ecc.html",
+      "summary": "342 points · 222 comments",
+      "publishedRaw": "2026-12-04T16:00:11Z",
+      "date": "2026-12-05",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "link": "https://github.com/weavon/weavon",
+      "summary": "77 points · 24 comments",
+      "publishedRaw": "2026-12-04T16:03:19Z",
+      "date": "2026-12-05",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "summary": "72 points · 22 comments",
+      "publishedRaw": "2026-12-04T16:47:29Z",
+      "date": "2026-12-05",
+      "source": "Hacker News"
+    },
+    {
+      "title": "美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%",
+      "link": "https://www.ithome.com/1/037/313.htm",
+      "summary": "IT之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。 IT之家注意到，英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。 美联...",
+      "publishedRaw": "Fri, 04 Dec 2026 15:59:25 GMT",
+      "date": "2026-12-04",
+      "source": "IT之家 RSS"
+    },
+    {
+      "title": "英伟达美股跌超 9%，公司预计将推迟提交季度财报 10-Q 文件",
+      "link": "https://www.ithome.com/1/037/312.htm",
+      "summary": "IT之家 12 月 4 日消息，英伟达美股股价 12 月 4 日大幅下跌，截至IT之家发稿跌幅超过 9%。 大部分财经媒体认为，此次市场抛售与英伟达公司可能推迟向美国证券交易委员会（SEC）提交季度财务报告 10-Q 文件的消息有关。 Semafor 记者 Rohan Goswami 今日在 X 上发文称，英伟达预计将推迟提交季度 10-Q 文件。路透社称...",
+      "publishedRaw": "Fri, 04 Dec 2026 15:54:51 GMT",
+      "date": "2026-12-04",
+      "source": "IT之家 RSS"
+    },
+    {
+      "title": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
+      "link": "https://www.ithome.com/1/037/311.htm",
+      "summary": "IT之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊天、陪伴和分享情绪的角色。 经过十多年对硅胶和塑料躯体的打磨，中国工厂正在为人偶加入 AI、仿生和传感器技术，推动产品向“陪伴机器人”方向演进。 其中部分基础款产品通常内置语音模块，可进行 AI 聊天，但对...",
+      "publishedRaw": "Fri, 04 Dec 2026 15:37:55 GMT",
+      "date": "2026-12-04",
+      "source": "IT之家 RSS"
+    },
+    {
+      "title": "2027 款东风本田英仕派内饰官图公布，12 月 6 日正式上市",
+      "link": "https://www.ithome.com/1/037/310.htm",
+      "summary": "IT之家 12 月 4 日消息，东风本田今日公布 2027 款英仕派内饰官图，将于 12 月 6 日 17:00-18:00 正式上市。 从本次公布的内饰官图来看，可以看到座椅更具包裹性，座椅舒适度上预计有大幅提升。此外在车顶还看到了分段式的全景天窗。此外，新车前排预计将搭载大尺寸液晶屏，在智能化上也将同步提升。 作为年度改款，2027 款英仕派在外观上不...",
+      "publishedRaw": "Fri, 04 Dec 2026 15:12:48 GMT",
+      "date": "2026-12-04",
+      "source": "IT之家 RSS"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "339,334",
+      "starsToday": "743",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Shell 项目，主要方向：命令行与开发者工具。"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": "90,962",
+      "starsToday": "47",
+      "source": "GitHub Trending",
+      "chineseMeaning": "C++ 项目，可理解为：围绕“Bitcoin Core integration/staging tree”的开源项目。"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": "17,003",
+      "starsToday": "222",
+      "source": "GitHub Trending",
+      "chineseMeaning": "TypeScript 项目，主要方向：网页 / 前端体验。"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": "20,317",
+      "starsToday": "291",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，用途需要打开仓库进一步查看。"
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "",
+      "stars": "21,264",
+      "starsToday": "58",
+      "source": "GitHub Trending",
+      "chineseMeaning": "开源项目，可理解为：围绕“🎓 Um caminho para a educação autodidata em Ciência d...”的开源项目。"
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "@poteto @mattyp https://t.co/iV39khWbJy",
+      "summary": "@poteto @mattyp https://t.co/iV39khWbJy",
+      "author": "",
+      "link": "https://x.com/swyx/status/2128728823843958893",
+      "publishedRaw": "2026-12-04T05:51:16.000Z",
+      "date": "2026-12-04",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s bot in Slac...",
+      "summary": "🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR. We got La...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2128724609763877013",
+      "publishedRaw": "2026-12-04T05:34:31.000Z",
+      "date": "2026-12-04",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers...",
+      "summary": "not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers and researchers for covering 1) startups, 2) enterprise, an...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2128659841426325550",
+      "publishedRaw": "2026-12-04T01:17:09.000Z",
+      "date": "2026-12-04",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Actually, make it $1M. See you there. https://t.co/wl6cKHPpD4",
+      "summary": "Actually, make it $1M. See you there. https://t.co/wl6cKHPpD4",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2128718792188703039",
+      "publishedRaw": "2026-12-04T05:11:24.000Z",
+      "date": "2026-12-04",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "My dot just confirmed that the reset is done",
+      "summary": "My dot just confirmed that the reset is done",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2128395632465576043",
+      "publishedRaw": "2026-12-03T07:47:17.000Z",
+      "date": "2026-12-03",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "年轻人的第一套房交作业！",
+      "summary": "前情提要 https://www.v2ex.com/t/1205734 序 小弟的第一套房历时五个月终于收尾了，接下来和 v 站的大佬做出一些分享。目前从七月份交房开始装修，主体是一套 110m²的精装房，我个人的想法是不要精装房的灰地砖和墙纸，还有砸掉飘窗，其他基本保留的精装...",
+      "link": "https://www.v2ex.com/t/1262135",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-04T05:02:10.000Z",
+      "date": "2026-12-04",
+      "points": 0,
+      "comments": 188,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "曾经的朋友都渐行渐远了",
+      "summary": "让我觉得算得上朋友的就三个阶段 高中的几个好哥们 大学时期同宿舍的舍友 第一段工作经历中遇到的一个难得的 1 个朋友 高中的哥们 我们一共四个，都是几年难得见上一次，偶尔其中 1 个哥们能一起聚聚，但是共同话题也很少，都是聊些老婆孩子的事儿，但是从心里还是认可，算得上是根系朋友...",
+      "link": "https://www.v2ex.com/t/1262118",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-04T04:00:04.000Z",
+      "date": "2026-12-04",
+      "points": 0,
+      "comments": 60,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "假如公司要求程序员签团播协议，每天直播写代码 8 小时，合法吗",
+      "summary": "如题，程序员签团播协议，每天直播写代码 8 小时，然后有个摄像头对着员工和屏幕，如果直播干和写代码无关的事情或者长时间没在工位上直播，直播间人气值会掉，超管还会对直播间进行警告，直播收益(工资)是和直播间人气值成正比挂钩的。 然后离职不仅没有赔偿，还需要赔偿公司 30w 的高额...",
+      "link": "https://www.v2ex.com/t/1262138",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2026-12-04T05:27:34.000Z",
+      "date": "2026-12-04",
+      "points": 0,
+      "comments": 50,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 85
+    },
+    {
+      "title": "Ask HN: How to present my work (Internet and Software) to 3rd graders?",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=50754434",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-04T00:11:23Z",
+      "date": "2026-12-04",
+      "points": 7,
+      "comments": 0,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 76
+    },
+    {
+      "title": "Looking for new people for fun tg.sara26kp",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=50757801",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-04T08:02:13Z",
+      "date": "2026-12-04",
+      "points": 1,
+      "comments": 0,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 65
+    }
+  ],
+  "sourceWarnings": [],
+  "markdown": "# 科技日报 · 2026-12-05\n\n生成时间：2026-12-05 02:41:12（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用](https://www.ithome.com/1/037/316.htm)\n\n- 来源：IT之家 RSS · 2026-12-05\n- 摘要：IT之家 12 月 5 日消息，英伟达 CEO 黄仁勋当地时间 12 月 3 日出席美国参议院银行委员会听证会时，证实黄乐（Alice Huang）曾在两人婚外关系结束后向英伟达寻求工作机会。 黄仁勋表示，黄乐提出与其团队会面、介绍自己的想法，黄仁勋将其提议转交公司团队，但团队评估后最终决定不予录用。 据 CBS News 报道，共和党参议员戴夫 · 麦考...\n\n### 2. [拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏](https://www.ithome.com/1/037/315.htm)\n\n- 来源：IT之家 RSS · 2026-12-05\n- 摘要：IT之家 12 月 5 日消息，拉瑞安工作室正在为新作《神界》（Divinity）打造更加开放、复杂的世界交互系统。 拉瑞安创始人兼 CEO 斯温 · 文克（Swen Vincke）表示，相比此前的《博德之门 3》，《神界》的世界设计将更加自由，玩家的行动甚至可能改变整个游戏世界。 在 PC Gamer 举办的 PC Gaming Show：Most Wa...\n\n### 3. [国内航线燃油附加费今日起调整：800 公里以上涨 10 元，800 公里及以下不变](https://www.ithome.com/1/037/314.htm)\n\n- 来源：IT之家 RSS · 2026-12-05\n- 摘要：IT之家 12 月 5 日消息，自 2026 年 12 月 5 日起，国内航线旅客运输燃油附加费征收标准调整。 对于出票日期自 2026 年 12 月 5 日零时起的国内客票： 800 公里（含）以下航线，每位旅客燃油附加征收标准调整为 80 元，保持不变 800 公里以上航线，每位旅客燃油附加征收标准调整为 150 元，上涨 10 元 婴儿旅客免收燃油附...\n\n### 4. [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)\n\n- 来源：Hacker News · 2026-12-05\n- 摘要：342 points · 222 comments\n\n### 5. [Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://github.com/weavon/weavon)\n\n- 来源：Hacker News · 2026-12-05\n- 摘要：77 points · 24 comments\n\n### 6. [I pen plotted secp256k1 (Bitcoin's elliptic curve)](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve)\n\n- 来源：Hacker News · 2026-12-05\n- 摘要：72 points · 22 comments\n\n### 7. [美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%](https://www.ithome.com/1/037/313.htm)\n\n- 来源：IT之家 RSS · 2026-12-04\n- 摘要：IT之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。 IT之家注意到，英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。 美联...\n\n### 8. [英伟达美股跌超 9%，公司预计将推迟提交季度财报 10-Q 文件](https://www.ithome.com/1/037/312.htm)\n\n- 来源：IT之家 RSS · 2026-12-04\n- 摘要：IT之家 12 月 4 日消息，英伟达美股股价 12 月 4 日大幅下跌，截至IT之家发稿跌幅超过 9%。 大部分财经媒体认为，此次市场抛售与英伟达公司可能推迟向美国证券交易委员会（SEC）提交季度财务报告 10-Q 文件的消息有关。 Semafor 记者 Rohan Goswami 今日在 X 上发文称，英伟达预计将推迟提交季度 10-Q 文件。路透社称...\n\n### 9. [AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场](https://www.ithome.com/1/037/311.htm)\n\n- 来源：IT之家 RSS · 2026-12-04\n- 摘要：IT之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊天、陪伴和分享情绪的角色。 经过十多年对硅胶和塑料躯体的打磨，中国工厂正在为人偶加入 AI、仿生和传感器技术，推动产品向“陪伴机器人”方向演进。 其中部分基础款产品通常内置语音模块，可进行 AI 聊天，但对...\n\n### 10. [2027 款东风本田英仕派内饰官图公布，12 月 6 日正式上市](https://www.ithome.com/1/037/310.htm)\n\n- 来源：IT之家 RSS · 2026-12-04\n- 摘要：IT之家 12 月 4 日消息，东风本田今日公布 2027 款英仕派内饰官图，将于 12 月 6 日 17:00-18:00 正式上市。 从本次公布的内饰官图来看，可以看到座椅更具包裹性，座椅舒适度上预计有大幅提升。此外在车顶还看到了分段式的全景天窗。此外，新车前排预计将搭载大尺寸液晶屏，在智能化上也将同步提升。 作为年度改款，2027 款英仕派在外观上不...\n\n## GitHub 热点（5 个）\n\n### 1. [mattpocock/skills](https://github.com/mattpocock/skills)\n\n- 元信息：Shell · Stars 339,334 · Today +743 · GitHub Trending\n- 中文释义：Shell 项目，主要方向：命令行与开发者工具。\n- 原文简介：Skills for Real Engineers. Straight from my .agents directory.\n\n### 2. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)\n\n- 元信息：C++ · Stars 90,962 · Today +47 · GitHub Trending\n- 中文释义：C++ 项目，可理解为：围绕“Bitcoin Core integration/staging tree”的开源项目。\n- 原文简介：Bitcoin Core integration/staging tree\n\n### 3. [thesysdev/openui](https://github.com/thesysdev/openui)\n\n- 元信息：TypeScript · Stars 17,003 · Today +222 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：网页 / 前端体验。\n- 原文简介：The Open Standard for Generative UI\n\n### 4. [andrewyng/openworker](https://github.com/andrewyng/openworker)\n\n- 元信息：Python · Stars 20,317 · Today +291 · GitHub Trending\n- 中文释义：Python 项目，用途需要打开仓库进一步查看。\n\n### 5. [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)\n\n- 元信息：Stars 21,264 · Today +58 · GitHub Trending\n- 中文释义：开源项目，可理解为：围绕“🎓 Um caminho para a educação autodidata em Ciência d...”的开源项目。\n- 原文简介：🎓 Um caminho para a educação autodidata em Ciência da Computação!\n\n## AI Builders 动态（5 条）\n\n### 1. [@poteto @mattyp https://t.co/iV39khWbJy](https://x.com/swyx/status/2128728823843958893)\n\n- 来源：follow-builders X · 2026-12-04\n- 摘要：@poteto @mattyp https://t.co/iV39khWbJy\n\n### 2. [🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s bot in Slac...](https://x.com/swyx/status/2128724609763877013)\n\n- 来源：follow-builders X · 2026-12-04\n- 摘要：🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR. We got La...\n\n### 3. [not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers...](https://x.com/swyx/status/2128659841426325550)\n\n- 来源：follow-builders X · 2026-12-04\n- 摘要：not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers and researchers for covering 1) startups, 2) enterprise, an...\n\n### 4. [Actually, make it $1M. See you there. https://t.co/wl6cKHPpD4](https://x.com/thsottiaux/status/2128718792188703039)\n\n- 来源：follow-builders X · 2026-12-04\n- 摘要：Actually, make it $1M. See you there. https://t.co/wl6cKHPpD4\n\n### 5. [My dot just confirmed that the reset is done](https://x.com/thsottiaux/status/2128395632465576043)\n\n- 来源：follow-builders X · 2026-12-03\n- 摘要：My dot just confirmed that the reset is done\n\n## 今日需求雷达（5 条）\n\n### 1. [年轻人的第一套房交作业！](https://www.v2ex.com/t/1262135)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 生活 · 2026-12-04\n- 原文摘要：前情提要 https://www.v2ex.com/t/1205734 序 小弟的第一套房历时五个月终于收尾了，接下来和 v 站的大佬做出一些分享。目前从七月份交房开始装修，主体是一套 110m²的精装房，我个人的想法是不要精装房的灰地砖和墙纸，还有砸掉飘窗，其他基本保留的精装...\n\n### 2. [曾经的朋友都渐行渐远了](https://www.v2ex.com/t/1262118)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 生活 · 2026-12-04\n- 原文摘要：让我觉得算得上朋友的就三个阶段 高中的几个好哥们 大学时期同宿舍的舍友 第一段工作经历中遇到的一个难得的 1 个朋友 高中的哥们 我们一共四个，都是几年难得见上一次，偶尔其中 1 个哥们能一起聚聚，但是共同话题也很少，都是聊些老婆孩子的事儿，但是从心里还是认可，算得上是根系朋友...\n\n### 3. [假如公司要求程序员签团播协议，每天直播写代码 8 小时，合法吗](https://www.v2ex.com/t/1262138)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 问与答 · 2026-12-04\n- 原文摘要：如题，程序员签团播协议，每天直播写代码 8 小时，然后有个摄像头对着员工和屏幕，如果直播干和写代码无关的事情或者长时间没在工位上直播，直播间人气值会掉，超管还会对直播间进行警告，直播收益(工资)是和直播间人气值成正比挂钩的。 然后离职不仅没有赔偿，还需要赔偿公司 30w 的高额...\n\n### 4. [Ask HN: How to present my work (Internet and Software) to 3rd graders?](https://news.ycombinator.com/item?id=50754434)\n\n- 需求强度：76/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-04\n\n### 5. [Looking for new people for fun tg.sara26kp](https://news.ycombinator.com/item?id=50757801)\n\n- 需求强度：65/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：Hacker News Ask HN · 2026-12-04\n"
+}
