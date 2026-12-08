@@ -1,11 +1,11 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08 18:06:16",
+  "generatedAt": "2026-12-08 18:20:05",
   "timezone": "Asia/Shanghai",
   "timezoneLabel": "北京时间 UTC+8",
   "newsCount": 10,
   "githubCount": 5,
-  "builderSignalCount": 5,
+  "builderSignalCount": 1,
   "demandSignalCount": 5,
   "sourceCounts": {
     "IT之家": 1,
@@ -45,30 +45,6 @@
         },
         {
           "source": "Wired",
-          "title": "Home Depot Promo Codes: 30% Off in December 2026",
-          "link": "https://www.wired.com/story/home-depot-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
-          "link": "https://www.wired.com/story/ulta-coupon/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "LG Promo Code: 20% Off for December 2026",
-          "link": "https://www.wired.com/story/lg-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Chewy Promo Codes: 50% Off December 2026",
-          "link": "https://www.wired.com/story/chewy-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
           "title": "Dell Coupon Codes: 20% Off for December 2026",
           "link": "https://www.wired.com/story/dell-coupon-code/",
           "reason": "title matched \\bcoupons?\\b"
@@ -89,6 +65,30 @@
           "source": "Wired",
           "title": "Peacock Promo Codes: 40% Off December 2026",
           "link": "https://www.wired.com/story/peacock-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "LG Promo Code: 20% Off for December 2026",
+          "link": "https://www.wired.com/story/lg-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+          "link": "https://www.wired.com/story/ulta-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Chewy Promo Codes: 50% Off December 2026",
+          "link": "https://www.wired.com/story/chewy-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Home Depot Promo Codes: 30% Off in December 2026",
+          "link": "https://www.wired.com/story/home-depot-promo-code/",
           "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
@@ -141,28 +141,28 @@
         },
         {
           "source": "Wired",
-          "title": "Disney Plus Discount Codes: 52% Off December 2026",
-          "link": "https://www.wired.com/story/disney-plus-discounts/",
-          "reason": "title matched \\bdiscount\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
           "title": "Surfshark Promo Codes: 87% Off | December 2026",
           "link": "https://www.wired.com/story/surfshark-coupon/",
           "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
           "source": "Wired",
-          "title": "Hoka Coupon Codes: 30% Off in December 2026",
-          "link": "https://www.wired.com/story/hoka-coupon-code/",
-          "reason": "title matched \\bcoupons?\\b"
+          "title": "Disney Plus Discount Codes: 52% Off December 2026",
+          "link": "https://www.wired.com/story/disney-plus-discounts/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "30% Off Canon Promo Codes | December 2026",
+          "link": "https://www.wired.com/story/canon-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
         }
       ]
     },
     "boilerplate": {
-      "count": 211,
+      "count": 217,
       "bySource": {
-        "IT之家": 1,
+        "IT之家": 7,
         "InfoQ 中文": 20,
         "少数派": 10,
         "爱范儿": 20,
@@ -172,9 +172,51 @@
       "items": [
         {
           "source": "IT之家",
+          "title": "盖世小鸡天启 Pro 手柄上市：赛博绿-有线 349 元、甜心彩虹-无线 449 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "小米米家咖啡杯发售：316L 不锈钢内胆 + 510mL 容量，69 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
           "title": "小米智能屏显开关 2 上架：自带彩屏、单零火兼容设计，179 元起",
           "removed": [
             "(?:扫描|长按|识别)(?:下方)?二维码[^。]*。?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "“首款第三方品牌星闪真无线耳机”漫步者 Lolli Spark 耳机上架：支持星闪 / 蓝牙双模连接，379 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "2199 → 国补后 1159 元：虎牌 TIGER 进口 IH 电磁加热土锅釜电饭煲 12.12 新低",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "酷冷至尊冰神 G360 龙影 2 代水冷散热器性能版无光版发售，659 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "联想来酷 FlowClip 耳夹式蓝牙耳机发售：12mm 双磁钛动圈、支持 AI 同传翻译，499 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
           ]
         },
         {
@@ -482,48 +524,6 @@
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "鸿蒙星光盛典把排面留给伙伴",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "用了 AI 之后，我变得不幸福了",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "这次狼真来了！马斯克话音刚落，特斯拉 FSD 正式入华，定价 64000 元",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "AI 已经能「开盒」所有人",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
         }
       ]
     }
@@ -543,7 +543,15 @@
           "title": "黑客疑借AI连续攻破三家企业 一次比一次快",
           "link": "https://www.cnbeta.com.tw/articles/tech/1589874.htm",
           "source": "cnBeta",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "score": 0.883,
+          "bigram": 0.766,
+          "keyword": 1,
+          "entity": 1,
+          "reason": "near-duplicate",
+          "topics": [
+            "security"
+          ]
         }
       ]
     },
@@ -591,7 +599,15 @@
           "title": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
           "link": "https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign",
           "source": "爱范儿",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "score": 0.383,
+          "bigram": 0.366,
+          "keyword": 0.4,
+          "entity": 0.4,
+          "reason": "keyword+entity",
+          "topics": [
+            "launch"
+          ]
         }
       ]
     },
@@ -619,7 +635,13 @@
           "title": "Kindle books are getting author commentaries",
           "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
           "source": "The Verge",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "score": 0.723,
+          "bigram": 0.646,
+          "keyword": 0.667,
+          "entity": 1,
+          "reason": "keyword+entity-strong",
+          "topics": []
         }
       ]
     },
@@ -637,13 +659,25 @@
           "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
           "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
           "source": "Ars Technica",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "score": 0.609,
+          "bigram": 0.458,
+          "keyword": 0.6,
+          "entity": 1,
+          "reason": "keyword+entity-strong",
+          "topics": []
         },
         {
           "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
           "link": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
           "source": "Wired",
-          "date": "2026-12-08"
+          "date": "2026-12-08",
+          "score": 0.759,
+          "bigram": 0.638,
+          "keyword": 0.8,
+          "entity": 1,
+          "reason": "keyword+entity-strong",
+          "topics": []
         }
       ]
     },
@@ -670,101 +704,65 @@
   ],
   "githubHot": [
     {
-      "name": "veristack-ai/id-document-verification-api-javascript",
-      "url": "https://github.com/veristack-ai/id-document-verification-api-javascript",
-      "description": "ID document verification API examples for Node.js: OCR, MRZ and barcode reading and document liveness, with a browser demo.",
-      "language": "JavaScript",
-      "stars": "242",
-      "starsToday": "",
-      "source": "GitHub Search: created today",
-      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、网页 / 前端体验、开发框架或工具库。"
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder i...",
+      "language": "Python",
+      "stars": "9,502",
+      "starsToday": "1293",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
     },
     {
-      "name": "veristack-ai/id-document-verification-api-python",
-      "url": "https://github.com/veristack-ai/id-document-verification-api-python",
-      "description": "ID document verification API examples for Python: OCR, MRZ and barcode reading, document liveness and CSV batch export.",
-      "language": "JavaScript",
-      "stars": "241",
-      "starsToday": "",
-      "source": "GitHub Search: created today",
-      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、开发框架或工具库。"
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Appl...",
+      "language": "C++",
+      "stars": "57,103",
+      "starsToday": "2852",
+      "source": "GitHub Trending",
+      "chineseMeaning": "C++ 项目，主要方向：AI / 大模型。"
     },
     {
-      "name": "veristack-ai/face-recognition-api-javascript",
-      "url": "https://github.com/veristack-ai/face-recognition-api-javascript",
-      "description": "Face recognition API examples for Node.js: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.",
-      "language": "JavaScript",
-      "stars": "241",
-      "starsToday": "",
-      "source": "GitHub Search: created today",
-      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、网页 / 前端体验、开发框架或工具库。"
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": "92,175",
+      "starsToday": "573",
+      "source": "GitHub Trending",
+      "chineseMeaning": "C++ 项目，可理解为：围绕“Bitcoin Core integration/staging tree”的开源项目。"
     },
     {
-      "name": "veristack-ai/face-recognition-api-python",
-      "url": "https://github.com/veristack-ai/face-recognition-api-python",
-      "description": "Face recognition API examples for Python: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.",
-      "language": "JavaScript",
-      "stars": "241",
-      "starsToday": "",
-      "source": "GitHub Search: created today",
-      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、网页 / 前端体验、开发框架或工具库。"
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": "21,107",
+      "starsToday": "1306",
+      "source": "GitHub Trending",
+      "chineseMeaning": "TypeScript 项目，主要方向：网页 / 前端体验。"
     },
     {
-      "name": "veristack-ai/synthetic-test-documents-api-javascript",
-      "url": "https://github.com/veristack-ai/synthetic-test-documents-api-javascript",
-      "description": "Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.",
-      "language": "JavaScript",
-      "stars": "241",
-      "starsToday": "",
-      "source": "GitHub Search: created today",
-      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、开发框架或工具库。"
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": "33,269",
+      "starsToday": "582",
+      "source": "GitHub Trending",
+      "chineseMeaning": "TypeScript 项目，主要方向：AI / 大模型。"
     }
   ],
   "builderSignals": [
     {
-      "title": "basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct",
-      "summary": "basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct",
-      "author": "",
-      "link": "https://x.com/swyx/status/2130162035245937082",
-      "publishedRaw": "2026-12-08T04:46:20.000Z",
+      "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "summary": "",
+      "author": "podcast",
+      "link": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+      "publishedRaw": "2026-12-07T22:44:03.000Z",
       "date": "2026-12-08",
-      "source": "follow-builders X"
-    },
-    {
-      "title": "i think it is interesting how codex suddenly stopped reporting daily growth numbers one d...",
-      "summary": "i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it last updated chart fro...",
-      "author": "",
-      "link": "https://x.com/swyx/status/2130149628951793938",
-      "publishedRaw": "2026-12-08T03:57:02.000Z",
-      "date": "2026-12-08",
-      "source": "follow-builders X"
-    },
-    {
-      "title": "@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7",
-      "summary": "@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7",
-      "author": "",
-      "link": "https://x.com/swyx/status/2130027441737568402",
-      "publishedRaw": "2026-12-07T19:51:30.000Z",
-      "date": "2026-12-08",
-      "source": "follow-builders X"
-    },
-    {
-      "title": "Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you cre...",
-      "summary": "Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin...",
-      "author": "",
-      "link": "https://x.com/joshwoodward/status/2130138895178506438",
-      "publishedRaw": "2026-12-08T03:14:23.000Z",
-      "date": "2026-12-08",
-      "source": "follow-builders X"
-    },
-    {
-      "title": "Most small businesses already have the photos and phone clips. Editing is the bottleneck....",
-      "summary": "Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo v...",
-      "author": "",
-      "link": "https://x.com/joshwoodward/status/2130022205451026576",
-      "publishedRaw": "2026-12-07T19:30:42.000Z",
-      "date": "2026-12-08",
-      "source": "follow-builders X"
+      "source": "follow-builders Podcast"
     }
   ],
   "demandSignals": [
@@ -801,11 +799,11 @@
       "source": "Hacker News Ask HN",
       "publishedRaw": "2026-12-07T18:15:07Z",
       "date": "2026-12-08",
-      "points": 2,
+      "points": 3,
       "comments": 0,
       "demandType": "操作难题",
       "opportunity": "做一键化工具、教程产品或自动化脚本。",
-      "score": 69
+      "score": 71
     },
     {
       "title": "[CI Monitor] Daily Report - 2026-12-08",
@@ -821,22 +819,23 @@
       "score": 60
     },
     {
-      "title": "A11y: browser thread-switching shortcuts are dead and Tab labels render lowercase",
-      "summary": "# Plan: Make browser thread-switching shortcuts functional and label Tab correctly ## META - Feature: thread switching keyboard shortcuts i...",
-      "link": "https://github.com/skytuhua-org/Gen-V1/issues/4063",
-      "source": "GitHub Issue · skytuhua-org/Gen-V1",
-      "publishedRaw": "2026-12-08T04:39:37Z",
+      "title": "fix LLM time metrics for claude backend",
+      "summary": "Using claude backend the LLM time in metrics is 0; we need to extract the proper value and compute the sum of all agent. ex: https://github...",
+      "link": "https://github.com/nebuko/nebuko/issues/1556",
+      "source": "GitHub Issue · nebuko/nebuko",
+      "publishedRaw": "2026-12-08T09:53:29Z",
       "date": "2026-12-08",
       "points": 0,
-      "comments": 20,
+      "comments": 22,
       "demandType": "潜在需求",
       "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
-      "score": 59
+      "score": 60
     }
   ],
   "sourceWarnings": [
-    "GitHub Trending -> network error UND_ERR_CONNECT_TIMEOUT",
-    "V2EX hot topics -> network error UND_ERR_CONNECT_TIMEOUT"
+    "follow-builders X -> network error ECONNRESET",
+    "V2EX hot topics -> network error UND_ERR_CONNECT_TIMEOUT",
+    "follow-builders Blog -> timeout after 30000ms"
   ],
-  "markdown": "# 科技日报 · 2026-12-08\n\n生成时间：2026-12-08 18:06:16（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [黑客疑借 AI 连续攻破三家企业：一次比一次快，最短 6 分钟破解加密程序](https://www.ithome.com/1/038/777.htm)\n\n- 来源：IT之家 · 2026-12-08\n- 摘要：IT之家 12 月 8 日消息，当地时间 12 月 7 日，CrowdStrike 披露了一起涉及 AI 的黑客攻击案例。 据介绍，一名身份不明的攻击者疑似借助 AI 工具，在不到一周时间内连续入侵三家企业的 Apereo CAS 单点登录（SSO）系统，三次攻击分别发生在 10 月 4 日、5 日和 9 日。 CrowdStrike 指出，三次行动的执行...\n- 相关报道：[黑客疑借AI连续攻破三家企业 一次比一次快](https://www.cnbeta.com.tw/articles/tech/1589874.htm)\n\n### 2. [社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票](https://sspai.com/post/120201)\n\n- 来源：少数派 · 2026-12-08\n- 摘要：除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递\n\n### 3. [调查显示八成科技从业者认为 AI 增加了工作量和工作压力](https://www.solidot.org/story?sid=86112)\n\n- 来源：Solidot · 2026-12-08\n- 摘要：非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。59...\n\n### 4. [坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构](https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article)\n\n- 来源：InfoQ 中文 · 2026-12-08\n\n### 5. [阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发](https://www.qbitai.com/2026/12/515917.html)\n\n- 来源：量子位 · 2026-12-08\n- 摘要：45秒直出、70个全模态参考\n- 相关报道：[LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流](https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign)\n\n### 6. [苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store](https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-08\n- 摘要：门店即认知\n\n### 7. [Kindle books are getting their own version of a director’s commentary with ‘Author Notes’](https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/)\n\n- 来源：TechCrunch · 2026-12-08\n- 摘要：Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.\n- 相关报道：[Kindle books are getting author commentaries](https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries)\n\n### 8. [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos)\n\n- 来源：The Verge · 2026-12-08\n- 摘要：NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapi...\n- 相关报道：[NASA's Roman telescope opens its eyes to an infinitude of galactic wonders](https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/)、[NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy](https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/)\n\n### 9. [Recovered files expose years of bar exam tampering in Arkansas](https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/)\n\n- 来源：Ars Technica · 2026-12-08\n- 摘要：Alleged tampering went on for 5 years.\n\n### 10. [NASA’s Moon Base Isn’t Just for Science. It’s Also for a Whole Lot of Money](https://www.cnet.com/science/space/moon-could-be-worth-300-billion-dollars/)\n\n- 来源：CNET · 2026-12-08\n- 摘要：The US government predicts a $300 billion economic boost by 2050.\n\n## GitHub 热点（5 个）\n\n### 1. [veristack-ai/id-document-verification-api-javascript](https://github.com/veristack-ai/id-document-verification-api-javascript)\n\n- 元信息：JavaScript · Stars 242 · GitHub Search: created today\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、网页 / 前端体验、开发框架或工具库。\n- 原文简介：ID document verification API examples for Node.js: OCR, MRZ and barcode reading and document liveness, with a browser demo.\n\n### 2. [veristack-ai/id-document-verification-api-python](https://github.com/veristack-ai/id-document-verification-api-python)\n\n- 元信息：JavaScript · Stars 241 · GitHub Search: created today\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、开发框架或工具库。\n- 原文简介：ID document verification API examples for Python: OCR, MRZ and barcode reading, document liveness and CSV batch export.\n\n### 3. [veristack-ai/face-recognition-api-javascript](https://github.com/veristack-ai/face-recognition-api-javascript)\n\n- 元信息：JavaScript · Stars 241 · GitHub Search: created today\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、网页 / 前端体验、开发框架或工具库。\n- 原文简介：Face recognition API examples for Node.js: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.\n\n### 4. [veristack-ai/face-recognition-api-python](https://github.com/veristack-ai/face-recognition-api-python)\n\n- 元信息：JavaScript · Stars 241 · GitHub Search: created today\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、网页 / 前端体验、开发框架或工具库。\n- 原文简介：Face recognition API examples for Python: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.\n\n### 5. [veristack-ai/synthetic-test-documents-api-javascript](https://github.com/veristack-ai/synthetic-test-documents-api-javascript)\n\n- 元信息：JavaScript · Stars 241 · GitHub Search: created today\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、开发框架或工具库。\n- 原文简介：Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.\n\n## AI Builders 动态（5 条）\n\n### 1. [basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct](https://x.com/swyx/status/2130162035245937082)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct\n\n### 2. [i think it is interesting how codex suddenly stopped reporting daily growth numbers one d...](https://x.com/swyx/status/2130149628951793938)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it last updated chart fro...\n\n### 3. [@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7](https://x.com/swyx/status/2130027441737568402)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7\n\n### 4. [Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you cre...](https://x.com/joshwoodward/status/2130138895178506438)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin...\n\n### 5. [Most small businesses already have the photos and phone clips. Editing is the bottleneck....](https://x.com/joshwoodward/status/2130022205451026576)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo v...\n\n## 今日需求雷达（5 条）\n\n### 1. [让居民脚本主动使用同一套野外辅助设置](https://github.com/adwasd-dvd/stoneage-web/issues/305)\n\n- 需求强度：85/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · adwasd-dvd/stoneage-web · 2026-12-08\n- 原文摘要：承接 #61、#75、#72。用户要求居民想用时能够调用与真人一样的服务，保留居民自主决策。对照 3149bb56：原地及走动遇敌、脚本自动逃跑已经有实际服务端入口。战外自动恢复的准确阈值、药品与精灵选择仅有真人配置入口；脚本也不能显式关闭普通遇敌减免。验收：同一批原生药品和精...\n\n### 2. [Ask HN: How to deal with AIs that pretend to be humans?](https://news.ycombinator.com/item?id=50805391)\n\n- 需求强度：73/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n### 3. [How to Defeat Copyright Abuse Serving Content via JavaScript?](https://news.ycombinator.com/item?id=50798424)\n\n- 需求强度：69/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n### 4. [[CI Monitor\\] Daily Report - 2026-12-08](https://github.com/bingxche/sglang-ci-bot/issues/352)\n\n- 需求强度：60/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · bingxche/sglang-ci-bot · 2026-12-08\n- 原文摘要：## ⚠️ Runner health These workflows are not getting runners, so they have no failures for the reports below to analyse. | Workflow | Runner...\n\n### 5. [A11y: browser thread-switching shortcuts are dead and Tab labels render lowercase](https://github.com/skytuhua-org/Gen-V1/issues/4063)\n\n- 需求强度：59/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · skytuhua-org/Gen-V1 · 2026-12-08\n- 原文摘要：# Plan: Make browser thread-switching shortcuts functional and label Tab correctly ## META - Feature: thread switching keyboard shortcuts i...\n\n## 过滤统计\n\n- 推广/优惠码条目：21 条\n- 摘要样板清洗：211 条\n\n## 数据源提示\n\n- GitHub Trending -> network error UND_ERR_CONNECT_TIMEOUT\n- V2EX hot topics -> network error UND_ERR_CONNECT_TIMEOUT\n"
+  "markdown": "# 科技日报 · 2026-12-08\n\n生成时间：2026-12-08 18:20:05（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [黑客疑借 AI 连续攻破三家企业：一次比一次快，最短 6 分钟破解加密程序](https://www.ithome.com/1/038/777.htm)\n\n- 来源：IT之家 · 2026-12-08\n- 摘要：IT之家 12 月 8 日消息，当地时间 12 月 7 日，CrowdStrike 披露了一起涉及 AI 的黑客攻击案例。 据介绍，一名身份不明的攻击者疑似借助 AI 工具，在不到一周时间内连续入侵三家企业的 Apereo CAS 单点登录（SSO）系统，三次攻击分别发生在 10 月 4 日、5 日和 9 日。 CrowdStrike 指出，三次行动的执行...\n- 相关报道：[黑客疑借AI连续攻破三家企业 一次比一次快](https://www.cnbeta.com.tw/articles/tech/1589874.htm)\n\n### 2. [社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票](https://sspai.com/post/120201)\n\n- 来源：少数派 · 2026-12-08\n- 摘要：除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递\n\n### 3. [调查显示八成科技从业者认为 AI 增加了工作量和工作压力](https://www.solidot.org/story?sid=86112)\n\n- 来源：Solidot · 2026-12-08\n- 摘要：非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。59...\n\n### 4. [坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构](https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article)\n\n- 来源：InfoQ 中文 · 2026-12-08\n\n### 5. [阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发](https://www.qbitai.com/2026/12/515917.html)\n\n- 来源：量子位 · 2026-12-08\n- 摘要：45秒直出、70个全模态参考\n- 相关报道：[LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流](https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign)\n\n### 6. [苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store](https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-08\n- 摘要：门店即认知\n\n### 7. [Kindle books are getting their own version of a director’s commentary with ‘Author Notes’](https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/)\n\n- 来源：TechCrunch · 2026-12-08\n- 摘要：Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.\n- 相关报道：[Kindle books are getting author commentaries](https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries)\n\n### 8. [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos)\n\n- 来源：The Verge · 2026-12-08\n- 摘要：NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapi...\n- 相关报道：[NASA's Roman telescope opens its eyes to an infinitude of galactic wonders](https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/)、[NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy](https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/)\n\n### 9. [Recovered files expose years of bar exam tampering in Arkansas](https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/)\n\n- 来源：Ars Technica · 2026-12-08\n- 摘要：Alleged tampering went on for 5 years.\n\n### 10. [NASA’s Moon Base Isn’t Just for Science. It’s Also for a Whole Lot of Money](https://www.cnet.com/science/space/moon-could-be-worth-300-billion-dollars/)\n\n- 来源：CNET · 2026-12-08\n- 摘要：The US government predicts a $300 billion economic boost by 2050.\n\n## GitHub 热点（5 个）\n\n### 1. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)\n\n- 元信息：Python · Stars 9,502 · Today +1293 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder i...\n\n### 2. [Niko1221/Strata](https://github.com/Niko1221/Strata)\n\n- 元信息：C++ · Stars 57,103 · Today +2852 · GitHub Trending\n- 中文释义：C++ 项目，主要方向：AI / 大模型。\n- 原文简介：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Appl...\n\n### 3. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)\n\n- 元信息：C++ · Stars 92,175 · Today +573 · GitHub Trending\n- 中文释义：C++ 项目，可理解为：围绕“Bitcoin Core integration/staging tree”的开源项目。\n- 原文简介：Bitcoin Core integration/staging tree\n\n### 4. [thesysdev/openui](https://github.com/thesysdev/openui)\n\n- 元信息：TypeScript · Stars 21,107 · Today +1306 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：网页 / 前端体验。\n- 原文简介：The Open Standard for Generative UI\n\n### 5. [Infisical/infisical](https://github.com/Infisical/infisical)\n\n- 元信息：TypeScript · Stars 33,269 · Today +582 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型。\n- 原文简介：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\n\n## AI Builders 动态（1 条）\n\n### 1. [🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](https://www.youtube.com/watch?v=Ra9R_egIXLQ)\n\n- 来源：follow-builders Podcast · podcast · 2026-12-08\n\n## 今日需求雷达（5 条）\n\n### 1. [让居民脚本主动使用同一套野外辅助设置](https://github.com/adwasd-dvd/stoneage-web/issues/305)\n\n- 需求强度：85/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · adwasd-dvd/stoneage-web · 2026-12-08\n- 原文摘要：承接 #61、#75、#72。用户要求居民想用时能够调用与真人一样的服务，保留居民自主决策。对照 3149bb56：原地及走动遇敌、脚本自动逃跑已经有实际服务端入口。战外自动恢复的准确阈值、药品与精灵选择仅有真人配置入口；脚本也不能显式关闭普通遇敌减免。验收：同一批原生药品和精...\n\n### 2. [Ask HN: How to deal with AIs that pretend to be humans?](https://news.ycombinator.com/item?id=50805391)\n\n- 需求强度：73/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n### 3. [How to Defeat Copyright Abuse Serving Content via JavaScript?](https://news.ycombinator.com/item?id=50798424)\n\n- 需求强度：71/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n### 4. [[CI Monitor\\] Daily Report - 2026-12-08](https://github.com/bingxche/sglang-ci-bot/issues/352)\n\n- 需求强度：60/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · bingxche/sglang-ci-bot · 2026-12-08\n- 原文摘要：## ⚠️ Runner health These workflows are not getting runners, so they have no failures for the reports below to analyse. | Workflow | Runner...\n\n### 5. [fix LLM time metrics for claude backend](https://github.com/nebuko/nebuko/issues/1556)\n\n- 需求强度：60/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · nebuko/nebuko · 2026-12-08\n- 原文摘要：Using claude backend the LLM time in metrics is 0; we need to extract the proper value and compute the sum of all agent. ex: https://github...\n\n## 过滤统计\n\n- 推广/优惠码条目：21 条\n- 摘要样板清洗：217 条\n\n## 数据源提示\n\n- follow-builders X -> network error ECONNRESET\n- V2EX hot topics -> network error UND_ERR_CONNECT_TIMEOUT\n- follow-builders Blog -> timeout after 30000ms\n"
 }

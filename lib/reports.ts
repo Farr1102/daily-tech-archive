@@ -6,6 +6,12 @@ export type RelatedReport = {
   link?: string;
   source?: string;
   date?: string;
+  score?: number;
+  bigram?: number;
+  keyword?: number;
+  entity?: number;
+  reason?: string;
+  topics?: string[];
 };
 
 export type NewsItem = {

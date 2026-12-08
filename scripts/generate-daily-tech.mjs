@@ -170,6 +170,7 @@ async function loadFilters() {
     enEntities: merged.enEntities || [],
     productFamilies: merged.productFamilies || [],
     productQualifiers: merged.productQualifiers || [],
+    productPlatforms: merged.productPlatforms || [],
   };
 }
 
@@ -511,6 +512,40 @@ function entityTokens(title = '', options = {}) {
   return entities;
 }
 
+const EVENT_TOPIC_WORDS = {
+  launch: ['发布', '推出', '上市', '开售', '发售', '亮相', '官宣', '上线', '开启', '预售', '首销', '首发', 'launch', 'launches', 'launched', 'unveil', 'unveils', 'unveiled', 'announce', 'announces', 'announced', 'release', 'releases', 'released', 'debut', 'debuts', 'preorder'],
+  price: ['涨价', '降价', '调价', '售价', '定价', '价格', '优惠', '折扣', '促销', 'price', 'pricing', 'discount', 'coupon', 'deal'],
+  delivery: ['交付', '销量', '出货', '订单', '销售', 'deliveries', 'delivery', 'sales', 'shipments', 'orders'],
+  earnings: ['财报', '营收', '净利', '利润', '亏损', '盈利', '业绩', 'earnings', 'revenue', 'profit', 'loss', 'results'],
+  recall: ['召回', 'recall', 'recalls'],
+  security: ['漏洞', '攻击', '泄露', '勒索', '黑客', '安全', 'vulnerability', 'breach', 'attack', 'hack', 'ransomware', 'leak'],
+  legal: ['诉讼', '起诉', '和解', '调查', '罚款', '裁决', 'lawsuit', 'sue', 'settlement', 'investigation', 'fine', 'ruling'],
+  layoffs: ['裁员', '离职', '招聘', 'layoff', 'layoffs', 'hiring'],
+  funding: ['融资', '投资', 'funding', 'raise'],
+  merger: ['合并', '收购', '终止', '谈判', 'merger', 'acquisition', 'acquire', 'terminate', 'talks'],
+  partnership: ['合作', '联手', 'partnership', 'partner', 'team up'],
+  production: ['停产', '复产', '量产', 'halt', 'resume', 'production'],
+};
+
+const EVENT_TOPIC_MATCHERS = Object.entries(EVENT_TOPIC_WORDS).map(([topic, words]) => ({
+  topic,
+  matchers: words.map((word) => {
+    const value = word.toLowerCase();
+    return /^[a-z]+(?: [a-z]+)*$/.test(value) ? new RegExp(`\\b${value}\\b`, 'i') : value;
+  }),
+}));
+
+function eventTopics(title = '') {
+  const text = String(title).toLowerCase().normalize('NFKC');
+  const topics = new Set();
+  for (const { topic, matchers } of EVENT_TOPIC_MATCHERS) {
+    if (matchers.some((matcher) => (typeof matcher === 'string' ? text.includes(matcher) : matcher.test(text)))) {
+      topics.add(topic);
+    }
+  }
+  return topics;
+}
+
 function productSignature(title = '', options = {}) {
   const text = String(title).toLowerCase().normalize('NFKC');
   const families = new Set();
@@ -523,16 +558,36 @@ function productSignature(title = '', options = {}) {
     const value = String(qualifier).toLowerCase();
     if (value && new RegExp(`(?:^|[^a-z])${value}(?:[^a-z]|$)`, 'i').test(text)) qualifiers.add(value);
   }
-  return { families, qualifiers };
+  const platforms = new Set();
+  for (const platform of options.productPlatforms || []) {
+    const value = String(platform).toLowerCase();
+    if (value && new RegExp(`(?:^|[^a-z])${value}(?:[^a-z]|$)`, 'i').test(text)) platforms.add(value);
+  }
+  const numbers = new Set();
+  const timeNumbers = timeNumberSet(text);
+  for (const match of text.matchAll(/\d+(?:\.\d+)?/g)) {
+    const token = normalizeNumberToken(match[0]);
+    if (!isYearToken(token) && !timeNumbers.has(token)) numbers.add(token);
+  }
+  return { families, qualifiers, platforms, numbers };
 }
 
 function productCompatible(a, b) {
+  if (a.platforms.size && b.platforms.size) {
+    const sharedPlatforms = [...a.platforms].filter((platform) => b.platforms.has(platform));
+    if (sharedPlatforms.length === 0) return false;
+  }
   if (!a.families.size || !b.families.size) return true;
   const sharedFamilies = [...a.families].filter((family) => b.families.has(family));
   if (sharedFamilies.length === 0) return false;
   const onlyA = [...a.qualifiers].filter((qualifier) => !b.qualifiers.has(qualifier));
   const onlyB = [...b.qualifiers].filter((qualifier) => !a.qualifiers.has(qualifier));
-  return onlyA.length === 0 && onlyB.length === 0;
+  if (onlyA.length > 0 || onlyB.length > 0) return false;
+  if (a.numbers.size && b.numbers.size) {
+    const sharedNumbers = [...a.numbers].filter((number) => b.numbers.has(number));
+    if (sharedNumbers.length === 0) return false;
+  }
+  return true;
 }
 
 function overlapCoefficient(a, b) {
@@ -556,15 +611,27 @@ function eventMatch(a, b, options = {}) {
   const minEntity = options.minEntityOverlap ?? 0.40;
   const strongKeyword = options.strongKeywordOverlap ?? 0.60;
   const bigram = titleSimilarity(normalizeTitle(a), normalizeTitle(b));
-  if (bigram >= nearDuplicate) {
-    return { matched: true, reason: 'near-duplicate', bigram, keyword: 1, entity: 1 };
-  }
-  // 同一产品线的不同型号（MacBook Air vs iPad Pro、iPhone 17 vs iPhone 17 Pro）不是同一事件。
   const signatureA = productSignature(a, options);
   const signatureB = productSignature(b, options);
+  const topicsA = eventTopics(a);
+  const topicsB = eventTopics(b);
+  const topics = [...new Set([...topicsA, ...topicsB])];
+
+  // 同一产品线的不同型号 / 不同平台 / 不同代次，不是同一事件；近重复也不能绕过。
   if (!productCompatible(signatureA, signatureB)) {
-    return { matched: false, reason: 'different-product', bigram, keyword: 0, entity: 0 };
+    return { matched: false, reason: 'different-product', bigram, keyword: 0, entity: 0, topics };
   }
+  // 事件主题不同（发布 vs 涨价、交付 vs 财报等）直接判不同事件。
+  if (topicsA.size && topicsB.size) {
+    const sharedTopics = [...topicsA].filter((topic) => topicsB.has(topic));
+    if (sharedTopics.length !== topicsA.size || sharedTopics.length !== topicsB.size) {
+      return { matched: false, reason: 'different-topic', bigram, keyword: 0, entity: 0, topics };
+    }
+  }
+  if (bigram >= nearDuplicate) {
+    return { matched: true, reason: 'near-duplicate', bigram, keyword: 1, entity: 1, topics };
+  }
+
   const tokensA = contentTokens(a);
   const tokensB = contentTokens(b);
   const sharedKeywords = [...tokensA].filter((token) => tokensB.has(token));
@@ -576,19 +643,21 @@ function eventMatch(a, b, options = {}) {
   const sharedTopic = sharedKeywords.some((token) => !entitiesA.has(token) && !entitiesB.has(token));
   const strongEntity = options.strongEntityOverlap ?? 0.60;
   const productFamilies = new Set((options.productFamilies || []).map((family) => String(family).toLowerCase()));
+  const productPlatforms = new Set((options.productPlatforms || []).map((platform) => String(platform).toLowerCase()));
   const modelShared = [...entitiesA].some((token) => {
     if (!entitiesB.has(token) || token.startsWith('n:')) return false;
-    return productFamilies.has(token) || (/[a-z]/.test(token) && /\d/.test(token));
+    return productFamilies.has(token) || productPlatforms.has(token) || (/[a-z]/.test(token) && /\d/.test(token));
   });
+  const sharedEventTopic = [...topicsA].some((topic) => topicsB.has(topic));
   const matched =
     (keyword >= minKeyword && entity >= minEntity && sharedTopic) ||
-    (keyword >= strongKeyword && entity >= strongEntity && modelShared);
+    (keyword >= strongKeyword && entity >= strongEntity && modelShared && sharedEventTopic);
   const reason = matched
     ? keyword >= strongKeyword && entity >= strongEntity
       ? 'keyword+entity-strong'
       : 'keyword+entity'
     : 'none';
-  return { matched, reason, bigram, keyword, entity, sharedTopic };
+  return { matched, reason, bigram, keyword, entity, sharedTopic, topics };
 }
 
 function isDigestTitle(title = '') {
@@ -641,6 +710,7 @@ async function collectNews(today) {
     enEntities: filters.enEntities,
     productFamilies: filters.productFamilies,
     productQualifiers: filters.productQualifiers,
+    productPlatforms: filters.productPlatforms,
   });
   resetFilterStats();
   selectionStats.availableSources = 0;
@@ -808,7 +878,21 @@ async function collectNews(today) {
     const related = cluster
       ? uniqueBy(cluster.related, itemKey)
           .filter((rel) => itemKey(rel) !== itemKey(main))
-          .map((rel) => ({ title: rel.title, link: rel.link, source: rel.source, date: rel.date }))
+          .map((rel) => {
+            const match = eventMatch(cluster.main.title, rel.title, clusterOptions);
+            return {
+              title: rel.title,
+              link: rel.link,
+              source: rel.source,
+              date: rel.date,
+              score: Number((0.5 * match.bigram + 0.3 * match.keyword + 0.2 * match.entity).toFixed(3)),
+              bigram: Number(match.bigram.toFixed(3)),
+              keyword: Number(match.keyword.toFixed(3)),
+              entity: Number(match.entity.toFixed(3)),
+              reason: match.reason,
+              topics: match.topics || [],
+            };
+          })
       : [];
     return related.length > 0 ? { ...main, related } : main;
   });

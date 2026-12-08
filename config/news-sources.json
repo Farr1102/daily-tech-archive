@@ -91,7 +91,7 @@
       "label": "Wired",
       "url": "https://www.wired.com/feed/rss",
       "lang": "en",
-      "timeoutMs": 20000
+      "timeoutMs": 30000
     },
     {
       "id": "mit-tr",
@@ -110,7 +110,7 @@
       "label": "Hacker News",
       "url": "https://hnrss.org/frontpage",
       "lang": "en",
-      "timeoutMs": 20000
+      "timeoutMs": 30000
     }
   ],
   "clusterMinKeywordOverlap": 0.3,

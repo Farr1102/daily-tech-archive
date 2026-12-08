@@ -251,7 +251,12 @@
     "model x",
     "wireshark",
     "app store",
-    "apple store"
+    "apple store",
+    "海豹",
+    "seal",
+    "rtx",
+    "gemini",
+    "su7"
   ],
   "productQualifiers": [
     "pro",
@@ -263,6 +268,22 @@
     "lite",
     "se",
     "fold",
-    "flip"
+    "flip",
+    "flash"
+  ],
+  "productPlatforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos",
+    "tvos",
+    "visionos",
+    "windows",
+    "android",
+    "linux",
+    "harmonyos",
+    "鸿蒙",
+    "fuchsia",
+    "chromeos"
   ]
 }
