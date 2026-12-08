@@ -108,7 +108,12 @@ export function formatDate(date: string) {
 
 export function formatDateTime(value?: string) {
   if (!value) return "";
-  const parsed = new Date(value);
+  // Older reports omit the offset and store Beijing local time.
+  const timestamp = value.replace(
+    /^(\d{4})[-/](\d{2})[-/](\d{2})[ T](\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?)$/,
+    "$1-$2-$3T$4+08:00",
+  );
+  const parsed = new Date(timestamp);
   if (Number.isNaN(parsed.getTime())) return value;
   return new Intl.DateTimeFormat("zh-CN", {
     year: "numeric",
