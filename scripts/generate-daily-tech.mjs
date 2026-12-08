@@ -484,15 +484,22 @@ function entityTokens(title = '', options = {}) {
   const timeNumbers = timeNumberSet(text);
   const enEntitySet = new Set((options.enEntities || []).map((entity) => String(entity).toLowerCase()));
   const cnEntities = options.cnEntities || [];
+  const productFamilies = new Set((options.productFamilies || []).map((family) => String(family).toLowerCase()));
+  const productPlatforms = new Set((options.productPlatforms || []).map((platform) => String(platform).toLowerCase()));
 
   for (const match of text.matchAll(/[a-z0-9][a-z0-9.+-]*/g)) {
     const token = normalizeNumberToken(match[0].replace(/[.+-]+$/, ''));
     if (token.length < 2 || timeNumbers.has(token)) continue;
     ascii.add(token);
-    if (!isYearToken(token) && (/\d/.test(token) || enEntitySet.has(token))) entities.add(token);
+    if (!isYearToken(token) && (/\d/.test(token) || enEntitySet.has(token) || productFamilies.has(token) || productPlatforms.has(token))) {
+      entities.add(token);
+    }
   }
   for (const entity of enEntitySet) {
     if (ascii.has(entity)) entities.add(entity);
+  }
+  for (const family of productFamilies) {
+    if (family && text.includes(family)) entities.add(family);
   }
   for (const entity of cnEntities) {
     const value = String(entity).toLowerCase();
@@ -564,16 +571,38 @@ function productSignature(title = '', options = {}) {
     if (value && new RegExp(`(?:^|[^a-z])${value}(?:[^a-z]|$)`, 'i').test(text)) platforms.add(value);
   }
   const numbers = new Set();
+  const numberUnits = new Map();
   const timeNumbers = timeNumberSet(text);
-  for (const match of text.matchAll(/\d+(?:\.\d+)?/g)) {
-    const token = normalizeNumberToken(match[0]);
-    if (!isYearToken(token) && !timeNumbers.has(token)) numbers.add(token);
+  for (const match of text.matchAll(/(\d+(?:\.\d+)?)\s*(美元|欧元|英镑|港元|人民币|万亿|亿|万|%|％|元|辆|台|人|nm|mm|gb|tb|mb|kg|mah|hz|ghz|kw|w|g)?/g)) {
+    const token = normalizeNumberToken(match[1]);
+    if (isYearToken(token) || timeNumbers.has(token)) continue;
+    numbers.add(token);
+    if (match[2]) numberUnits.set(token, match[2].toLowerCase());
   }
   const anchors = new Set();
   for (const match of text.matchAll(/[a-z]+[-_]?\d+[a-z0-9.]*|\d+(?:\.\d+)?[a-z]+/g)) {
     anchors.add(match[0].replace(/[-_]/g, ''));
   }
-  return { families, qualifiers, platforms, numbers, anchors };
+  return { families, qualifiers, platforms, numbers, numberUnits, anchors };
+}
+
+// 数量单位：允许 50 万 vs 50.2 万这类四舍五入差异；型号、制程、版本数字不适用。
+const QUANTITY_UNITS = new Set(['万', '亿', '%', '％', '元', '辆', '台', '人', '美元', '欧元', '英镑', '港元', '人民币']);
+
+function quantityEquivalent(a, b) {
+  for (const x of a.numbers) {
+    const unit = a.numberUnits.get(x);
+    if (!QUANTITY_UNITS.has(unit)) continue;
+    for (const y of b.numbers) {
+      if (b.numberUnits.get(y) !== unit) continue;
+      const nx = Number(x);
+      const ny = Number(y);
+      if (!Number.isFinite(nx) || !Number.isFinite(ny)) continue;
+      const base = Math.max(Math.abs(nx), Math.abs(ny), 1);
+      if (Math.abs(nx - ny) / base <= 0.02) return true;
+    }
+  }
+  return false;
 }
 
 function productCompatible(a, b) {
@@ -589,9 +618,10 @@ function productCompatible(a, b) {
     if (onlyA.length > 0 || onlyB.length > 0) return false;
   }
   // 型号数字与字母锚点即使没有产品线命中也要比较：H200/B200、3nm/2nm、RTX 6090/6080。
+  // 数量型数字（万/亿/元/辆等）允许四舍五入级差异：50 万 vs 50.2 万是同一销量。
   if (a.numbers.size && b.numbers.size) {
     const sharedNumbers = [...a.numbers].filter((number) => b.numbers.has(number));
-    if (sharedNumbers.length === 0) return false;
+    if (sharedNumbers.length === 0 && !quantityEquivalent(a, b)) return false;
   }
   if (a.anchors.size && b.anchors.size) {
     const sharedAnchors = [...a.anchors].filter((anchor) => b.anchors.has(anchor));

@@ -135,7 +135,9 @@
     "西门子",
     "博世",
     "OpenAI",
-    "Anthropic"
+    "Anthropic",
+    "豆包",
+    "字节"
   ],
   "enEntities": [
     "openai",
@@ -213,7 +215,8 @@
     "facebook",
     "twitter",
     "roman",
-    "rubin"
+    "rubin",
+    "rtx"
   ],
   "productFamilies": [
     "iphone",
@@ -260,7 +263,8 @@
     "秦",
     "麒麟",
     "神行",
-    "鸿蒙"
+    "鸿蒙",
+    "豆包"
   ],
   "productQualifiers": [
     "pro",
