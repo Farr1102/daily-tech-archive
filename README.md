@@ -1,25 +1,28 @@
 # Daily Tech Archive
 
-一个可部署到 Vercel 的科技日报归档站。
+部署在 Cloudflare Workers 上的科技日报归档站。
 
-n8n 每天生成科技新闻和 GitHub 热点后，把 Markdown 与 JSON 保存到 `daily-tech/`。Vercel 连接这个仓库后，每次推送到 `main` 都会自动重新部署，线上页面会展示最新归档。
+日报生成任务把科技新闻和 GitHub 热点保存为 `daily-tech/` 下的 Markdown 与 JSON。网站在构建时读取归档，新增日报写入 `main` 后需要重新构建并部署。
 
-## 本地运行 
+## 本地运行
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-## Vercel 部署
+## Cloudflare Workers 部署
 
-1. 在 Vercel 中点击 `New Project`。
-2. 选择这个 GitHub 仓库。
-3. Framework Preset 选择 `Next.js`。
-4. Root Directory 保持仓库根目录。
-5. 点击 `Deploy`。
+使用 Node.js 22.12 或更新的受支持版本和已获部署权限的 Wrangler 登录。生产 Worker 名为 `daily-tech-archive`，域名在 `wrangler.jsonc` 中配置。
 
-首次连接完成后，后续 n8n 每天提交新的 `daily-tech/YYYY-MM-DD.json` 和 `daily-tech/YYYY-MM-DD.md`，Vercel 会自动触发生产部署。
+```bash
+npm ci
+npm run cf:deploy
+```
+
+已有 Worker 要在日报入库时自动发布，可在 Cloudflare 控制台的 Workers Builds 中连接本仓库，选择 `main` 为生产分支、仓库根目录为构建目录，将部署命令设为 `npm run cf:deploy`，该命令已包含构建。连接后用一次归档提交核对网站出现新增日报。
+
+首次绑定 `news.vortoy.com` 时，如该主机名已有指向旧源站的地址记录，应由有 DNS 管理权限的维护者先处理冲突。随后从项目根目录运行 `npx wrangler triggers deploy --config wrangler.jsonc`，Cloudflare 会为 Worker 自定义域管理 DNS 和证书。
 
 ## n8n 归档约定
 
