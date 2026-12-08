@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08 18:34:15",
+  "generatedAt": "2026-12-08 21:55:17",
   "timezone": "Asia/Shanghai",
   "timezoneLabel": "北京时间 UTC+8",
   "newsCount": 10,
@@ -24,53 +24,21 @@
   "relaxedPerSourceCap": false,
   "filterStats": {
     "promo": {
-      "count": 20,
+      "count": 16,
       "bySource": {
-        "IT之家": 1,
-        "The Verge": 1,
-        "Wired": 18
+        "Wired": 16
       },
       "items": [
         {
-          "source": "IT之家",
-          "title": "2199 → 国补后 1159 元：虎牌 TIGER 进口 IH 电磁加热土锅釜电饭煲 12.12 新低",
-          "link": "https://www.ithome.com/1/038/675.htm",
-          "reason": "summary matched 领券"
-        },
-        {
-          "source": "The Verge",
-          "title": "Amazon’s Echo Time is back down to its Black Friday price",
-          "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-          "reason": "title matched \\bblack\\s+friday\\b"
+          "source": "Wired",
+          "title": "Wayfair Coupons: Up to 80% Off December 2026",
+          "link": "https://www.wired.com/story/wayfair-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
         },
         {
           "source": "Wired",
-          "title": "Home Depot Promo Codes: 30% Off in December 2026",
-          "link": "https://www.wired.com/story/home-depot-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
-          "link": "https://www.wired.com/story/ulta-coupon/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "LG Promo Code: 20% Off for December 2026",
-          "link": "https://www.wired.com/story/lg-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Chewy Promo Codes: 50% Off December 2026",
-          "link": "https://www.wired.com/story/chewy-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Dell Coupon Codes: 20% Off for December 2026",
-          "link": "https://www.wired.com/story/dell-coupon-code/",
+          "title": "NordVPN Coupons: 75% Off + 3 Months Free",
+          "link": "https://www.wired.com/story/nordvpn-coupon/",
           "reason": "title matched \\bcoupons?\\b"
         },
         {
@@ -93,15 +61,15 @@
         },
         {
           "source": "Wired",
-          "title": "Wayfair Coupons: Up to 80% Off December 2026",
-          "link": "https://www.wired.com/story/wayfair-promo-code/",
-          "reason": "title matched \\bcoupons?\\b"
+          "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+          "link": "https://www.wired.com/story/ulta-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
           "source": "Wired",
-          "title": "NordVPN Coupons: 75% Off + 3 Months Free",
-          "link": "https://www.wired.com/story/nordvpn-coupon/",
-          "reason": "title matched \\bcoupons?\\b"
+          "title": "Home Depot Promo Codes: 30% Off in December 2026",
+          "link": "https://www.wired.com/story/home-depot-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
           "source": "Wired",
@@ -111,14 +79,32 @@
         },
         {
           "source": "Wired",
-          "title": "AT&T Promo Codes: $50 Off This December 2026",
-          "link": "https://www.wired.com/story/att-promo-code/",
+          "title": "LG Promo Code: 20% Off for December 2026",
+          "link": "https://www.wired.com/story/lg-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Dell Coupon Codes: 20% Off for December 2026",
+          "link": "https://www.wired.com/story/dell-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Chewy Promo Codes: 50% Off December 2026",
+          "link": "https://www.wired.com/story/chewy-promo-code/",
           "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
           "source": "Wired",
           "title": "Dyson Promo Codes: 25% Off in December 2026",
           "link": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "AT&T Promo Codes: $50 Off This December 2026",
+          "link": "https://www.wired.com/story/att-promo-code/",
           "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
@@ -138,32 +124,34 @@
           "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
           "link": "https://www.wired.com/story/hungryroot-promo-code/",
           "reason": "title matched \\bcoupons?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Disney Plus Discount Codes: 52% Off December 2026",
-          "link": "https://www.wired.com/story/disney-plus-discounts/",
-          "reason": "title matched \\bdiscount\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Surfshark Promo Codes: 87% Off | December 2026",
-          "link": "https://www.wired.com/story/surfshark-coupon/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
         }
       ]
     },
     "boilerplate": {
-      "count": 216,
+      "count": 214,
       "bySource": {
-        "IT之家": 6,
+        "IT之家": 4,
         "InfoQ 中文": 20,
-        "少数派": 10,
         "爱范儿": 20,
-        "cnBeta": 150,
-        "GitHub Blog": 10
+        "少数派": 10,
+        "GitHub Blog": 10,
+        "cnBeta": 150
       },
       "items": [
+        {
+          "source": "IT之家",
+          "title": "魅族魅蓝 30 新机发布：6.56 英寸高刷屏、Helio G99 处理器，首发 899 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "iPhone 17 京东 4991 元，12.12 自营 PLUS 补贴后再破五千",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
         {
           "source": "IT之家",
           "title": "盖世小鸡天启 Pro 手柄上市：赛博绿-有线 349 元、甜心彩虹-无线 449 元",
@@ -179,31 +167,17 @@
           ]
         },
         {
-          "source": "IT之家",
-          "title": "小米智能屏显开关 2 上架：自带彩屏、单零火兼容设计，179 元起",
+          "source": "InfoQ 中文",
+          "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
           "removed": [
-            "(?:扫描|长按|识别)(?:下方)?二维码[^。]*。?"
+            "点击查看原文[>》]?"
           ]
         },
         {
-          "source": "IT之家",
-          "title": "“首款第三方品牌星闪真无线耳机”漫步者 Lolli Spark 耳机上架：支持星闪 / 蓝牙双模连接，379 元",
+          "source": "InfoQ 中文",
+          "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
           "removed": [
-            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
-          ]
-        },
-        {
-          "source": "IT之家",
-          "title": "2199 → 国补后 1159 元：虎牌 TIGER 进口 IH 电磁加热土锅釜电饭煲 12.12 新低",
-          "removed": [
-            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
-          ]
-        },
-        {
-          "source": "IT之家",
-          "title": "酷冷至尊冰神 G360 龙影 2 代水冷散热器性能版无光版发售，659 元",
-          "removed": [
-            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+            "点击查看原文[>》]?"
           ]
         },
         {
@@ -333,91 +307,17 @@
           ]
         },
         {
-          "source": "InfoQ 中文",
-          "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+          "source": "爱范儿",
+          "title": "影石终于想明白了，自拍屏该怎么做",
           "removed": [
-            "点击查看原文[>》]?"
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
-          "source": "InfoQ 中文",
-          "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
+          "source": "爱范儿",
+          "title": "首发实测：最有「活人感」的数字人来了，复联 5 上映前，我跟「雷神索尔」聊了聊育儿经",
           "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "我的 2026 年度好物",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
-          "removed": [
-            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
-          "removed": [
-            "少数派的近期动态[\\s\\S]*?下载看看",
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "派评 | 近期值得关注的 App",
-          "removed": [
-            "下载少数派客户端[\\s\\S]*$"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "工作多年后，还有必要再读一个硕士吗？",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "LaunchOS：原生的启动台，给念旧的你",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "派早报：特斯拉 FSD 在中国落地",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
-          "removed": [
-            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
-          "removed": [
-            "本文为会员文章[\\s\\S]*$",
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
@@ -518,34 +418,104 @@
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "用了 AI 之后，我变得不幸福了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "这次狼真来了！马斯克话音刚落，特斯拉 FSD 正式入华，定价 64000 元",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "我的 2026 年度好物",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+          "removed": [
+            "少数派的近期动态[\\s\\S]*?下载看看",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派评 | 近期值得关注的 App",
+          "removed": [
+            "下载少数派客户端[\\s\\S]*$"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "工作多年后，还有必要再读一个硕士吗？",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
         }
       ]
     }
   },
   "news": [
     {
-      "title": "黑客疑借 AI 连续攻破三家企业：一次比一次快，最短 6 分钟破解加密程序",
-      "link": "https://www.ithome.com/1/038/777.htm",
-      "summary": "IT之家 12 月 8 日消息，当地时间 12 月 7 日，CrowdStrike 披露了一起涉及 AI 的黑客攻击案例。 据介绍，一名身份不明的攻击者疑似借助 AI 工具，在不到一周时间内连续入侵三家企业的 Apereo CAS 单点登录（SSO）系统，三次攻击分别发生在 10 月 4 日、5 日和 9 日。 CrowdStrike 指出，三次行动的执行...",
-      "publishedRaw": "Tue, 08 Dec 2026 09:52:58 GMT",
-      "ts": 1796723578000,
+      "title": "苹果欧洲首家开发者中心在德国柏林启用，帮助开发者提升应用设计、质量和性能",
+      "link": "https://www.ithome.com/1/038/835.htm",
+      "summary": "IT之家 12 月 8 日消息，苹果今日在德国柏林米特启用 Apple Developer Center，这是苹果在欧洲设立的首个开发者中心。欧洲各地开发者将能够在此接触苹果专家、参与相关活动，深入了解苹果最新的工具和技术。 据了解，该设施位于柏林米特区（IT之家注：Mitte），与位于库比蒂诺、上海、新加坡和班加罗尔的开发者中心齐名。该中心面向各个规模的...",
+      "publishedRaw": "Tue, 08 Dec 2026 11:01:01 GMT",
+      "ts": 1796727661000,
       "date": "2026-12-08",
       "source": "IT之家",
       "lang": "zh",
       "related": [
         {
-          "title": "黑客疑借AI连续攻破三家企业 一次比一次快",
-          "link": "https://www.cnbeta.com.tw/articles/tech/1589874.htm",
+          "title": "苹果首个欧洲开发者中心在柏林正式启用",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1589886.htm",
           "source": "cnBeta",
           "date": "2026-12-08",
-          "score": 0.883,
-          "bigram": 0.766,
-          "keyword": 1,
+          "score": 0.58,
+          "bigram": 0.375,
+          "keyword": 0.643,
           "entity": 1,
-          "reason": "near-duplicate",
-          "topics": [
-            "security"
-          ]
+          "reason": "keyword+entity-strong",
+          "topics": []
         }
       ]
     },
@@ -560,14 +530,28 @@
       "lang": "zh"
     },
     {
-      "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
-      "link": "https://www.solidot.org/story?sid=86112",
-      "summary": "非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。59...",
-      "publishedRaw": "Tue, 08 Dec 2026 17:45:50 +0800",
-      "ts": 1796723150000,
+      "title": "Paradox 承认《Crusader Kings 3》DLC 包含 AI 辅助文本",
+      "link": "https://www.solidot.org/story?sid=86114",
+      "summary": "Paradox 最近发布的《Crusader Kings 3》DLC《Silk and Silver》 在玩家中间引发了争议，原因是其文本被怀疑是 LLM 撰写的。上周五游戏总监 Alexander Oltner 在官方论坛承认在 AI 帮助下撰写了游戏文本，导致内容质量未能达到标准。Oltner 称，《Crusader Kings 3》大多数内容通常首先...",
+      "publishedRaw": "Tue, 08 Dec 2026 21:03:59 +0800",
+      "ts": 1796735039000,
       "date": "2026-12-08",
       "source": "Solidot",
-      "lang": "zh"
+      "lang": "zh",
+      "related": [
+        {
+          "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+          "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+          "source": "Ars Technica",
+          "date": "2026-12-08",
+          "score": 0.528,
+          "bigram": 0.432,
+          "keyword": 0.375,
+          "entity": 1,
+          "reason": "keyword+entity",
+          "topics": []
+        }
+      ]
     },
     {
       "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
@@ -606,38 +590,24 @@
       ]
     },
     {
-      "title": "苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store",
-      "link": "https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "门店即认知",
-      "publishedRaw": "Tue, 08 Dec 2026 01:48:02 +0000",
-      "ts": 1796694482000,
+      "title": "影石终于想明白了，自拍屏该怎么做",
+      "link": "https://www.ifanr.com/1699662?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "影石巧妙地把自拍屏、自拍杆、补光灯、手机支架和遥控器折叠在了一起。即便不拍照，它也能充当手机支架和磁吸卡包。既然用户愿意为自拍多带一件装备出门，那就尽可能用这一件装备，满足她们一整天的拍摄需求。",
+      "publishedRaw": "Tue, 08 Dec 2026 12:24:57 +0000",
+      "ts": 1796732697000,
       "date": "2026-12-08",
       "source": "爱范儿",
       "lang": "zh"
     },
     {
-      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
-      "link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-      "summary": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
-      "publishedRaw": "Mon, 07 Dec 2026 16:46:51 +0000",
-      "ts": 1796662011000,
+      "title": "The Commodore Callback is the coolest and most functional flip phone",
+      "link": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
+      "summary": "Under new ownership, Commodore is back to tackle the burden of constant connection with the Commodore Callback 8020 flip phone.",
+      "publishedRaw": "Tue, 08 Dec 2026 13:00:00 +0000",
+      "ts": 1796734800000,
       "date": "2026-12-08",
       "source": "TechCrunch",
-      "lang": "en",
-      "related": [
-        {
-          "title": "Kindle books are getting author commentaries",
-          "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-          "source": "The Verge",
-          "date": "2026-12-08",
-          "score": 0.723,
-          "bigram": 0.646,
-          "keyword": 0.667,
-          "entity": 1,
-          "reason": "keyword+entity-strong",
-          "topics": []
-        }
-      ]
+      "lang": "en"
     },
     {
       "title": "Here are the first photos from NASA’s new Roman Space Telescope",
@@ -686,11 +656,11 @@
       "lang": "en"
     },
     {
-      "title": "NASA’s Moon Base Isn’t Just for Science. It’s Also for a Whole Lot of Money",
-      "link": "https://www.cnet.com/science/space/moon-could-be-worth-300-billion-dollars/",
-      "summary": "The US government predicts a $300 billion economic boost by 2050.",
-      "publishedRaw": "2026-12-07T22:49:14Z",
-      "ts": 1796683754000,
+      "title": "Pinterest Is Pushing for More Offline Creativity, Even if Inspiration Comes From AI",
+      "link": "https://www.cnet.com/news/social-media/pinterest-ai-creativity-trends-2026/",
+      "summary": "Pinterest is a microcosm of the internet: It reports high user interest in offline experiences while struggling to address AI on its platform.",
+      "publishedRaw": "2026-12-08T11:00:00Z",
+      "ts": 1796727600000,
       "date": "2026-12-08",
       "source": "CNET",
       "lang": "en"
@@ -698,54 +668,54 @@
   ],
   "githubHot": [
     {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": "62,040",
+      "starsToday": "400",
+      "source": "GitHub Trending",
+      "chineseMeaning": "TypeScript 项目，可理解为：围绕“Chrome DevTools for coding agents”的开源项目。"
+    },
+    {
+      "name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "stars": "30,661",
+      "starsToday": "17",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Go 项目，主要方向：开发框架或工具库、云原生 / 运维基础设施。"
+    },
+    {
       "name": "RinDig/icm-architect",
       "url": "https://github.com/RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder i...",
       "language": "Python",
-      "stars": "9,516",
-      "starsToday": "1293",
+      "stars": "9,675",
+      "starsToday": "1704",
       "source": "GitHub Trending",
       "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
     },
     {
-      "name": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Appl...",
-      "language": "C++",
-      "stars": "57,123",
-      "starsToday": "2852",
-      "source": "GitHub Trending",
-      "chineseMeaning": "C++ 项目，主要方向：AI / 大模型。"
-    },
-    {
-      "name": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars": "92,180",
-      "starsToday": "573",
-      "source": "GitHub Trending",
-      "chineseMeaning": "C++ 项目，可理解为：围绕“Bitcoin Core integration/staging tree”的开源项目。"
-    },
-    {
-      "name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features...",
       "language": "TypeScript",
-      "stars": "21,118",
-      "starsToday": "1306",
+      "stars": "83,226",
+      "starsToday": "135",
       "source": "GitHub Trending",
-      "chineseMeaning": "TypeScript 项目，主要方向：网页 / 前端体验。"
+      "chineseMeaning": "TypeScript 项目，主要方向：AI / 大模型、云原生 / 运维基础设施。"
     },
     {
-      "name": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "stars": "33,270",
-      "starsToday": "582",
+      "name": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "language": "JavaScript",
+      "stars": "52,557",
+      "starsToday": "17",
       "source": "GitHub Trending",
-      "chineseMeaning": "TypeScript 项目，主要方向：AI / 大模型。"
+      "chineseMeaning": "JavaScript 项目，可理解为：围绕“Prettier is an opinionated code formatter.”的开源项目。"
     }
   ],
   "builderSignals": [
@@ -810,6 +780,45 @@
       "score": 85
     },
     {
+      "title": "有个朋友，已婚，分手十多年的前女友突然加好友诉苦婚姻，该如何对待",
+      "summary": "如题，朋友和前女友谈了几年，14 年买房买三金， 准备结婚，但是因为彩礼谈崩了，后来彻底分手，各种联系方式都删了，朋友回家相亲结婚生子，一切步入正轨。 几天前，突然一个微信好友申请，通过之后，她说了才知道是朋友前女友（谈的时候是 QQ 相识相知的，她不让朋友玩微信，那个摇一摇，...",
+      "link": "https://www.v2ex.com/t/1263104",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-08T08:43:00.000Z",
+      "date": "2026-12-08",
+      "points": 0,
+      "comments": 85,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活",
+      "summary": "身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活，以后年纪更大了谁来照顾。不必描述她与你的关系，只需要描述她的生活即可。 身边有 37 岁还没成婚的亲戚，想从当前退休女性身上，了解下未来会如何。",
+      "link": "https://www.v2ex.com/t/1262931",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-08T00:45:04.000Z",
+      "date": "2026-12-08",
+      "points": 0,
+      "comments": 83,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "为什么大家都在用 Tailscale，而不是功能看起来差不多的 ZeroTier？",
+      "summary": "最近折腾异地组网，把 ZeroTier 和 Tailscale 都装了一遍。 单看功能清单，两家其实高度重叠：免费额度、NAT 穿透、虚拟内网、ACL、子网路由、Exit Node / 网关、全平台客户端…… 但不管是看教程、问朋友还是翻帖子，最后被推荐的几乎都是 Tailsc...",
+      "link": "https://www.v2ex.com/t/1263051",
+      "source": "V2EX · 宽带症候群",
+      "publishedRaw": "2026-12-08T06:33:47.000Z",
+      "date": "2026-12-08",
+      "points": 0,
+      "comments": 60,
+      "demandType": "替代方案",
+      "opportunity": "整理竞品替代表、做迁移工具或对比页。",
+      "score": 85
+    },
+    {
       "title": "Ask HN: How to deal with AIs that pretend to be humans?",
       "summary": "",
       "link": "https://news.ycombinator.com/item?id=50805391",
@@ -817,54 +826,12 @@
       "publishedRaw": "2026-12-08T07:43:18Z",
       "date": "2026-12-08",
       "points": 1,
-      "comments": 3,
+      "comments": 4,
       "demandType": "操作难题",
       "opportunity": "做一键化工具、教程产品或自动化脚本。",
-      "score": 73
-    },
-    {
-      "title": "How to Defeat Copyright Abuse Serving Content via JavaScript?",
-      "summary": "",
-      "link": "https://news.ycombinator.com/item?id=50798424",
-      "source": "Hacker News Ask HN",
-      "publishedRaw": "2026-12-07T18:15:07Z",
-      "date": "2026-12-08",
-      "points": 3,
-      "comments": 0,
-      "demandType": "操作难题",
-      "opportunity": "做一键化工具、教程产品或自动化脚本。",
-      "score": 71
-    },
-    {
-      "title": "[CI Monitor] Daily Report - 2026-12-08",
-      "summary": "## ⚠️ Runner health These workflows are not getting runners, so they have no failures for the reports below to analyse. | Workflow | Runner...",
-      "link": "https://github.com/bingxche/sglang-ci-bot/issues/352",
-      "source": "GitHub Issue · bingxche/sglang-ci-bot",
-      "publishedRaw": "2026-12-08T00:16:05Z",
-      "date": "2026-12-08",
-      "points": 0,
-      "comments": 38,
-      "demandType": "自动化需求",
-      "opportunity": "把重复流程封装成工作流、浏览器插件或轻量 SaaS。",
-      "score": 60
-    },
-    {
-      "title": "fix LLM time metrics for claude backend",
-      "summary": "Using claude backend the LLM time in metrics is 0; we need to extract the proper value and compute the sum of all agent. ex: https://github...",
-      "link": "https://github.com/nebuko/nebuko/issues/1556",
-      "source": "GitHub Issue · nebuko/nebuko",
-      "publishedRaw": "2026-12-08T09:53:29Z",
-      "date": "2026-12-08",
-      "points": 0,
-      "comments": 24,
-      "demandType": "潜在需求",
-      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
-      "score": 60
+      "score": 74
     }
   ],
-  "sourceWarnings": [
-    "V2EX hot topics -> network error ECONNRESET",
-    "follow-builders Blog -> timeout after 30000ms"
-  ],
-  "markdown": "# 科技日报 · 2026-12-08\n\n生成时间：2026-12-08 18:34:15（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [黑客疑借 AI 连续攻破三家企业：一次比一次快，最短 6 分钟破解加密程序](https://www.ithome.com/1/038/777.htm)\n\n- 来源：IT之家 · 2026-12-08\n- 摘要：IT之家 12 月 8 日消息，当地时间 12 月 7 日，CrowdStrike 披露了一起涉及 AI 的黑客攻击案例。 据介绍，一名身份不明的攻击者疑似借助 AI 工具，在不到一周时间内连续入侵三家企业的 Apereo CAS 单点登录（SSO）系统，三次攻击分别发生在 10 月 4 日、5 日和 9 日。 CrowdStrike 指出，三次行动的执行...\n- 相关报道：[黑客疑借AI连续攻破三家企业 一次比一次快](https://www.cnbeta.com.tw/articles/tech/1589874.htm)\n\n### 2. [社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票](https://sspai.com/post/120201)\n\n- 来源：少数派 · 2026-12-08\n- 摘要：除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递\n\n### 3. [调查显示八成科技从业者认为 AI 增加了工作量和工作压力](https://www.solidot.org/story?sid=86112)\n\n- 来源：Solidot · 2026-12-08\n- 摘要：非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。59...\n\n### 4. [坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构](https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article)\n\n- 来源：InfoQ 中文 · 2026-12-08\n\n### 5. [阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发](https://www.qbitai.com/2026/12/515917.html)\n\n- 来源：量子位 · 2026-12-08\n- 摘要：45秒直出、70个全模态参考\n- 相关报道：[LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流](https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign)\n\n### 6. [苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store](https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-08\n- 摘要：门店即认知\n\n### 7. [Kindle books are getting their own version of a director’s commentary with ‘Author Notes’](https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/)\n\n- 来源：TechCrunch · 2026-12-08\n- 摘要：Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.\n- 相关报道：[Kindle books are getting author commentaries](https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries)\n\n### 8. [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos)\n\n- 来源：The Verge · 2026-12-08\n- 摘要：NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapi...\n- 相关报道：[NASA's Roman telescope opens its eyes to an infinitude of galactic wonders](https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/)、[NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy](https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/)\n\n### 9. [Recovered files expose years of bar exam tampering in Arkansas](https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/)\n\n- 来源：Ars Technica · 2026-12-08\n- 摘要：Alleged tampering went on for 5 years.\n\n### 10. [NASA’s Moon Base Isn’t Just for Science. It’s Also for a Whole Lot of Money](https://www.cnet.com/science/space/moon-could-be-worth-300-billion-dollars/)\n\n- 来源：CNET · 2026-12-08\n- 摘要：The US government predicts a $300 billion economic boost by 2050.\n\n## GitHub 热点（5 个）\n\n### 1. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)\n\n- 元信息：Python · Stars 9,516 · Today +1293 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder i...\n\n### 2. [Niko1221/Strata](https://github.com/Niko1221/Strata)\n\n- 元信息：C++ · Stars 57,123 · Today +2852 · GitHub Trending\n- 中文释义：C++ 项目，主要方向：AI / 大模型。\n- 原文简介：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Appl...\n\n### 3. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)\n\n- 元信息：C++ · Stars 92,180 · Today +573 · GitHub Trending\n- 中文释义：C++ 项目，可理解为：围绕“Bitcoin Core integration/staging tree”的开源项目。\n- 原文简介：Bitcoin Core integration/staging tree\n\n### 4. [thesysdev/openui](https://github.com/thesysdev/openui)\n\n- 元信息：TypeScript · Stars 21,118 · Today +1306 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：网页 / 前端体验。\n- 原文简介：The Open Standard for Generative UI\n\n### 5. [Infisical/infisical](https://github.com/Infisical/infisical)\n\n- 元信息：TypeScript · Stars 33,270 · Today +582 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型。\n- 原文简介：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\n\n## AI Builders 动态（5 条）\n\n### 1. [basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct](https://x.com/swyx/status/2130162035245937082)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct\n\n### 2. [i think it is interesting how codex suddenly stopped reporting daily growth numbers one d...](https://x.com/swyx/status/2130149628951793938)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it last updated chart fro...\n\n### 3. [@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7](https://x.com/swyx/status/2130027441737568402)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7\n\n### 4. [Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you cre...](https://x.com/joshwoodward/status/2130138895178506438)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin...\n\n### 5. [Most small businesses already have the photos and phone clips. Editing is the bottleneck....](https://x.com/joshwoodward/status/2130022205451026576)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo v...\n\n## 今日需求雷达（5 条）\n\n### 1. [让居民脚本主动使用同一套野外辅助设置](https://github.com/adwasd-dvd/stoneage-web/issues/305)\n\n- 需求强度：85/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · adwasd-dvd/stoneage-web · 2026-12-08\n- 原文摘要：承接 #61、#75、#72。用户要求居民想用时能够调用与真人一样的服务，保留居民自主决策。对照 3149bb56：原地及走动遇敌、脚本自动逃跑已经有实际服务端入口。战外自动恢复的准确阈值、药品与精灵选择仅有真人配置入口；脚本也不能显式关闭普通遇敌减免。验收：同一批原生药品和精...\n\n### 2. [Ask HN: How to deal with AIs that pretend to be humans?](https://news.ycombinator.com/item?id=50805391)\n\n- 需求强度：73/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n### 3. [How to Defeat Copyright Abuse Serving Content via JavaScript?](https://news.ycombinator.com/item?id=50798424)\n\n- 需求强度：71/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n### 4. [[CI Monitor\\] Daily Report - 2026-12-08](https://github.com/bingxche/sglang-ci-bot/issues/352)\n\n- 需求强度：60/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · bingxche/sglang-ci-bot · 2026-12-08\n- 原文摘要：## ⚠️ Runner health These workflows are not getting runners, so they have no failures for the reports below to analyse. | Workflow | Runner...\n\n### 5. [fix LLM time metrics for claude backend](https://github.com/nebuko/nebuko/issues/1556)\n\n- 需求强度：60/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · nebuko/nebuko · 2026-12-08\n- 原文摘要：Using claude backend the LLM time in metrics is 0; we need to extract the proper value and compute the sum of all agent. ex: https://github...\n\n## 过滤统计\n\n- 推广/优惠码条目：20 条\n- 摘要样板清洗：216 条\n\n## 数据源提示\n\n- V2EX hot topics -> network error ECONNRESET\n- follow-builders Blog -> timeout after 30000ms\n"
+  "sourceWarnings": [],
+  "markdown": "# 科技日报 · 2026-12-08\n\n生成时间：2026-12-08 21:55:17（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [苹果欧洲首家开发者中心在德国柏林启用，帮助开发者提升应用设计、质量和性能](https://www.ithome.com/1/038/835.htm)\n\n- 来源：IT之家 · 2026-12-08\n- 摘要：IT之家 12 月 8 日消息，苹果今日在德国柏林米特启用 Apple Developer Center，这是苹果在欧洲设立的首个开发者中心。欧洲各地开发者将能够在此接触苹果专家、参与相关活动，深入了解苹果最新的工具和技术。 据了解，该设施位于柏林米特区（IT之家注：Mitte），与位于库比蒂诺、上海、新加坡和班加罗尔的开发者中心齐名。该中心面向各个规模的...\n- 相关报道：[苹果首个欧洲开发者中心在柏林正式启用](https://www.cnbeta.com.tw/articles/tech/1589886.htm)\n\n### 2. [社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票](https://sspai.com/post/120201)\n\n- 来源：少数派 · 2026-12-08\n- 摘要：除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递\n\n### 3. [Paradox 承认《Crusader Kings 3》DLC 包含 AI 辅助文本](https://www.solidot.org/story?sid=86114)\n\n- 来源：Solidot · 2026-12-08\n- 摘要：Paradox 最近发布的《Crusader Kings 3》DLC《Silk and Silver》 在玩家中间引发了争议，原因是其文本被怀疑是 LLM 撰写的。上周五游戏总监 Alexander Oltner 在官方论坛承认在 AI 帮助下撰写了游戏文本，导致内容质量未能达到标准。Oltner 称，《Crusader Kings 3》大多数内容通常首先...\n- 相关报道：[Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious](https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/)\n\n### 4. [坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构](https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article)\n\n- 来源：InfoQ 中文 · 2026-12-08\n\n### 5. [阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发](https://www.qbitai.com/2026/12/515917.html)\n\n- 来源：量子位 · 2026-12-08\n- 摘要：45秒直出、70个全模态参考\n- 相关报道：[LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流](https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign)\n\n### 6. [影石终于想明白了，自拍屏该怎么做](https://www.ifanr.com/1699662?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-08\n- 摘要：影石巧妙地把自拍屏、自拍杆、补光灯、手机支架和遥控器折叠在了一起。即便不拍照，它也能充当手机支架和磁吸卡包。既然用户愿意为自拍多带一件装备出门，那就尽可能用这一件装备，满足她们一整天的拍摄需求。\n\n### 7. [The Commodore Callback is the coolest and most functional flip phone](https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/)\n\n- 来源：TechCrunch · 2026-12-08\n- 摘要：Under new ownership, Commodore is back to tackle the burden of constant connection with the Commodore Callback 8020 flip phone.\n\n### 8. [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos)\n\n- 来源：The Verge · 2026-12-08\n- 摘要：NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapi...\n- 相关报道：[NASA's Roman telescope opens its eyes to an infinitude of galactic wonders](https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/)、[NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy](https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/)\n\n### 9. [Recovered files expose years of bar exam tampering in Arkansas](https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/)\n\n- 来源：Ars Technica · 2026-12-08\n- 摘要：Alleged tampering went on for 5 years.\n\n### 10. [Pinterest Is Pushing for More Offline Creativity, Even if Inspiration Comes From AI](https://www.cnet.com/news/social-media/pinterest-ai-creativity-trends-2026/)\n\n- 来源：CNET · 2026-12-08\n- 摘要：Pinterest is a microcosm of the internet: It reports high user interest in offline experiences while struggling to address AI on its platform.\n\n## GitHub 热点（5 个）\n\n### 1. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)\n\n- 元信息：TypeScript · Stars 62,040 · Today +400 · GitHub Trending\n- 中文释义：TypeScript 项目，可理解为：围绕“Chrome DevTools for coding agents”的开源项目。\n- 原文简介：Chrome DevTools for coding agents\n\n### 2. [helm/helm](https://github.com/helm/helm)\n\n- 元信息：Go · Stars 30,661 · Today +17 · GitHub Trending\n- 中文释义：Go 项目，主要方向：开发框架或工具库、云原生 / 运维基础设施。\n- 原文简介：The Kubernetes Package Manager\n\n### 3. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)\n\n- 元信息：Python · Stars 9,675 · Today +1704 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder i...\n\n### 4. [ruvnet/ruflo](https://github.com/ruvnet/ruflo)\n\n- 元信息：TypeScript · Stars 83,226 · Today +135 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型、云原生 / 运维基础设施。\n- 原文简介：🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features...\n\n### 5. [prettier/prettier](https://github.com/prettier/prettier)\n\n- 元信息：JavaScript · Stars 52,557 · Today +17 · GitHub Trending\n- 中文释义：JavaScript 项目，可理解为：围绕“Prettier is an opinionated code formatter.”的开源项目。\n- 原文简介：Prettier is an opinionated code formatter.\n\n## AI Builders 动态（5 条）\n\n### 1. [basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct](https://x.com/swyx/status/2130162035245937082)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct\n\n### 2. [i think it is interesting how codex suddenly stopped reporting daily growth numbers one d...](https://x.com/swyx/status/2130149628951793938)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it last updated chart fro...\n\n### 3. [@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7](https://x.com/swyx/status/2130027441737568402)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7\n\n### 4. [Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you cre...](https://x.com/joshwoodward/status/2130138895178506438)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin...\n\n### 5. [Most small businesses already have the photos and phone clips. Editing is the bottleneck....](https://x.com/joshwoodward/status/2130022205451026576)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo v...\n\n## 今日需求雷达（5 条）\n\n### 1. [让居民脚本主动使用同一套野外辅助设置](https://github.com/adwasd-dvd/stoneage-web/issues/305)\n\n- 需求强度：85/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · adwasd-dvd/stoneage-web · 2026-12-08\n- 原文摘要：承接 #61、#75、#72。用户要求居民想用时能够调用与真人一样的服务，保留居民自主决策。对照 3149bb56：原地及走动遇敌、脚本自动逃跑已经有实际服务端入口。战外自动恢复的准确阈值、药品与精灵选择仅有真人配置入口；脚本也不能显式关闭普通遇敌减免。验收：同一批原生药品和精...\n\n### 2. [有个朋友，已婚，分手十多年的前女友突然加好友诉苦婚姻，该如何对待](https://www.v2ex.com/t/1263104)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 生活 · 2026-12-08\n- 原文摘要：如题，朋友和前女友谈了几年，14 年买房买三金， 准备结婚，但是因为彩礼谈崩了，后来彻底分手，各种联系方式都删了，朋友回家相亲结婚生子，一切步入正轨。 几天前，突然一个微信好友申请，通过之后，她说了才知道是朋友前女友（谈的时候是 QQ 相识相知的，她不让朋友玩微信，那个摇一摇，...\n\n### 3. [身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活](https://www.v2ex.com/t/1262931)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 生活 · 2026-12-08\n- 原文摘要：身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活，以后年纪更大了谁来照顾。不必描述她与你的关系，只需要描述她的生活即可。 身边有 37 岁还没成婚的亲戚，想从当前退休女性身上，了解下未来会如何。\n\n### 4. [为什么大家都在用 Tailscale，而不是功能看起来差不多的 ZeroTier？](https://www.v2ex.com/t/1263051)\n\n- 需求强度：85/100\n- 痛点类型：替代方案\n- 产品机会：整理竞品替代表、做迁移工具或对比页。\n- 来源：V2EX · 宽带症候群 · 2026-12-08\n- 原文摘要：最近折腾异地组网，把 ZeroTier 和 Tailscale 都装了一遍。 单看功能清单，两家其实高度重叠：免费额度、NAT 穿透、虚拟内网、ACL、子网路由、Exit Node / 网关、全平台客户端…… 但不管是看教程、问朋友还是翻帖子，最后被推荐的几乎都是 Tailsc...\n\n### 5. [Ask HN: How to deal with AIs that pretend to be humans?](https://news.ycombinator.com/item?id=50805391)\n\n- 需求强度：74/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n## 过滤统计\n\n- 推广/优惠码条目：16 条\n- 摘要样板清洗：214 条\n"
 }
