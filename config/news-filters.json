@@ -53,7 +53,8 @@
     "(?:Continue reading|Read more)\\b[\\s\\S]*$",
     "This article originally appeared on Engadget at[\\s\\S]*$",
     "The post .+ appeared first on .+$",
-    "让好想法不再「倒」在开机前"
+    "让好想法不再「倒」在开机前",
+    "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
   ],
   "cnEntities": [
     "苹果",
