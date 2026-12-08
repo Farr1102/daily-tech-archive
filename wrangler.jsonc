@@ -9,7 +9,7 @@
     "binding": "ASSETS"
   },
   "routes": [
-    { "pattern": "news.vortoy.com/*", "zone_name": "vortoy.com" }
+    { "pattern": "news.vortoy.com", "custom_domain": true }
   ],
   "workers_dev": true,
   "observability": {
