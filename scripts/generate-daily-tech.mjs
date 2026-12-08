@@ -569,7 +569,11 @@ function productSignature(title = '', options = {}) {
     const token = normalizeNumberToken(match[0]);
     if (!isYearToken(token) && !timeNumbers.has(token)) numbers.add(token);
   }
-  return { families, qualifiers, platforms, numbers };
+  const anchors = new Set();
+  for (const match of text.matchAll(/[a-z]+[-_]?\d+[a-z0-9.]*|\d+(?:\.\d+)?[a-z]+/g)) {
+    anchors.add(match[0].replace(/[-_]/g, ''));
+  }
+  return { families, qualifiers, platforms, numbers, anchors };
 }
 
 function productCompatible(a, b) {
@@ -577,15 +581,21 @@ function productCompatible(a, b) {
     const sharedPlatforms = [...a.platforms].filter((platform) => b.platforms.has(platform));
     if (sharedPlatforms.length === 0) return false;
   }
-  if (!a.families.size || !b.families.size) return true;
-  const sharedFamilies = [...a.families].filter((family) => b.families.has(family));
-  if (sharedFamilies.length === 0) return false;
-  const onlyA = [...a.qualifiers].filter((qualifier) => !b.qualifiers.has(qualifier));
-  const onlyB = [...b.qualifiers].filter((qualifier) => !a.qualifiers.has(qualifier));
-  if (onlyA.length > 0 || onlyB.length > 0) return false;
+  if (a.families.size && b.families.size) {
+    const sharedFamilies = [...a.families].filter((family) => b.families.has(family));
+    if (sharedFamilies.length === 0) return false;
+    const onlyA = [...a.qualifiers].filter((qualifier) => !b.qualifiers.has(qualifier));
+    const onlyB = [...b.qualifiers].filter((qualifier) => !a.qualifiers.has(qualifier));
+    if (onlyA.length > 0 || onlyB.length > 0) return false;
+  }
+  // 型号数字与字母锚点即使没有产品线命中也要比较：H200/B200、3nm/2nm、RTX 6090/6080。
   if (a.numbers.size && b.numbers.size) {
     const sharedNumbers = [...a.numbers].filter((number) => b.numbers.has(number));
     if (sharedNumbers.length === 0) return false;
+  }
+  if (a.anchors.size && b.anchors.size) {
+    const sharedAnchors = [...a.anchors].filter((anchor) => b.anchors.has(anchor));
+    if (sharedAnchors.length === 0) return false;
   }
   return true;
 }

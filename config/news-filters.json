@@ -256,7 +256,11 @@
     "seal",
     "rtx",
     "gemini",
-    "su7"
+    "su7",
+    "秦",
+    "麒麟",
+    "神行",
+    "鸿蒙"
   ],
   "productQualifiers": [
     "pro",
@@ -269,7 +273,8 @@
     "se",
     "fold",
     "flip",
-    "flash"
+    "flash",
+    "l"
   ],
   "productPlatforms": [
     "ios",
