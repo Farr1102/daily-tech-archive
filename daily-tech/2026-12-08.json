@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08 16:07:33",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 5,
+  "news": [
+    {
+      "title": "全球首艘风帆助力甲醇双燃料汽车滚装船“沪荣”轮在南通交付，首航将装载近 6000 辆车驶往巴西",
+      "link": "https://www.ithome.com/1/038/687.htm",
+      "summary": "IT之家 12 月 8 日消息，据央视新闻今日报道，全球首艘风帆助力甲醇双燃料动力汽车滚装船“沪荣”轮在江苏南通命名交付。 “沪荣”轮总长 199.9 米、型宽 37.7 米，设计载量为 7800 个标准车位，实际可装载 8102 辆车。全船有 13 层装载甲板，总装车面积 67076 平方米，相当于 9 个多标准足球场。该船可运输乘用车、纯电动汽车、卡车...",
+      "publishedRaw": "Tue, 08 Dec 2026 08:02:28 GMT",
+      "ts": 1796716948000,
+      "date": "2026-12-08",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+      "link": "https://sspai.com/post/120065",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "publishedRaw": "Tue, 08 Dec 2026 11:09:47 +0800",
+      "ts": 1796699387000,
+      "date": "2026-12-08",
+      "source": "少数派",
+      "lang": "zh"
+    },
+    {
+      "title": "美国可再生能源新增发电量十倍于化石燃料和核能",
+      "link": "https://www.solidot.org/story?sid=86108",
+      "summary": "据美国能源信息署的最新数据，今年前九个月美国天然气、核能和煤炭发电量增长了 9,561 GWh，仅为可再生能源发电增长量的十分之一。可再生能源发电量比 2025 年同期增长了近 11%，占总发电量的 27.6%，而一年前是 25.7%。可再生能源新增逾 62.3 GW 装机容量，是化石燃料和核能增长量的 20 多倍。能源信息署预计，未来不会有新增核能装机容...",
+      "publishedRaw": "Tue, 08 Dec 2026 15:33:18 +0800",
+      "ts": 1796715198000,
+      "date": "2026-12-08",
+      "source": "Solidot",
+      "lang": "zh"
+    },
+    {
+      "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+      "link": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "publishedRaw": "Tue, 08 Dec 2026 15:37:47 GMT",
+      "ts": 1796744267000,
+      "date": "2026-12-08",
+      "source": "InfoQ 中文",
+      "lang": "zh"
+    },
+    {
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "link": "https://www.qbitai.com/2026/12/515954.html",
+      "summary": "87美元搓出复杂3D大作",
+      "publishedRaw": "Tue, 08 Dec 2026 05:59:40 +0000",
+      "ts": 1796709580000,
+      "date": "2026-12-08",
+      "source": "量子位",
+      "lang": "zh"
+    },
+    {
+      "title": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
+      "link": "https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "让好想法不再「倒」在开机前 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "publishedRaw": "Tue, 08 Dec 2026 02:34:14 +0000",
+      "ts": 1796697254000,
+      "date": "2026-12-08",
+      "source": "爱范儿",
+      "lang": "zh"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "publishedRaw": "Mon, 07 Dec 2026 23:21:34 +0000",
+      "ts": 1796685694000,
+      "date": "2026-12-08",
+      "source": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny w...",
+      "publishedRaw": "2026-12-07T19:40:03-05:00",
+      "ts": 1796690403000,
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "One WhatsApp setting could be slowly filling up your phone",
+      "link": "https://www.engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone/",
+      "summary": "You really don't need all those memes your friends send you.",
+      "publishedRaw": "Tue, 08 Dec 2026 01:30:00 +0000",
+      "ts": 1796693400000,
+      "date": "2026-12-08",
+      "source": "Engadget",
+      "lang": "en"
+    },
+    {
+      "title": "Dell Coupon Codes: 20% Off for December 2026",
+      "link": "https://www.wired.com/story/dell-coupon-code/",
+      "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+      "publishedRaw": "Tue, 08 Dec 2026 06:00:00 +0000",
+      "ts": 1796709600000,
+      "date": "2026-12-08",
+      "source": "Wired",
+      "lang": "en"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder i...",
+      "language": "Python",
+      "stars": "9,344",
+      "starsToday": "1293",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Appl...",
+      "language": "C++",
+      "stars": "56,889",
+      "starsToday": "2852",
+      "source": "GitHub Trending",
+      "chineseMeaning": "C++ 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": "92,150",
+      "starsToday": "573",
+      "source": "GitHub Trending",
+      "chineseMeaning": "C++ 项目，可理解为：围绕“Bitcoin Core integration/staging tree”的开源项目。"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": "21,001",
+      "starsToday": "1306",
+      "source": "GitHub Trending",
+      "chineseMeaning": "TypeScript 项目，主要方向：网页 / 前端体验。"
+    },
+    {
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": "33,219",
+      "starsToday": "582",
+      "source": "GitHub Trending",
+      "chineseMeaning": "TypeScript 项目，主要方向：AI / 大模型。"
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct",
+      "summary": "basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct",
+      "author": "",
+      "link": "https://x.com/swyx/status/2130162035245937082",
+      "publishedRaw": "2026-12-08T04:46:20.000Z",
+      "date": "2026-12-08",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "i think it is interesting how codex suddenly stopped reporting daily growth numbers one d...",
+      "summary": "i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it last updated chart fro...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2130149628951793938",
+      "publishedRaw": "2026-12-08T03:57:02.000Z",
+      "date": "2026-12-08",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7",
+      "summary": "@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7",
+      "author": "",
+      "link": "https://x.com/swyx/status/2130027441737568402",
+      "publishedRaw": "2026-12-07T19:51:30.000Z",
+      "date": "2026-12-08",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you cre...",
+      "summary": "Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin...",
+      "author": "",
+      "link": "https://x.com/joshwoodward/status/2130138895178506438",
+      "publishedRaw": "2026-12-08T03:14:23.000Z",
+      "date": "2026-12-08",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Most small businesses already have the photos and phone clips. Editing is the bottleneck....",
+      "summary": "Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo v...",
+      "author": "",
+      "link": "https://x.com/joshwoodward/status/2130022205451026576",
+      "publishedRaw": "2026-12-07T19:30:42.000Z",
+      "date": "2026-12-08",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "让居民脚本主动使用同一套野外辅助设置",
+      "summary": "承接 #61、#75、#72。用户要求居民想用时能够调用与真人一样的服务，保留居民自主决策。对照 3149bb56：原地及走动遇敌、脚本自动逃跑已经有实际服务端入口。战外自动恢复的准确阈值、药品与精灵选择仅有真人配置入口；脚本也不能显式关闭普通遇敌减免。验收：同一批原生药品和精...",
+      "link": "https://github.com/adwasd-dvd/stoneage-web/issues/305",
+      "source": "GitHub Issue · adwasd-dvd/stoneage-web",
+      "publishedRaw": "2026-12-08T01:39:36Z",
+      "date": "2026-12-08",
+      "points": 0,
+      "comments": 23,
+      "demandType": "自动化需求",
+      "opportunity": "把重复流程封装成工作流、浏览器插件或轻量 SaaS。",
+      "score": 85
+    },
+    {
+      "title": "身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活",
+      "summary": "身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活，以后年纪更大了谁来照顾。不必描述她与你的关系，只需要描述她的生活即可。 身边有 37 岁还没成婚的亲戚，想从当前退休女性身上，了解下未来会如何。",
+      "link": "https://www.v2ex.com/t/1262931",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-08T00:45:04.000Z",
+      "date": "2026-12-08",
+      "points": 0,
+      "comments": 70,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "Exercise: Integrate MCP with Copilot",
+      "summary": "## Integrate MCP with Copilot 👋 Hey there @Beqqa94! Welcome to your Skills exercise! This exercise will help you learn how to expand GitHu...",
+      "link": "https://github.com/Beqqa94/MPC-with-copilot/issues/1",
+      "source": "GitHub Issue · Beqqa94/MPC-with-copilot",
+      "publishedRaw": "2026-12-08T01:16:10Z",
+      "date": "2026-12-08",
+      "points": 0,
+      "comments": 15,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 82
+    },
+    {
+      "title": "Ask HN: How to deal with AIs that pretend to be humans?",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=50805391",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-08T07:43:18Z",
+      "date": "2026-12-08",
+      "points": 1,
+      "comments": 1,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 69
+    },
+    {
+      "title": "How to Defeat Copyright Abuse Serving Content via JavaScript?",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=50798424",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-07T18:15:07Z",
+      "date": "2026-12-08",
+      "points": 2,
+      "comments": 0,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 69
+    }
+  ],
+  "sourceWarnings": [
+    "Ars Technica -> fetch failed"
+  ],
+  "markdown": "# 科技日报 · 2026-12-08\n\n生成时间：2026-12-08 16:07:33（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [全球首艘风帆助力甲醇双燃料汽车滚装船“沪荣”轮在南通交付，首航将装载近 6000 辆车驶往巴西](https://www.ithome.com/1/038/687.htm)\n\n- 来源：IT之家 · 2026-12-08\n- 摘要：IT之家 12 月 8 日消息，据央视新闻今日报道，全球首艘风帆助力甲醇双燃料动力汽车滚装船“沪荣”轮在江苏南通命名交付。 “沪荣”轮总长 199.9 米、型宽 37.7 米，设计载量为 7800 个标准车位，实际可装载 8102 辆车。全船有 13 层装载甲板，总装车面积 67076 平方米，相当于 9 个多标准足球场。该船可运输乘用车、纯电动汽车、卡车...\n\n### 2. [论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南](https://sspai.com/post/120065)\n\n- 来源：少数派 · 2026-12-08\n- 摘要：Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文\n\n### 3. [美国可再生能源新增发电量十倍于化石燃料和核能](https://www.solidot.org/story?sid=86108)\n\n- 来源：Solidot · 2026-12-08\n- 摘要：据美国能源信息署的最新数据，今年前九个月美国天然气、核能和煤炭发电量增长了 9,561 GWh，仅为可再生能源发电增长量的十分之一。可再生能源发电量比 2025 年同期增长了近 11%，占总发电量的 27.6%，而一年前是 25.7%。可再生能源新增逾 62.3 GW 装机容量，是化石燃料和核能增长量的 20 多倍。能源信息署预计，未来不会有新增核能装机容...\n\n### 4. [坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构](https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article)\n\n- 来源：InfoQ 中文 · 2026-12-08\n- 摘要：点击查看原文>\n\n### 5. [GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了](https://www.qbitai.com/2026/12/515954.html)\n\n- 来源：量子位 · 2026-12-08\n- 摘要：87美元搓出复杂3D大作\n\n### 6. [LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流](https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-08\n- 摘要：让好想法不再「倒」在开机前 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。\n\n### 7. [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)\n\n- 来源：TechCrunch · 2026-12-08\n- 摘要：Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.\n\n### 8. [Lego is beginning to ship 3D-printed parts, like this working clock gearbox](https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox)\n\n- 来源：The Verge · 2026-12-08\n- 摘要：The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny w...\n\n### 9. [One WhatsApp setting could be slowly filling up your phone](https://www.engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone/)\n\n- 来源：Engadget · 2026-12-08\n- 摘要：You really don't need all those memes your friends send you.\n\n### 10. [Dell Coupon Codes: 20% Off for December 2026](https://www.wired.com/story/dell-coupon-code/)\n\n- 来源：Wired · 2026-12-08\n- 摘要：Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.\n\n## GitHub 热点（5 个）\n\n### 1. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)\n\n- 元信息：Python · Stars 9,344 · Today +1293 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder i...\n\n### 2. [Niko1221/Strata](https://github.com/Niko1221/Strata)\n\n- 元信息：C++ · Stars 56,889 · Today +2852 · GitHub Trending\n- 中文释义：C++ 项目，主要方向：AI / 大模型。\n- 原文简介：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Appl...\n\n### 3. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)\n\n- 元信息：C++ · Stars 92,150 · Today +573 · GitHub Trending\n- 中文释义：C++ 项目，可理解为：围绕“Bitcoin Core integration/staging tree”的开源项目。\n- 原文简介：Bitcoin Core integration/staging tree\n\n### 4. [thesysdev/openui](https://github.com/thesysdev/openui)\n\n- 元信息：TypeScript · Stars 21,001 · Today +1306 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：网页 / 前端体验。\n- 原文简介：The Open Standard for Generative UI\n\n### 5. [Infisical/infisical](https://github.com/Infisical/infisical)\n\n- 元信息：TypeScript · Stars 33,219 · Today +582 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型。\n- 原文简介：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\n\n## AI Builders 动态（5 条）\n\n### 1. [basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct](https://x.com/swyx/status/2130162035245937082)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct\n\n### 2. [i think it is interesting how codex suddenly stopped reporting daily growth numbers one d...](https://x.com/swyx/status/2130149628951793938)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it last updated chart fro...\n\n### 3. [@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7](https://x.com/swyx/status/2130027441737568402)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7\n\n### 4. [Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you cre...](https://x.com/joshwoodward/status/2130138895178506438)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin...\n\n### 5. [Most small businesses already have the photos and phone clips. Editing is the bottleneck....](https://x.com/joshwoodward/status/2130022205451026576)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo v...\n\n## 今日需求雷达（5 条）\n\n### 1. [让居民脚本主动使用同一套野外辅助设置](https://github.com/adwasd-dvd/stoneage-web/issues/305)\n\n- 需求强度：85/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · adwasd-dvd/stoneage-web · 2026-12-08\n- 原文摘要：承接 #61、#75、#72。用户要求居民想用时能够调用与真人一样的服务，保留居民自主决策。对照 3149bb56：原地及走动遇敌、脚本自动逃跑已经有实际服务端入口。战外自动恢复的准确阈值、药品与精灵选择仅有真人配置入口；脚本也不能显式关闭普通遇敌减免。验收：同一批原生药品和精...\n\n### 2. [身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活](https://www.v2ex.com/t/1262931)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 生活 · 2026-12-08\n- 原文摘要：身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活，以后年纪更大了谁来照顾。不必描述她与你的关系，只需要描述她的生活即可。 身边有 37 岁还没成婚的亲戚，想从当前退休女性身上，了解下未来会如何。\n\n### 3. [Exercise: Integrate MCP with Copilot](https://github.com/Beqqa94/MPC-with-copilot/issues/1)\n\n- 需求强度：82/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：GitHub Issue · Beqqa94/MPC-with-copilot · 2026-12-08\n- 原文摘要：## Integrate MCP with Copilot 👋 Hey there @Beqqa94! Welcome to your Skills exercise! This exercise will help you learn how to expand GitHu...\n\n### 4. [Ask HN: How to deal with AIs that pretend to be humans?](https://news.ycombinator.com/item?id=50805391)\n\n- 需求强度：69/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n### 5. [How to Defeat Copyright Abuse Serving Content via JavaScript?](https://news.ycombinator.com/item?id=50798424)\n\n- 需求强度：69/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n## 数据源提示\n\n- Ars Technica -> fetch failed\n"
+}

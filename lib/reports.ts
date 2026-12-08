@@ -1,12 +1,21 @@
 import fs from "node:fs";
 import path from "node:path";
 
+export type RelatedReport = {
+  title: string;
+  link?: string;
+  source?: string;
+  date?: string;
+};
+
 export type NewsItem = {
   title: string;
   link?: string;
   summary?: string;
   date?: string;
   source?: string;
+  lang?: string;
+  related?: RelatedReport[];
 };
 
 export type GithubHotItem = {
@@ -93,6 +102,18 @@ export function getReportSummaries(): ReportSummary[] {
     firstNewsTitle: report.news[0]?.title,
     firstGithubName: report.githubHot[0]?.name,
   }));
+}
+
+export function sourceDistribution(report: DailyReport): string {
+  const counts = new Map<string, number>();
+  for (const item of report.news) {
+    const source = item.source || "未知来源";
+    counts.set(source, (counts.get(source) || 0) + 1);
+  }
+  return [...counts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([source, count]) => `${source} ${count}`)
+    .join(" · ");
 }
 
 export function formatDate(date: string) {

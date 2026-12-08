@@ -7,6 +7,7 @@ import {
   getReportDates,
   githubJsonUrl,
   githubMarkdownUrl,
+  sourceDistribution,
 } from "@/lib/reports";
 
 const externalLinkProps = {
@@ -67,6 +68,17 @@ export default async function ReportPage({ params }: PageProps) {
               <h2>科技新闻</h2>
               <p>{report.news.length} 条</p>
             </div>
+            <p className="sourceDist">来源分布：{sourceDistribution(report)}</p>
+            {report.sourceWarnings && report.sourceWarnings.length > 0 ? (
+              <details className="related sourceWarnings">
+                <summary>数据源提示 · {report.sourceWarnings.length}</summary>
+                <ul>
+                  {report.sourceWarnings.map((warning, warningIndex) => (
+                    <li key={`${warning}-${warningIndex}`}>{warning}</li>
+                  ))}
+                </ul>
+              </details>
+            ) : null}
             <div className="itemStack">
               {report.news.map((item, index) => (
                 <article className="itemCard" key={`${item.link || item.title}-${index}`}>
@@ -85,6 +97,25 @@ export default async function ReportPage({ params }: PageProps) {
                     <span>{item.source || "未知来源"}</span>
                     <span>{item.date || "日期未知"}</span>
                   </div>
+                  {item.related && item.related.length > 0 ? (
+                    <details className="related">
+                      <summary>相关报道 · {item.related.length}</summary>
+                      <ul>
+                        {item.related.map((rel, relIndex) => (
+                          <li key={`${rel.link || rel.title}-${relIndex}`}>
+                            {rel.link ? (
+                              <a href={rel.link} {...externalLinkProps}>
+                                {rel.title}
+                              </a>
+                            ) : (
+                              rel.title
+                            )}
+                            {rel.source ? <span className="relatedSource">{rel.source}</span> : null}
+                          </li>
+                        ))}
+                      </ul>
+                    </details>
+                  ) : null}
                 </article>
               ))}
             </div>

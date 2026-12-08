@@ -1,0 +1,27 @@
+{
+  "maxNews": 10,
+  "maxPerSource": 2,
+  "zhQuota": 6,
+  "enQuota": 4,
+  "timeoutMs": 10000,
+  "clusterThreshold": 0.72,
+  "sources": [
+    { "id": "ithome", "label": "IT之家", "url": "https://www.ithome.com/rss/", "lang": "zh" },
+    { "id": "sspai", "label": "少数派", "url": "https://sspai.com/feed", "lang": "zh" },
+    { "id": "solidot", "label": "Solidot", "url": "https://www.solidot.org/index.rss", "lang": "zh" },
+    { "id": "infoq", "label": "InfoQ 中文", "url": "https://www.infoq.cn/feed", "lang": "zh" },
+    { "id": "qbitai", "label": "量子位", "url": "https://www.qbitai.com/feed", "lang": "zh" },
+    { "id": "ifanr", "label": "爱范儿", "url": "https://www.ifanr.com/feed", "lang": "zh" },
+    { "id": "geekpark", "label": "极客公园", "url": "https://www.geekpark.net/rss", "lang": "zh" },
+    { "id": "oschina", "label": "开源中国", "url": "https://www.oschina.net/news/rss", "lang": "zh" },
+    { "id": "cnbeta", "label": "cnBeta", "url": "https://www.cnbeta.com.tw/backend.php", "lang": "zh" },
+    { "id": "techcrunch", "label": "TechCrunch", "url": "https://techcrunch.com/feed/", "lang": "en" },
+    { "id": "theverge", "label": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "lang": "en" },
+    { "id": "arstechnica", "label": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "lang": "en" },
+    { "id": "engadget", "label": "Engadget", "url": "https://www.engadget.com/rss.xml", "lang": "en" },
+    { "id": "wired", "label": "Wired", "url": "https://www.wired.com/feed/rss", "lang": "en" },
+    { "id": "mit-tr", "label": "MIT Technology Review", "url": "https://www.technologyreview.com/feed/", "lang": "en" },
+    { "id": "github-blog", "label": "GitHub Blog", "url": "https://github.blog/feed/", "lang": "en" },
+    { "id": "hn", "label": "Hacker News", "url": "https://hnrss.org/frontpage", "lang": "en" }
+  ]
+}

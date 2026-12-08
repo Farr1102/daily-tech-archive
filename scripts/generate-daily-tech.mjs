@@ -133,8 +133,9 @@ function uniqueBy(items, keyFn) {
 }
 
 async function fetchText(url, options = {}) {
+  const timeout = options.timeout || 30000;
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), options.timeout || 30000);
+  const timer = setTimeout(() => controller.abort(), timeout);
   try {
     const response = await fetch(url, {
       signal: controller.signal,
@@ -149,6 +150,11 @@ async function fetchText(url, options = {}) {
       throw new Error(`${response.status} ${response.statusText}: ${truncate(text, 160)}`);
     }
     return text;
+  } catch (error) {
+    if (error.name === 'AbortError') {
+      throw new Error(`timeout after ${timeout}ms`);
+    }
+    throw error;
   } finally {
     clearTimeout(timer);
   }
@@ -199,6 +205,7 @@ function parseFeed(xml, sourceName) {
         link: extractLink(block),
         summary: truncate(extractTag(block, 'description') || extractTag(block, 'summary') || extractTag(block, 'content'), 180),
         publishedRaw,
+        ts: Date.parse(publishedRaw) || 0,
         date: dateKeyFrom(publishedRaw),
         source: sourceName,
       };
@@ -206,34 +213,199 @@ function parseFeed(xml, sourceName) {
     .filter((item) => item.title && item.link);
 }
 
-async function collectNews(today) {
-  const rssSources = [
-    ['IT之家 RSS', 'https://www.ithome.com/rss/'],
-    ['GitHub Blog', 'https://github.blog/feed/'],
-  ];
+async function loadNewsConfig() {
+  const configPath = process.env.NEWS_SOURCES_CONFIG || path.join(process.cwd(), 'config', 'news-sources.json');
+  try {
+    const raw = await fs.readFile(configPath, 'utf8');
+    const config = JSON.parse(raw);
+    if (!Array.isArray(config.sources) || config.sources.length === 0) {
+      throw new Error('sources is empty');
+    }
+    return config;
+  } catch (error) {
+    warnings.push(`news config -> ${error.message || String(error)}`);
+    return { sources: [] };
+  }
+}
 
-  let candidates = [];
-  for (const [label, url] of rssSources) {
-    const items = await source(label, async () => parseFeed(await fetchText(url, { accept: 'application/rss+xml, application/xml, text/xml' }), label));
-    candidates = candidates.concat(items);
+function normalizeTitle(input = '') {
+  return String(input)
+    .toLowerCase()
+    .normalize('NFKC')
+    .replace(/[\p{P}\p{S}\s]+/gu, '')
+    .replace(/[^\p{L}\p{N}]/gu, '');
+}
+
+function bigrams(value) {
+  const grams = new Set();
+  if (value.length < 2) {
+    if (value) grams.add(value);
+    return grams;
+  }
+  for (let i = 0; i < value.length - 1; i += 1) grams.add(value.slice(i, i + 2));
+  return grams;
+}
+
+function titleSimilarity(a, b) {
+  if (!a || !b) return 0;
+  if (a === b) return 1;
+  const ga = bigrams(a);
+  const gb = bigrams(b);
+  if (ga.size === 0 || gb.size === 0) return 0;
+  let overlap = 0;
+  for (const gram of ga) if (gb.has(gram)) overlap += 1;
+  return (2 * overlap) / (ga.size + gb.size);
+}
+
+function clusterNews(items, threshold) {
+  const clusters = [];
+  for (const item of items) {
+    const target = normalizeTitle(item.title);
+    let placed = false;
+    for (const cluster of clusters) {
+      if (titleSimilarity(normalizeTitle(cluster.main.title), target) >= threshold) {
+        cluster.related.push(item);
+        placed = true;
+        break;
+      }
+    }
+    if (!placed) clusters.push({ main: item, related: [] });
+  }
+  return clusters;
+}
+
+function itemKey(item) {
+  return (item.link || '').toLowerCase() || normalizeTitle(item.title);
+}
+
+async function collectNews(today) {
+  const config = await loadNewsConfig();
+  const maxPerSource = numberEnv('MAX_PER_SOURCE', config.maxPerSource || 2);
+  const zhQuota = numberEnv('ZH_QUOTA', config.zhQuota || 6);
+  const enQuota = numberEnv('EN_QUOTA', config.enQuota || Math.max(0, MAX_NEWS - zhQuota));
+  const timeoutMs = numberEnv('SOURCE_TIMEOUT_MS', config.timeoutMs || 10000);
+  const clusterThreshold = numberEnv('CLUSTER_THRESHOLD', config.clusterThreshold || 0.72);
+
+  const fetchSource = async (sourceDef) => {
+    try {
+      const xml = await fetchText(sourceDef.url, {
+        timeout: timeoutMs,
+        accept: 'application/rss+xml, application/xml, text/xml',
+      });
+      const items = parseFeed(xml, sourceDef.label);
+      if (items.length === 0) {
+        warnings.push(`${sourceDef.label} -> no feed items parsed (response may not be RSS)`);
+      }
+      return items.map((item) => ({ ...item, lang: sourceDef.lang }));
+    } catch (error) {
+      warnings.push(`${sourceDef.label} -> ${error.message || String(error)}`);
+      return [];
+    }
+  };
+
+  const perSourceItems = await Promise.all(config.sources.map(fetchSource));
+
+  const todayItems = [];
+  const fillItems = [];
+  for (const items of perSourceItems) {
+    const sorted = items.slice().sort((a, b) => (b.ts || 0) - (a.ts || 0));
+    for (const item of sorted) {
+      if (item.date === today) todayItems.push(item);
+      else fillItems.push(item);
+    }
   }
 
-  const hnFrontPage = await source('Hacker News front page', async () => {
-    const data = await fetchJson('https://hn.algolia.com/api/v1/search?tags=front_page');
-    return (data.hits || []).map((hit) => ({
-      title: hit.title || hit.story_title || '',
-      link: hit.url || `https://news.ycombinator.com/item?id=${hit.objectID}`,
-      summary: `${hit.points || 0} points · ${hit.num_comments || 0} comments`,
-      publishedRaw: hit.created_at || '',
-      date: dateKeyFrom(hit.created_at),
-      source: 'Hacker News',
-    })).filter((item) => item.title && item.link);
-  });
-  candidates = candidates.concat(hnFrontPage);
+  const dedupToday = uniqueBy(todayItems, itemKey);
+  const dedupFill = uniqueBy(fillItems, itemKey);
+  const clusters = clusterNews(dedupToday, clusterThreshold);
 
-  candidates = uniqueBy(candidates, (item) => item.link || item.title);
-  const todayFirst = candidates.filter((item) => item.date === today);
-  return uniqueBy(todayFirst.concat(candidates), (item) => item.title).slice(0, MAX_NEWS);
+  const selected = [];
+  const perSourceCount = new Map();
+  let zhCount = 0;
+  let enCount = 0;
+
+  const groupBySource = (list) => {
+    const map = new Map();
+    for (const cluster of list) {
+      const source = cluster.main.source;
+      if (!map.has(source)) map.set(source, []);
+      map.get(source).push(cluster);
+    }
+    return map;
+  };
+
+  const rotatePick = (sourceGroups, quota, lang) => {
+    const sources = [...sourceGroups.keys()];
+    const nextIndex = new Map(sources.map((source) => [source, 0]));
+    let guard = 0;
+    let progress = true;
+    while (progress && guard < 1000) {
+      guard += 1;
+      progress = false;
+      for (const source of sources) {
+        if (selected.length >= MAX_NEWS) return;
+        if (lang === 'zh' && zhCount >= quota) return;
+        if (lang === 'en' && enCount >= quota) return;
+        const clustersOfSource = sourceGroups.get(source);
+        const index = nextIndex.get(source);
+        if (index >= clustersOfSource.length) continue;
+        if ((perSourceCount.get(source) || 0) >= maxPerSource) continue;
+        const cluster = clustersOfSource[index];
+        nextIndex.set(source, index + 1);
+        selected.push(cluster.main);
+        perSourceCount.set(source, (perSourceCount.get(source) || 0) + 1);
+        if (lang === 'zh') zhCount += 1;
+        else enCount += 1;
+        progress = true;
+      }
+    }
+  };
+
+  rotatePick(groupBySource(clusters.filter((cluster) => cluster.main.lang === 'zh')), zhQuota, 'zh');
+  rotatePick(groupBySource(clusters.filter((cluster) => cluster.main.lang === 'en')), enQuota, 'en');
+
+  const pickedKeys = new Set(selected.map(itemKey));
+
+  // Fill remaining slots from unselected cluster mains, still respecting the per-source cap.
+  for (const cluster of clusters) {
+    if (selected.length >= MAX_NEWS) break;
+    if (pickedKeys.has(itemKey(cluster.main))) continue;
+    if ((perSourceCount.get(cluster.main.source) || 0) >= maxPerSource) continue;
+    selected.push(cluster.main);
+    pickedKeys.add(itemKey(cluster.main));
+    perSourceCount.set(cluster.main.source, (perSourceCount.get(cluster.main.source) || 0) + 1);
+  }
+
+  // Fall back to older (non-today) candidates if still short.
+  for (const item of dedupFill) {
+    if (selected.length >= MAX_NEWS) break;
+    if (pickedKeys.has(itemKey(item))) continue;
+    if ((perSourceCount.get(item.source) || 0) >= maxPerSource) continue;
+    selected.push(item);
+    pickedKeys.add(itemKey(item));
+    perSourceCount.set(item.source, (perSourceCount.get(item.source) || 0) + 1);
+  }
+
+  // Last resort: relax the per-source cap if every source is already exhausted.
+  if (selected.length < MAX_NEWS) {
+    for (const item of dedupToday.concat(dedupFill)) {
+      if (selected.length >= MAX_NEWS) break;
+      if (pickedKeys.has(itemKey(item))) continue;
+      selected.push(item);
+      pickedKeys.add(itemKey(item));
+    }
+  }
+
+  const clusterByMain = new Map(clusters.map((cluster) => [itemKey(cluster.main), cluster]));
+  return selected.map((main) => {
+    const cluster = clusterByMain.get(itemKey(main));
+    const related = cluster
+      ? uniqueBy(cluster.related, itemKey)
+          .filter((rel) => itemKey(rel) !== itemKey(main))
+          .map((rel) => ({ title: rel.title, link: rel.link, source: rel.source, date: rel.date }))
+      : [];
+    return related.length > 0 ? { ...main, related } : main;
+  });
 }
 
 function cleanRepoDescription(input = '', repoName = '') {
@@ -533,6 +705,9 @@ function buildMarkdown(report) {
     lines.push('');
     lines.push(`- 来源：${[item.source, item.date || '日期未知'].filter(Boolean).join(' · ')}`);
     if (item.summary) lines.push(`- 摘要：${truncate(item.summary, 180)}`);
+    if (item.related && item.related.length > 0) {
+      lines.push(`- 相关报道：${item.related.map((rel) => markdownLink(rel.title, rel.link)).join('、')}`);
+    }
     lines.push('');
   });
 
@@ -653,7 +828,7 @@ function buildFeishuCard(report) {
     elements: [
       {
         tag: 'plain_text',
-        content: '数据源：IT之家、GitHub Blog、Hacker News、GitHub Trending/Search、follow-builders、V2EX。标题可点击打开原文。',
+        content: '数据源：多来源科技媒体聚合（见 config/news-sources.json）及 GitHub Trending/Search、follow-builders、V2EX。标题可点击打开原文。',
       },
     ],
   });

@@ -6,3 +6,5 @@ out
 .env*.local
 *.log
 daily-tech/.push-request.json
+
+tsconfig.tsbuildinfo
