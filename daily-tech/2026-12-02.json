@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02 04:23:19",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 2,
+  "news": [
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "link": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "242 points · 129 comments",
+      "publishedRaw": "2026-12-01T17:52:30Z",
+      "date": "2026-12-02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "240 points · 100 comments",
+      "publishedRaw": "2026-12-01T16:27:59Z",
+      "date": "2026-12-02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "link": "https://astral.sh/blog/ty-1.0",
+      "summary": "218 points · 48 comments",
+      "publishedRaw": "2026-12-01T16:55:20Z",
+      "date": "2026-12-02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+      "link": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+      "summary": "136 points · 21 comments",
+      "publishedRaw": "2026-12-01T17:14:13Z",
+      "date": "2026-12-02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Michael Caine has died",
+      "link": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "summary": "123 points · 86 comments",
+      "publishedRaw": "2026-12-01T17:09:12Z",
+      "date": "2026-12-02",
+      "source": "Hacker News"
+    },
+    {
+      "title": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱",
+      "link": "https://www.ithome.com/1/035/374.htm",
+      "summary": "IT之家 12 月 1 日消息，今日，长安启源 NEVO X 概念车在泰国车展迎来全球首秀。 该车定位 L4 级智能座舱概念产品，核心看点集中在“天枢未来座舱”的可折叠方向盘、可旋转零重力座椅和无 B 柱设计。 座舱布局方面，NEVO X 采用 4+2 灵活布局，通过座椅旋转和姿态变化，可在 4 座与 6 座模式间自由切换。长安启源表示，现有产品座舱布局相...",
+      "publishedRaw": "Tue, 01 Dec 2026 15:39:35 GMT",
+      "date": "2026-12-01",
+      "source": "IT之家 RSS"
+    },
+    {
+      "title": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞",
+      "link": "https://www.ithome.com/1/035/373.htm",
+      "summary": "IT之家 12 月 1 日消息，据科技媒体 Linuxiac 今天报道，OpenSSL 4.1.1 现已发布，共计修复 16 项安全漏洞，其中 3 项为中危漏洞，另外 13 项为低危漏洞， 建议所有用户尽快更新 。 据介绍，其中一项比较严重的漏洞（IT之家注：CVE-2026-120665）影响了启用加密客户端问候（ECH）时的服务器名称验证机制，攻击者可...",
+      "publishedRaw": "Tue, 01 Dec 2026 15:08:47 GMT",
+      "date": "2026-12-01",
+      "source": "IT之家 RSS"
+    },
+    {
+      "title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
+      "link": "https://www.ithome.com/1/035/372.htm",
+      "summary": "IT之家 12 月 1 日消息，日本最大电力生产企业 JERA 上周末发布声明，称公司遭遇数据泄露，黑客成功入侵其内部系统并窃取数据。 JERA 表示，黑客在此次攻击中窃取了 400 多项数据，被盗数据包括商业合作伙伴信息以及部分尚未具体披露的电子邮箱地址， 不涉及财务信息 。 JERA 强调，此次事故并没有影响其发电设施及电力供应业务。 IT之家注：JE...",
+      "publishedRaw": "Tue, 01 Dec 2026 14:56:23 GMT",
+      "date": "2026-12-01",
+      "source": "IT之家 RSS"
+    },
+    {
+      "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
+      "link": "https://www.ithome.com/1/035/371.htm",
+      "summary": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。 黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。 他强调，英伟达遵守所有...",
+      "publishedRaw": "Tue, 01 Dec 2026 14:56:22 GMT",
+      "date": "2026-12-01",
+      "source": "IT之家 RSS"
+    },
+    {
+      "title": "任天堂 Switch 2 新作《星之卡比：跃然世界》定档，2027 年 3 月 4 日发售",
+      "link": "https://www.ithome.com/1/035/365.htm",
+      "summary": "IT之家 12 月 1 日消息，任天堂今日宣布， 《星之卡比：跃然世界》游戏将于 2027 年 3 月 4 日正式发售 ，登陆 Switch 2 平台，数字版售价 69.99 美元 （IT之家注：现汇率约合 466.7 元人民币） /8,980 日元 （现汇率约合 374.8 元人民币） 。 IT之家了解到，《星之卡比：跃然世界》是《星之卡比》系列最新作，...",
+      "publishedRaw": "Tue, 01 Dec 2026 14:38:39 GMT",
+      "date": "2026-12-01",
+      "source": "IT之家 RSS"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24...",
+      "language": "Python",
+      "stars": "31,512",
+      "starsToday": "1590",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": "330,451",
+      "starsToday": "1020",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Shell 项目，主要方向：开发框架或工具库、命令行与开发者工具。"
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": "69,344",
+      "starsToday": "617",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型、命令行与开发者工具。"
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": "74,230",
+      "starsToday": "696",
+      "source": "GitHub Trending",
+      "chineseMeaning": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": "20,816",
+      "starsToday": "231",
+      "source": "GitHub Trending",
+      "chineseMeaning": "TypeScript 项目，可理解为：围绕“Cursor plugin specification and official plugins”的开源项目。"
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "4 years of chatgpt. i remember exactly where i was and what i was wearing. “low key resea...",
+      "summary": "4 years of chatgpt. i remember exactly where i was and what i was wearing. “low key research preview” my ass https://t.co/VxGw0wV8gc",
+      "author": "",
+      "link": "https://x.com/swyx/status/2127626224759714115",
+      "publishedRaw": "2026-12-01T04:49:56.000Z",
+      "date": "2026-12-01",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Global reset tomorrow around 4pm PST. We're so back",
+      "summary": "Global reset tomorrow around 4pm PST. We're so back",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2127647342405054646",
+      "publishedRaw": "2026-12-01T06:13:50.000Z",
+      "date": "2026-12-01",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Should we rebrand Codex to Cursor",
+      "summary": "Should we rebrand Codex to Cursor",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2127632122823549130",
+      "publishedRaw": "2026-12-01T05:13:22.000Z",
+      "date": "2026-12-01",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be...",
+      "summary": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally. h...",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2127630384460668973",
+      "publishedRaw": "2026-12-01T05:06:27.000Z",
+      "date": "2026-12-01",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Why is @theinformation still running this dumb ad? https://t.co/yM1GdIME6u",
+      "summary": "Why is @theinformation still running this dumb ad? https://t.co/yM1GdIME6u",
+      "author": "",
+      "link": "https://x.com/petergyang/status/2127608222068695370",
+      "publishedRaw": "2026-12-01T03:38:23.000Z",
+      "date": "2026-12-01",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "Ask HN: How to start digital journaling habit?",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=50716724",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-01T16:07:37Z",
+      "date": "2026-12-02",
+      "points": 1,
+      "comments": 0,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 65
+    },
+    {
+      "title": "焦虑症又有点严重了",
+      "summary": "之前发作过一段时间，相对严重，去看医生，开了点抗抑郁和焦虑的药，吃了一颗那个副作用差点没给我送走，吐了几次。坚决不吃了。 后面轮番发作，着实难受，心理咨询，八段锦，看各种书，儒释道里面都去找过解法。中西方文化都去扣过门。慢慢好转。好了比较长一段时间。 最近因为工作的原因，压力逐...",
+      "link": "https://www.v2ex.com/t/1261123",
+      "source": "V2EX · 职场话题",
+      "publishedRaw": "2026-12-01T01:08:07.000Z",
+      "date": "2026-12-01",
+      "points": 0,
+      "comments": 135,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 85
+    }
+  ],
+  "sourceWarnings": [],
+  "markdown": "# 科技日报 · 2026-12-02\n\n生成时间：2026-12-02 04:23:19（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)\n\n- 来源：Hacker News · 2026-12-02\n- 摘要：242 points · 129 comments\n\n### 2. [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)\n\n- 来源：Hacker News · 2026-12-02\n- 摘要：240 points · 100 comments\n\n### 3. [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0)\n\n- 来源：Hacker News · 2026-12-02\n- 摘要：218 points · 48 comments\n\n### 4. [Backblaze sending the names of files on B2 to an ad tracker again](https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b)\n\n- 来源：Hacker News · 2026-12-02\n- 摘要：136 points · 21 comments\n\n### 5. [Michael Caine has died](https://deadline.com/2026/12/michael-caine-dead-2-1237237066/)\n\n- 来源：Hacker News · 2026-12-02\n- 摘要：123 points · 86 comments\n\n### 6. [长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱](https://www.ithome.com/1/035/374.htm)\n\n- 来源：IT之家 RSS · 2026-12-01\n- 摘要：IT之家 12 月 1 日消息，今日，长安启源 NEVO X 概念车在泰国车展迎来全球首秀。 该车定位 L4 级智能座舱概念产品，核心看点集中在“天枢未来座舱”的可折叠方向盘、可旋转零重力座椅和无 B 柱设计。 座舱布局方面，NEVO X 采用 4+2 灵活布局，通过座椅旋转和姿态变化，可在 4 座与 6 座模式间自由切换。长安启源表示，现有产品座舱布局相...\n\n### 7. [OpenSSL 4.1.1 发布，修复 16 个安全漏洞](https://www.ithome.com/1/035/373.htm)\n\n- 来源：IT之家 RSS · 2026-12-01\n- 摘要：IT之家 12 月 1 日消息，据科技媒体 Linuxiac 今天报道，OpenSSL 4.1.1 现已发布，共计修复 16 项安全漏洞，其中 3 项为中危漏洞，另外 13 项为低危漏洞， 建议所有用户尽快更新 。 据介绍，其中一项比较严重的漏洞（IT之家注：CVE-2026-120665）影响了启用加密客户端问候（ECH）时的服务器名称验证机制，攻击者可...\n\n### 8. [日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取](https://www.ithome.com/1/035/372.htm)\n\n- 来源：IT之家 RSS · 2026-12-01\n- 摘要：IT之家 12 月 1 日消息，日本最大电力生产企业 JERA 上周末发布声明，称公司遭遇数据泄露，黑客成功入侵其内部系统并窃取数据。 JERA 表示，黑客在此次攻击中窃取了 400 多项数据，被盗数据包括商业合作伙伴信息以及部分尚未具体披露的电子邮箱地址， 不涉及财务信息 。 JERA 强调，此次事故并没有影响其发电设施及电力供应业务。 IT之家注：JE...\n\n### 9. [英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片](https://www.ithome.com/1/035/371.htm)\n\n- 来源：IT之家 RSS · 2026-12-01\n- 摘要：IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。 黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。 他强调，英伟达遵守所有...\n\n### 10. [任天堂 Switch 2 新作《星之卡比：跃然世界》定档，2027 年 3 月 4 日发售](https://www.ithome.com/1/035/365.htm)\n\n- 来源：IT之家 RSS · 2026-12-01\n- 摘要：IT之家 12 月 1 日消息，任天堂今日宣布， 《星之卡比：跃然世界》游戏将于 2027 年 3 月 4 日正式发售 ，登陆 Switch 2 平台，数字版售价 69.99 美元 （IT之家注：现汇率约合 466.7 元人民币） /8,980 日元 （现汇率约合 374.8 元人民币） 。 IT之家了解到，《星之卡比：跃然世界》是《星之卡比》系列最新作，...\n\n## GitHub 热点（5 个）\n\n### 1. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)\n\n- 元信息：Python · Stars 31,512 · Today +1590 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24...\n\n### 2. [obra/superpowers](https://github.com/obra/superpowers)\n\n- 元信息：Shell · Stars 330,451 · Today +1020 · GitHub Trending\n- 中文释义：Shell 项目，主要方向：开发框架或工具库、命令行与开发者工具。\n- 原文简介：An agentic skills framework & software development methodology that works.\n\n### 3. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)\n\n- 元信息：Python · Stars 69,344 · Today +617 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、命令行与开发者工具。\n- 原文简介：\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\n### 4. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)\n\n- 元信息：Python · Stars 74,230 · Today +696 · GitHub Trending\n- 中文释义：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n- 原文简介：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\n### 5. [cursor/plugins](https://github.com/cursor/plugins)\n\n- 元信息：TypeScript · Stars 20,816 · Today +231 · GitHub Trending\n- 中文释义：TypeScript 项目，可理解为：围绕“Cursor plugin specification and official plugins”的开源项目。\n- 原文简介：Cursor plugin specification and official plugins\n\n## AI Builders 动态（5 条）\n\n### 1. [4 years of chatgpt. i remember exactly where i was and what i was wearing. “low key resea...](https://x.com/swyx/status/2127626224759714115)\n\n- 来源：follow-builders X · 2026-12-01\n- 摘要：4 years of chatgpt. i remember exactly where i was and what i was wearing. “low key research preview” my ass https://t.co/VxGw0wV8gc\n\n### 2. [Global reset tomorrow around 4pm PST. We're so back](https://x.com/thsottiaux/status/2127647342405054646)\n\n- 来源：follow-builders X · 2026-12-01\n- 摘要：Global reset tomorrow around 4pm PST. We're so back\n\n### 3. [Should we rebrand Codex to Cursor](https://x.com/thsottiaux/status/2127632122823549130)\n\n- 来源：follow-builders X · 2026-12-01\n- 摘要：Should we rebrand Codex to Cursor\n\n### 4. [2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be...](https://x.com/thsottiaux/status/2127630384460668973)\n\n- 来源：follow-builders X · 2026-12-01\n- 摘要：2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally. h...\n\n### 5. [Why is @theinformation still running this dumb ad? https://t.co/yM1GdIME6u](https://x.com/petergyang/status/2127608222068695370)\n\n- 来源：follow-builders X · 2026-12-01\n- 摘要：Why is @theinformation still running this dumb ad? https://t.co/yM1GdIME6u\n\n## 今日需求雷达（2 条）\n\n### 1. [Ask HN: How to start digital journaling habit?](https://news.ycombinator.com/item?id=50716724)\n\n- 需求强度：65/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-02\n\n### 2. [焦虑症又有点严重了](https://www.v2ex.com/t/1261123)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 职场话题 · 2026-12-01\n- 原文摘要：之前发作过一段时间，相对严重，去看医生，开了点抗抑郁和焦虑的药，吃了一颗那个副作用差点没给我送走，吐了几次。坚决不吃了。 后面轮番发作，着实难受，心理咨询，八段锦，看各种书，儒释道里面都去找过解法。中西方文化都去扣过门。慢慢好转。好了比较长一段时间。 最近因为工作的原因，压力逐...\n"
+}
