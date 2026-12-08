@@ -3,7 +3,7 @@
   "maxPerSource": 2,
   "zhQuota": 6,
   "enQuota": 4,
-  "timeoutMs": 10000,
+  "timeoutMs": 15000,
   "clusterThreshold": 0.72,
   "sources": [
     {
@@ -57,8 +57,9 @@
     {
       "id": "cnbeta",
       "label": "cnBeta",
-      "url": "https://www.cnbeta.com.tw/backend.php",
-      "lang": "zh"
+      "url": "https://rss.cnbeta.com.tw/",
+      "lang": "zh",
+      "timeoutMs": 15000
     },
     {
       "id": "techcrunch",
@@ -79,16 +80,18 @@
       "lang": "en"
     },
     {
-      "id": "engadget",
-      "label": "Engadget",
-      "url": "https://www.engadget.com/rss.xml",
-      "lang": "en"
+      "id": "cnet",
+      "label": "CNET",
+      "url": "https://www.cnet.com/rss/news/",
+      "lang": "en",
+      "timeoutMs": 15000
     },
     {
       "id": "wired",
       "label": "Wired",
       "url": "https://www.wired.com/feed/rss",
-      "lang": "en"
+      "lang": "en",
+      "timeoutMs": 20000
     },
     {
       "id": "mit-tr",
@@ -106,7 +109,8 @@
       "id": "hn",
       "label": "Hacker News",
       "url": "https://hnrss.org/frontpage",
-      "lang": "en"
+      "lang": "en",
+      "timeoutMs": 20000
     }
   ],
   "clusterMinKeywordOverlap": 0.3,

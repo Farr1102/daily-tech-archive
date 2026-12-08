@@ -591,13 +591,22 @@ function eventMatch(a, b, options = {}) {
   return { matched, reason, bigram, keyword, entity, sharedTopic };
 }
 
+function isDigestTitle(title = '') {
+  return /早报|派早报|晚报|日报|周报|简报/.test(String(title));
+}
+
 function clusterNews(items, options = {}) {
   const clusters = [];
   for (const item of items) {
+    // 早报/日报是多条事件的合集，不参与事件聚类，避免把整份摘要挂成主条。
+    if (isDigestTitle(item.title)) {
+      clusters.push({ main: item, related: [] });
+      continue;
+    }
     let placed = false;
     for (const cluster of clusters) {
       // 只聚合同一事件在不同来源的报道；同源相似标题可能是同公司不同事件。
-      if (cluster.main.source === item.source) continue;
+      if (cluster.main.source === item.source || isDigestTitle(cluster.main.title)) continue;
       if (eventMatch(cluster.main.title, item.title, options).matched) {
         cluster.related.push(item);
         placed = true;
@@ -640,7 +649,7 @@ async function collectNews(today) {
   const fetchSource = async (sourceDef) => {
     try {
       const { text, contentType } = await requestText(sourceDef.url, {
-        timeout: timeoutMs,
+        timeout: sourceDef.timeoutMs || timeoutMs,
         accept: 'application/rss+xml, application/xml, text/xml',
       });
       const items = parseFeed(text, sourceDef.label, filters);
@@ -698,6 +707,10 @@ async function collectNews(today) {
       const source = cluster.main.source;
       if (!map.has(source)) map.set(source, []);
       map.get(source).push(cluster);
+    }
+    // 同一来源优先取带「相关报道」的簇，让跨源同事件在当期就能展示。
+    for (const clusters of map.values()) {
+      clusters.sort((a, b) => b.related.length - a.related.length);
     }
     return map;
   };
