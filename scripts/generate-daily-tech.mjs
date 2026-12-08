@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 const TIMEZONE = 'Asia/Shanghai';
 const TIMEZONE_LABEL = '北京时间 UTC+8';
@@ -14,6 +15,25 @@ const MAX_BUILDERS = numberEnv('MAX_BUILDERS', 5);
 const MAX_DEMANDS = numberEnv('MAX_DEMANDS', 5);
 
 const warnings = [];
+const selectionStats = {
+  availableSources: 0,
+  relaxedPerSourceCap: false,
+};
+
+// 过滤与实体规则从 config/news-filters.json 读取；默认值为空，配置缺失时不会静默套用旧规则。
+const FILTERS_CONFIG_PATH = process.env.NEWS_FILTERS_CONFIG || path.join(process.cwd(), 'config', 'news-filters.json');
+const DEFAULT_FILTERS = {
+  promoTitlePatterns: [],
+  promoSummaryPatterns: [],
+  promoUrlPatterns: [],
+  boilerplatePatterns: [],
+  cnEntities: [],
+  enEntities: [],
+};
+const filterStats = {
+  promo: { count: 0, bySource: {}, items: [] },
+  boilerplate: { count: 0, bySource: {}, items: [] },
+};
 
 function numberEnv(name, fallback) {
   const value = Number(process.env[name]);
@@ -120,6 +140,100 @@ function hasChinese(input = '') {
   return /[\u4e00-\u9fff]/.test(String(input));
 }
 
+function compilePatterns(patterns = [], flags = 'i', label = 'filters') {
+  return patterns
+    .map((pattern) => {
+      try {
+        return { pattern, regex: new RegExp(pattern, flags) };
+      } catch (error) {
+        warnings.push(`${label} -> invalid pattern ${pattern}: ${error.message}`);
+        return null;
+      }
+    })
+    .filter(Boolean);
+}
+
+async function loadFilters() {
+  let config = {};
+  try {
+    config = JSON.parse(await fs.readFile(FILTERS_CONFIG_PATH, 'utf8'));
+  } catch (error) {
+    warnings.push(`filters config -> ${error.message || String(error)}`);
+  }
+  const merged = { ...DEFAULT_FILTERS, ...config };
+  return {
+    promoTitle: compilePatterns(merged.promoTitlePatterns, 'i', 'filters.promoTitlePatterns'),
+    promoSummary: compilePatterns(merged.promoSummaryPatterns, 'i', 'filters.promoSummaryPatterns'),
+    promoUrl: compilePatterns(merged.promoUrlPatterns, 'i', 'filters.promoUrlPatterns'),
+    boilerplate: compilePatterns(merged.boilerplatePatterns, 'gi', 'filters.boilerplatePatterns'),
+    cnEntities: merged.cnEntities || [],
+    enEntities: merged.enEntities || [],
+  };
+}
+
+function matchRule(text, rules = []) {
+  const value = String(text || '');
+  if (!value) return '';
+  for (const rule of rules) {
+    rule.regex.lastIndex = 0;
+    if (rule.regex.test(value)) return rule.pattern;
+  }
+  return '';
+}
+
+function recordPromoFiltered(item, reason) {
+  filterStats.promo.count += 1;
+  const source = item.source || '未知来源';
+  filterStats.promo.bySource[source] = (filterStats.promo.bySource[source] || 0) + 1;
+  if (filterStats.promo.items.length < 50) {
+    filterStats.promo.items.push({ source, title: item.title, link: item.link, reason });
+  }
+}
+
+function recordBoilerplateClean(source, title, removed) {
+  filterStats.boilerplate.count += 1;
+  filterStats.boilerplate.bySource[source] = (filterStats.boilerplate.bySource[source] || 0) + 1;
+  if (filterStats.boilerplate.items.length < 50) {
+    filterStats.boilerplate.items.push({ source, title, removed });
+  }
+}
+
+function resetFilterStats() {
+  filterStats.promo = { count: 0, bySource: {}, items: [] };
+  filterStats.boilerplate = { count: 0, bySource: {}, items: [] };
+}
+
+// 站点样板与关注引导：只删模板，不动正文。返回清洗后的摘要与被删除的规则，便于归档统计。
+function cleanSummary(input = '', filters = {}) {
+  let value = clean(input);
+  const removed = [];
+  for (const rule of filters.boilerplate || []) {
+    const matches = value.match(rule.regex);
+    if (!matches) continue;
+    value = value.replace(rule.regex, ' ');
+    removed.push(rule.pattern);
+  }
+  value = value
+    .replace(/\[?\s*(?:…+|\.{3,})\s*\]?/g, ' ')
+    .replace(/\s+/g, ' ')
+    .replace(/^[\s>·•\-–—|:：,，.。;；]+/u, '')
+    .replace(/[\s>·•\-–—|:：,，;；]+$/u, '')
+    .trim();
+  if (value.length < 4 || !/[\p{L}\p{N}]/u.test(value)) return { value: '', removed };
+  return { value, removed };
+}
+
+// 优惠码 / 返利 / 促销类条目：标题、链接或强推广摘要命中即整条丢弃。
+function isPromotionalItem(item, filters = {}) {
+  const titleHit = matchRule(item.title, filters.promoTitle);
+  if (titleHit) return { promo: true, reason: `title matched ${titleHit}` };
+  const urlHit = matchRule(item.link, filters.promoUrl);
+  if (urlHit) return { promo: true, reason: `link matched ${urlHit}` };
+  const summaryHit = matchRule(item.summary, filters.promoSummary);
+  if (summaryHit) return { promo: true, reason: `summary matched ${summaryHit}` };
+  return { promo: false, reason: '' };
+}
+
 function uniqueBy(items, keyFn) {
   const seen = new Set();
   const result = [];
@@ -132,7 +246,14 @@ function uniqueBy(items, keyFn) {
   return result;
 }
 
-async function fetchText(url, options = {}) {
+function describeNetworkError(error) {
+  const code = error?.cause?.code || error?.code;
+  if (code) return `network error ${code}`;
+  const cause = error?.cause?.message || error?.message || String(error);
+  return `network error ${cause}`;
+}
+
+async function requestText(url, options = {}) {
   const timeout = options.timeout || 30000;
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeout);
@@ -147,25 +268,42 @@ async function fetchText(url, options = {}) {
     });
     const text = await response.text();
     if (!response.ok) {
-      throw new Error(`${response.status} ${response.statusText}: ${truncate(text, 160)}`);
+      const snippet = truncate(text, 120);
+      const error = new Error(`HTTP ${response.status} ${response.statusText}${snippet ? `: ${snippet}` : ''}`);
+      error.status = response.status;
+      throw error;
     }
-    return text;
+    return {
+      text,
+      status: response.status,
+      contentType: response.headers.get('content-type') || '',
+    };
   } catch (error) {
     if (error.name === 'AbortError') {
       throw new Error(`timeout after ${timeout}ms`);
     }
-    throw error;
+    if (error.status) throw error;
+    throw new Error(describeNetworkError(error));
   } finally {
     clearTimeout(timer);
   }
 }
 
+async function fetchText(url, options = {}) {
+  const { text } = await requestText(url, options);
+  return text;
+}
+
 async function fetchJson(url, options = {}) {
-  const text = await fetchText(url, {
+  const { text } = await requestText(url, {
     ...options,
     accept: options.accept || 'application/json',
   });
-  return JSON.parse(text);
+  try {
+    return JSON.parse(text);
+  } catch (error) {
+    throw new Error(`invalid JSON: ${error.message}`);
+  }
 }
 
 async function source(label, task, fallback = []) {
@@ -190,7 +328,7 @@ function extractLink(block) {
   return href ? decodeHtml(href[1]).trim() : '';
 }
 
-function parseFeed(xml, sourceName) {
+function parseFeed(xml, sourceName, filters = {}) {
   const blocks = xml.match(/<item\b[\s\S]*?<\/item>/gi) || xml.match(/<entry\b[\s\S]*?<\/entry>/gi) || [];
   return blocks
     .map((block) => {
@@ -200,10 +338,17 @@ function parseFeed(xml, sourceName) {
         extractTag(block, 'updated') ||
         extractTag(block, 'dc:date');
 
+      const title = extractTag(block, 'title');
+      const rawSummary = extractTag(block, 'description') || extractTag(block, 'summary') || extractTag(block, 'content');
+      const summaryResult = cleanSummary(rawSummary, filters);
+      if (summaryResult.removed.length > 0) {
+        recordBoilerplateClean(sourceName, title, summaryResult.removed);
+      }
+
       return {
-        title: extractTag(block, 'title'),
+        title,
         link: extractLink(block),
-        summary: truncate(extractTag(block, 'description') || extractTag(block, 'summary') || extractTag(block, 'content'), 180),
+        summary: truncate(summaryResult.value, 180),
         publishedRaw,
         ts: Date.parse(publishedRaw) || 0,
         date: dateKeyFrom(publishedRaw),
@@ -257,13 +402,141 @@ function titleSimilarity(a, b) {
   return (2 * overlap) / (ga.size + gb.size);
 }
 
-function clusterNews(items, threshold) {
+// 标题里的泛词：报告动词、连接词、通用词，不参与事件匹配。
+const TITLE_STOPWORDS = new Set([
+  'the', 'a', 'an', 'and', 'or', 'for', 'with', 'of', 'to', 'in', 'on', 'at', 'by', 'from', 'as', 'is', 'are',
+  'was', 'were', 'be', 'been', 'new', 'now', 'how', 'why', 'what', 'when', 'who', 'which', 'this', 'that',
+  'these', 'those', 'its', 'it', 'his', 'her', 'their', 'our', 'your', 'you', 'we', 'they', 'he', 'she',
+  'but', 'not', 'than', 'then', 'so', 'if', 'into', 'over', 'after', 'before', 'about', 'more', 'most',
+  'can', 'will', 'would', 'could', 'should', 'may', 'might', 'has', 'have', 'had', 'do', 'does', 'did',
+  'say', 'says', 'said', 'get', 'gets', 'getting', 'got', 'come', 'comes', 'bring', 'brings', 'add', 'adds',
+  'make', 'makes', 'use', 'uses', 'offer', 'offers', 'here', 'while', 'via', 'vs', 'versus', 'just', 'also',
+  'first', 'best', 'top', 'launch', 'launches', 'launched', 'announce', 'announces', 'announced', 'unveil',
+  'unveils', 'unveiled', 'release', 'releases', 'released', 'introduce', 'introduces', 'introduced', 'reveal',
+  'reveals', 'revealed', 'debut', 'debuts', 'ai', 'own', 'director', 'commentary', 'author',
+  'pro', 'max', 'plus', 'mini', 'air', 'ultra', 'lite', 'se', 'edition',
+]);
+
+const TITLE_GENERIC_PHRASES = /新一代|正式|全新|新款|发布|推出|宣布|带来|亮相|上市|开售|今日|昨日|消息|报道|据悉|目前|已经|可以|如何|为什么|什么|我们|他们|以及|进行|一个|这款|那款|首次|开始|即将|计划|表示|认为|回应|官宣|最新|重磅|突发|快讯|昨日/g;
+
+const CJK_STOP_GRAMS = new Set([
+  '消息', '报道', '今日', '昨日', '今天', '昨天', '本周', '上周', '公司', '用户', '一个', '进行',
+  '支持', '以及', '已经', '首次', '首款', '计划', '市场', '产品', '技术', '数据', '服务', '平台',
+  '系统', '版本', '功能', '问题', '影响', '报告', '增长', '下降', '全球', '科技', '智能', '亮相',
+  '公布', '曝光', '官宣', '发售', '上市', '开启', '带来', '成为', '可以', '如何', '什么', '为什么',
+  '这个', '那个', '没有', '不是', '就是', '还是', '可能', '预计', '目前', '今年', '去年', '明年',
+  '美国', '中国', '旗下', '联合', '首作', '实测', '杀入', '新顶', '顶流', '再度', '一镜', '到底',
+  '秒一', '镜到', '底杀',
+]);
+
+function normalizeNumberToken(token) {
+  if (/^\d+(?:\.\d+)+$/.test(token)) {
+    const parts = token.split('.');
+    while (parts.length > 1 && parts[parts.length - 1] === '0') parts.pop();
+    return parts.join('.');
+  }
+  return token;
+}
+
+function isYearToken(token) {
+  return /^\d{4}$/.test(token) && Number(token) >= 2000 && Number(token) <= 2099;
+}
+
+// 把标题拆成「可比较的关键词」：英文/型号词 + 中文双字词，去掉报告动词与泛词。
+function contentTokens(title = '') {
+  const text = String(title).toLowerCase().normalize('NFKC');
+  const tokens = new Set();
+  for (const match of text.matchAll(/[a-z0-9][a-z0-9.+-]*/g)) {
+    const token = normalizeNumberToken(match[0].replace(/[.+-]+$/, ''));
+    if (token.length < 2 || TITLE_STOPWORDS.has(token) || isYearToken(token)) continue;
+    tokens.add(token);
+  }
+  const hanText = text.replace(TITLE_GENERIC_PHRASES, ' ');
+  for (const run of hanText.match(/[\p{Script=Han}]{2,}/gu) || []) {
+    for (let i = 0; i < run.length - 1; i += 1) {
+      const gram = run.slice(i, i + 2);
+      if (!CJK_STOP_GRAMS.has(gram)) tokens.add(gram);
+    }
+  }
+  return tokens;
+}
+
+// 实体：型号/版本号、配置里的公司/产品名、数字（百分比、金额、版本）。
+function entityTokens(title = '', options = {}) {
+  const text = String(title).toLowerCase().normalize('NFKC');
+  const entities = new Set();
+  const ascii = new Set();
+  const enEntitySet = new Set((options.enEntities || []).map((entity) => String(entity).toLowerCase()));
+  const cnEntities = options.cnEntities || [];
+
+  for (const match of text.matchAll(/[a-z0-9][a-z0-9.+-]*/g)) {
+    const token = normalizeNumberToken(match[0].replace(/[.+-]+$/, ''));
+    if (token.length < 2) continue;
+    ascii.add(token);
+    if (!isYearToken(token) && (/\d/.test(token) || enEntitySet.has(token))) entities.add(token);
+  }
+  for (const entity of enEntitySet) {
+    if (ascii.has(entity)) entities.add(entity);
+  }
+  for (const entity of cnEntities) {
+    const value = String(entity).toLowerCase();
+    if (value && text.includes(value)) entities.add(value);
+  }
+  for (const match of text.matchAll(/\d+(?:\.\d+)?%?/g)) {
+    const token = normalizeNumberToken(match[0]);
+    if (!isYearToken(token.replace('%', ''))) entities.add(`n:${token}`);
+  }
+  return entities;
+}
+
+function overlapCoefficient(a, b) {
+  if (!a.size || !b.size) return 0;
+  let overlap = 0;
+  for (const token of a) if (b.has(token)) overlap += 1;
+  return overlap / Math.min(a.size, b.size);
+}
+
+function jaccard(a, b) {
+  if (!a.size || !b.size) return 0;
+  let overlap = 0;
+  for (const token of a) if (b.has(token)) overlap += 1;
+  return overlap / (a.size + b.size - overlap);
+}
+
+// 事件匹配：近重复优先；否则要求关键词重叠 + 实体重叠同时达标，或关键词强重叠。
+function eventMatch(a, b, options = {}) {
+  const nearDuplicate = options.nearDuplicate ?? 0.72;
+  const minKeyword = options.minKeywordOverlap ?? 0.30;
+  const minEntity = options.minEntityOverlap ?? 0.40;
+  const strongKeyword = options.strongKeywordOverlap ?? 0.60;
+  const bigram = titleSimilarity(normalizeTitle(a), normalizeTitle(b));
+  if (bigram >= nearDuplicate) {
+    return { matched: true, reason: 'near-duplicate', bigram, keyword: 1, entity: 1 };
+  }
+  const tokensA = contentTokens(a);
+  const tokensB = contentTokens(b);
+  const sharedKeywords = [...tokensA].filter((token) => tokensB.has(token));
+  const keyword = tokensA.size && tokensB.size ? sharedKeywords.length / Math.min(tokensA.size, tokensB.size) : 0;
+  if (keyword >= strongKeyword) {
+    return { matched: true, reason: 'keyword', bigram, keyword, entity: 0 };
+  }
+  const entitiesA = entityTokens(a, options);
+  const entitiesB = entityTokens(b, options);
+  const entity = jaccard(entitiesA, entitiesB);
+  // 除公司/产品名外，至少还要共享一个事件主题词，避免「同公司不同事件」误并。
+  const sharedTopic = sharedKeywords.some((token) => !entitiesA.has(token) && !entitiesB.has(token));
+  const matched = keyword >= minKeyword && entity >= minEntity && sharedTopic;
+  return { matched, reason: matched ? 'keyword+entity' : 'none', bigram, keyword, entity, sharedTopic };
+}
+
+function clusterNews(items, options = {}) {
   const clusters = [];
   for (const item of items) {
-    const target = normalizeTitle(item.title);
     let placed = false;
     for (const cluster of clusters) {
-      if (titleSimilarity(normalizeTitle(cluster.main.title), target) >= threshold) {
+      // 只聚合同一事件在不同来源的报道；同源相似标题可能是同公司不同事件。
+      if (cluster.main.source === item.source) continue;
+      if (eventMatch(cluster.main.title, item.title, options).matched) {
         cluster.related.push(item);
         placed = true;
         break;
@@ -284,19 +557,48 @@ async function collectNews(today) {
   const zhQuota = numberEnv('ZH_QUOTA', config.zhQuota || 6);
   const enQuota = numberEnv('EN_QUOTA', config.enQuota || Math.max(0, MAX_NEWS - zhQuota));
   const timeoutMs = numberEnv('SOURCE_TIMEOUT_MS', config.timeoutMs || 10000);
-  const clusterThreshold = numberEnv('CLUSTER_THRESHOLD', config.clusterThreshold || 0.72);
+  const clusterOptions = {
+    nearDuplicate: numberEnv('CLUSTER_THRESHOLD', config.clusterThreshold || 0.72),
+    minKeywordOverlap: numberEnv('CLUSTER_MIN_KEYWORD_OVERLAP', config.clusterMinKeywordOverlap || 0.30),
+    minEntityOverlap: numberEnv('CLUSTER_MIN_ENTITY_OVERLAP', config.clusterMinEntityOverlap || 0.40),
+    strongKeywordOverlap: numberEnv('CLUSTER_STRONG_KEYWORD_OVERLAP', config.clusterStrongKeywordOverlap || 0.60),
+  };
+  const filters = await loadFilters();
+  Object.assign(clusterOptions, {
+    cnEntities: filters.cnEntities,
+    enEntities: filters.enEntities,
+  });
+  resetFilterStats();
+  selectionStats.availableSources = 0;
+  selectionStats.relaxedPerSourceCap = false;
 
   const fetchSource = async (sourceDef) => {
     try {
-      const xml = await fetchText(sourceDef.url, {
+      const { text, contentType } = await requestText(sourceDef.url, {
         timeout: timeoutMs,
         accept: 'application/rss+xml, application/xml, text/xml',
       });
-      const items = parseFeed(xml, sourceDef.label);
+      const items = parseFeed(text, sourceDef.label, filters);
       if (items.length === 0) {
-        warnings.push(`${sourceDef.label} -> no feed items parsed (response may not be RSS)`);
+        const looksHtml = /^\s*(?:<!doctype html|<html)/i.test(text) || /text\/html/i.test(contentType);
+        warnings.push(
+          `${sourceDef.label} -> ${
+            looksHtml
+              ? `not RSS/Atom (content-type: ${contentType || 'text/html'})`
+              : `no feed items parsed (content-type: ${contentType || 'unknown'})`
+          }`,
+        );
       }
-      return items.map((item) => ({ ...item, lang: sourceDef.lang }));
+      const kept = [];
+      for (const item of items) {
+        const promo = isPromotionalItem(item, filters);
+        if (promo.promo) {
+          recordPromoFiltered(item, promo.reason);
+          continue;
+        }
+        kept.push(item);
+      }
+      return kept.map((item) => ({ ...item, lang: sourceDef.lang }));
     } catch (error) {
       warnings.push(`${sourceDef.label} -> ${error.message || String(error)}`);
       return [];
@@ -304,6 +606,7 @@ async function collectNews(today) {
   };
 
   const perSourceItems = await Promise.all(config.sources.map(fetchSource));
+  selectionStats.availableSources = perSourceItems.filter((items) => items.length > 0).length;
 
   const todayItems = [];
   const fillItems = [];
@@ -317,7 +620,7 @@ async function collectNews(today) {
 
   const dedupToday = uniqueBy(todayItems, itemKey);
   const dedupFill = uniqueBy(fillItems, itemKey);
-  const clusters = clusterNews(dedupToday, clusterThreshold);
+  const clusters = clusterNews(dedupToday, clusterOptions);
 
   const selected = [];
   const perSourceCount = new Map();
@@ -365,11 +668,13 @@ async function collectNews(today) {
   rotatePick(groupBySource(clusters.filter((cluster) => cluster.main.lang === 'en')), enQuota, 'en');
 
   const pickedKeys = new Set(selected.map(itemKey));
+  const relatedKeys = new Set(clusters.flatMap((cluster) => cluster.related.map(itemKey)));
 
   // Fill remaining slots from unselected cluster mains, still respecting the per-source cap.
   for (const cluster of clusters) {
     if (selected.length >= MAX_NEWS) break;
     if (pickedKeys.has(itemKey(cluster.main))) continue;
+    if (relatedKeys.has(itemKey(cluster.main))) continue;
     if ((perSourceCount.get(cluster.main.source) || 0) >= maxPerSource) continue;
     selected.push(cluster.main);
     pickedKeys.add(itemKey(cluster.main));
@@ -380,6 +685,7 @@ async function collectNews(today) {
   for (const item of dedupFill) {
     if (selected.length >= MAX_NEWS) break;
     if (pickedKeys.has(itemKey(item))) continue;
+    if (relatedKeys.has(itemKey(item))) continue;
     if ((perSourceCount.get(item.source) || 0) >= maxPerSource) continue;
     selected.push(item);
     pickedKeys.add(itemKey(item));
@@ -391,9 +697,31 @@ async function collectNews(today) {
     for (const item of dedupToday.concat(dedupFill)) {
       if (selected.length >= MAX_NEWS) break;
       if (pickedKeys.has(itemKey(item))) continue;
+      if (relatedKeys.has(itemKey(item))) continue;
+      if ((perSourceCount.get(item.source) || 0) >= maxPerSource) {
+        selectionStats.relaxedPerSourceCap = true;
+      }
       selected.push(item);
       pickedKeys.add(itemKey(item));
+      perSourceCount.set(item.source, (perSourceCount.get(item.source) || 0) + 1);
     }
+  }
+
+  const usedSourceCounts = selected.reduce((acc, item) => {
+    acc[item.source] = (acc[item.source] || 0) + 1;
+    return acc;
+  }, {});
+  const usedSources = Object.keys(usedSourceCounts);
+  if (selectionStats.relaxedPerSourceCap) {
+    const maxUsed = Math.max(0, ...Object.values(usedSourceCounts));
+    const reason =
+      selectionStats.availableSources < 4 ? '可用源不足，已放宽单源上限' : '可用条目不足，已放宽单源上限';
+    warnings.push(
+      `${reason}（可用源 ${selectionStats.availableSources} 个，实际使用 ${usedSources.length} 个，单源最多 ${maxUsed} 条）`,
+    );
+  }
+  if (selected.length < MAX_NEWS) {
+    warnings.push(`可用条目不足，仅产出 ${selected.length} 条`);
   }
 
   const clusterByMain = new Map(clusters.map((cluster) => [itemKey(cluster.main), cluster]));
@@ -749,6 +1077,14 @@ function buildMarkdown(report) {
     lines.push('');
   });
 
+  if (report.filterStats && (report.filterStats.promo?.count > 0 || report.filterStats.boilerplate?.count > 0)) {
+    lines.push('## 过滤统计');
+    lines.push('');
+    lines.push(`- 推广/优惠码条目：${report.filterStats.promo?.count || 0} 条`);
+    lines.push(`- 摘要样板清洗：${report.filterStats.boilerplate?.count || 0} 条`);
+    lines.push('');
+  }
+
   if (report.sourceWarnings.length > 0) {
     lines.push('## 数据源提示');
     lines.push('');
@@ -884,6 +1220,12 @@ async function main() {
     collectDemandSignals(date),
   ]);
 
+  const sourceCounts = news.reduce((acc, item) => {
+    acc[item.source] = (acc[item.source] || 0) + 1;
+    return acc;
+  }, {});
+  const filterStatsSnapshot = JSON.parse(JSON.stringify(filterStats));
+
   const report = {
     date,
     generatedAt,
@@ -893,6 +1235,11 @@ async function main() {
     githubCount: githubHot.length,
     builderSignalCount: builderSignals.length,
     demandSignalCount: demandSignals.length,
+    sourceCounts,
+    sourcesUsed: Object.keys(sourceCounts).length,
+    availableSources: selectionStats.availableSources,
+    relaxedPerSourceCap: selectionStats.relaxedPerSourceCap,
+    filterStats: filterStatsSnapshot,
     news,
     githubHot,
     builderSignals,
@@ -914,7 +1261,27 @@ async function main() {
   await sendFeishu(report);
 }
 
-main().catch((error) => {
-  console.error(error);
-  process.exitCode = 1;
-});
+const isDirectRun = process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href;
+if (isDirectRun) {
+  main().catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
+}
+
+export {
+  clean,
+  cleanSummary,
+  clusterNews,
+  contentTokens,
+  entityTokens,
+  eventMatch,
+  fetchText,
+  isPromotionalItem,
+  loadFilters,
+  loadNewsConfig,
+  normalizeTitle,
+  parseFeed,
+  requestText,
+  titleSimilarity,
+};

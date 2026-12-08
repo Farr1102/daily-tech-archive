@@ -69,6 +69,13 @@ export default async function ReportPage({ params }: PageProps) {
               <p>{report.news.length} 条</p>
             </div>
             <p className="sourceDist">来源分布：{sourceDistribution(report)}</p>
+            {report.filterStats &&
+            ((report.filterStats.promo?.count || 0) > 0 || (report.filterStats.boilerplate?.count || 0) > 0) ? (
+              <p className="sourceDist">
+                过滤统计：推广 {report.filterStats.promo?.count || 0} 条 · 摘要清洗{' '}
+                {report.filterStats.boilerplate?.count || 0} 条（明细见归档 JSON）
+              </p>
+            ) : null}
             {report.sourceWarnings && report.sourceWarnings.length > 0 ? (
               <details className="related sourceWarnings">
                 <summary>数据源提示 · {report.sourceWarnings.length}</summary>

@@ -29,6 +29,27 @@ export type GithubHotItem = {
   source?: string;
 };
 
+export type FilterStatItem = {
+  source?: string;
+  title?: string;
+  link?: string;
+  reason?: string;
+  removed?: string[];
+};
+
+export type FilterStats = {
+  promo?: {
+    count?: number;
+    bySource?: Record<string, number>;
+    items?: FilterStatItem[];
+  };
+  boilerplate?: {
+    count?: number;
+    bySource?: Record<string, number>;
+    items?: FilterStatItem[];
+  };
+};
+
 export type DailyReport = {
   date: string;
   generatedAt?: string;
@@ -38,6 +59,11 @@ export type DailyReport = {
   news: NewsItem[];
   githubHot: GithubHotItem[];
   sourceWarnings?: string[];
+  sourceCounts?: Record<string, number>;
+  sourcesUsed?: number;
+  availableSources?: number;
+  relaxedPerSourceCap?: boolean;
+  filterStats?: FilterStats;
 };
 
 export type ReportSummary = {
