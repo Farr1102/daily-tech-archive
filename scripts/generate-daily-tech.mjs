@@ -168,6 +168,8 @@ async function loadFilters() {
     boilerplate: compilePatterns(merged.boilerplatePatterns, 'gi', 'filters.boilerplatePatterns'),
     cnEntities: merged.cnEntities || [],
     enEntities: merged.enEntities || [],
+    productFamilies: merged.productFamilies || [],
+    productQualifiers: merged.productQualifiers || [],
   };
 }
 
@@ -489,6 +491,30 @@ function entityTokens(title = '', options = {}) {
   return entities;
 }
 
+function productSignature(title = '', options = {}) {
+  const text = String(title).toLowerCase().normalize('NFKC');
+  const families = new Set();
+  for (const family of options.productFamilies || []) {
+    const value = String(family).toLowerCase();
+    if (value && text.includes(value)) families.add(value);
+  }
+  const qualifiers = new Set();
+  for (const qualifier of options.productQualifiers || []) {
+    const value = String(qualifier).toLowerCase();
+    if (value && new RegExp(`(?:^|[^a-z])${value}(?:[^a-z]|$)`, 'i').test(text)) qualifiers.add(value);
+  }
+  return { families, qualifiers };
+}
+
+function productCompatible(a, b) {
+  if (!a.families.size || !b.families.size) return true;
+  const sharedFamilies = [...a.families].filter((family) => b.families.has(family));
+  if (sharedFamilies.length === 0) return false;
+  const onlyA = [...a.qualifiers].filter((qualifier) => !b.qualifiers.has(qualifier));
+  const onlyB = [...b.qualifiers].filter((qualifier) => !a.qualifiers.has(qualifier));
+  return onlyA.length === 0 && onlyB.length === 0;
+}
+
 function overlapCoefficient(a, b) {
   if (!a.size || !b.size) return 0;
   let overlap = 0;
@@ -512,6 +538,12 @@ function eventMatch(a, b, options = {}) {
   const bigram = titleSimilarity(normalizeTitle(a), normalizeTitle(b));
   if (bigram >= nearDuplicate) {
     return { matched: true, reason: 'near-duplicate', bigram, keyword: 1, entity: 1 };
+  }
+  // 同一产品线的不同型号（MacBook Air vs iPad Pro、iPhone 17 vs iPhone 17 Pro）不是同一事件。
+  const signatureA = productSignature(a, options);
+  const signatureB = productSignature(b, options);
+  if (!productCompatible(signatureA, signatureB)) {
+    return { matched: false, reason: 'different-product', bigram, keyword: 0, entity: 0 };
   }
   const tokensA = contentTokens(a);
   const tokensB = contentTokens(b);
@@ -567,6 +599,8 @@ async function collectNews(today) {
   Object.assign(clusterOptions, {
     cnEntities: filters.cnEntities,
     enEntities: filters.enEntities,
+    productFamilies: filters.productFamilies,
+    productQualifiers: filters.productQualifiers,
   });
   resetFilterStats();
   selectionStats.availableSources = 0;
