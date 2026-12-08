@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08 17:46:45",
+  "generatedAt": "2026-12-08 18:01:28",
   "timezone": "Asia/Shanghai",
   "timezoneLabel": "北京时间 UTC+8",
   "newsCount": 10,
@@ -45,14 +45,32 @@
         },
         {
           "source": "Wired",
-          "title": "Wayfair Coupons: Up to 80% Off December 2026",
-          "link": "https://www.wired.com/story/wayfair-promo-code/",
-          "reason": "title matched \\bcoupons?\\b"
+          "title": "Home Depot Promo Codes: 30% Off in December 2026",
+          "link": "https://www.wired.com/story/home-depot-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
           "source": "Wired",
-          "title": "NordVPN Coupons: 75% Off + 3 Months Free",
-          "link": "https://www.wired.com/story/nordvpn-coupon/",
+          "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+          "link": "https://www.wired.com/story/ulta-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "LG Promo Code: 20% Off for December 2026",
+          "link": "https://www.wired.com/story/lg-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Chewy Promo Codes: 50% Off December 2026",
+          "link": "https://www.wired.com/story/chewy-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Dell Coupon Codes: 20% Off for December 2026",
+          "link": "https://www.wired.com/story/dell-coupon-code/",
           "reason": "title matched \\bcoupons?\\b"
         },
         {
@@ -75,38 +93,20 @@
         },
         {
           "source": "Wired",
-          "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
-          "link": "https://www.wired.com/story/ulta-coupon/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
+          "title": "Wayfair Coupons: Up to 80% Off December 2026",
+          "link": "https://www.wired.com/story/wayfair-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
         },
         {
           "source": "Wired",
-          "title": "Home Depot Promo Codes: 30% Off in December 2026",
-          "link": "https://www.wired.com/story/home-depot-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
+          "title": "NordVPN Coupons: 75% Off + 3 Months Free",
+          "link": "https://www.wired.com/story/nordvpn-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
         },
         {
           "source": "Wired",
           "title": "Nike Promo Codes and Discounts: 30% for December 2026",
           "link": "https://www.wired.com/story/nike-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "LG Promo Code: 20% Off for December 2026",
-          "link": "https://www.wired.com/story/lg-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Dell Coupon Codes: 20% Off for December 2026",
-          "link": "https://www.wired.com/story/dell-coupon-code/",
-          "reason": "title matched \\bcoupons?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Chewy Promo Codes: 50% Off December 2026",
-          "link": "https://www.wired.com/story/chewy-promo-code/",
           "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
@@ -153,9 +153,9 @@
         },
         {
           "source": "Wired",
-          "title": "30% Off Canon Promo Codes | December 2026",
-          "link": "https://www.wired.com/story/canon-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
+          "title": "Hoka Coupon Codes: 30% Off in December 2026",
+          "link": "https://www.wired.com/story/hoka-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
         }
       ]
     },
@@ -164,8 +164,8 @@
       "bySource": {
         "IT之家": 1,
         "InfoQ 中文": 20,
-        "少数派": 10,
         "爱范儿": 20,
+        "少数派": 10,
         "GitHub Blog": 10
       },
       "items": [
@@ -317,80 +317,6 @@
           ]
         },
         {
-          "source": "少数派",
-          "title": "我的 2026 年度好物",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
-          "removed": [
-            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
-          "removed": [
-            "少数派的近期动态[\\s\\S]*?下载看看",
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "派评 | 近期值得关注的 App",
-          "removed": [
-            "下载少数派客户端[\\s\\S]*$"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "工作多年后，还有必要再读一个硕士吗？",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "LaunchOS：原生的启动台，给念旧的你",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "派早报：特斯拉 FSD 在中国落地",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
-          "removed": [
-            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
-          "removed": [
-            "本文为会员文章[\\s\\S]*$",
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
           "source": "爱范儿",
           "title": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
           "removed": [
@@ -523,27 +449,100 @@
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "一台国外买不到的理想 L9 Livis，让 200 万海外网友看傻了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "我的 2026 年度好物",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+          "removed": [
+            "少数派的近期动态[\\s\\S]*?下载看看",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派评 | 近期值得关注的 App",
+          "removed": [
+            "下载少数派客户端[\\s\\S]*$"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "工作多年后，还有必要再读一个硕士吗？",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "LaunchOS：原生的启动台，给念旧的你",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：特斯拉 FSD 在中国落地",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
         }
       ]
     }
   },
   "news": [
     {
-      "title": "小米米家咖啡杯发售：316L 不锈钢内胆 + 510mL 容量，69 元",
-      "link": "https://www.ithome.com/1/038/768.htm",
-      "summary": "IT之家 12 月 8 日消息，小米旗下米家咖啡杯现已在京东发售，该产品采用白色外观，拥有 510ml 大容量，支持 6 小时保温保冷，建议零售价 99 元，首发价 69 元。 京东 小米米家咖啡杯 69 元 直达链接 该产品总容量为 510mL，适配主流咖啡饮品的大杯容量，外观采用简约圆筒造型，杯体外壳选用 304 不锈钢，杯身覆盖亲肤漆面，杯盖采用三头...",
-      "publishedRaw": "Tue, 08 Dec 2026 09:38:12 GMT",
-      "ts": 1796722692000,
+      "title": "宏碁 2026 年 11 月合并营收 305.68 亿新台币，单月及累计均为 13 年来最高",
+      "link": "https://www.ithome.com/1/038/779.htm",
+      "summary": "IT之家 12 月 8 日消息，宏碁 (Acer) 今日公布其 2026 年 11 月合并营收为 305.68 亿新台币 （IT之家注：现汇率约合 61.66 亿元人民币） ，环比 +15.8%、同比 +24.3%。 该公司前 11 个月累计合并营收 3,065.08 亿新台币 （现汇率约合 618.23 亿元人民币） ，同比 +24.0%。 单月和年初至...",
+      "publishedRaw": "Tue, 08 Dec 2026 09:53:23 GMT",
+      "ts": 1796723603000,
       "date": "2026-12-08",
       "source": "IT之家",
       "lang": "zh"
     },
     {
-      "title": "我的 2026 年度好物",
-      "link": "https://sspai.com/post/120162",
-      "summary": "完美的商品并不存在。",
-      "publishedRaw": "Tue, 08 Dec 2026 15:21:28 +0800",
-      "ts": 1796714488000,
+      "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+      "link": "https://sspai.com/post/120201",
+      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递",
+      "publishedRaw": "Tue, 08 Dec 2026 17:00:00 +0800",
+      "ts": 1796720400000,
       "date": "2026-12-08",
       "source": "少数派",
       "lang": "zh"
@@ -631,54 +630,54 @@
   ],
   "githubHot": [
     {
-      "name": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder i...",
-      "language": "Python",
-      "stars": "9,461",
-      "starsToday": "1293",
-      "source": "GitHub Trending",
-      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+      "name": "veristack-ai/id-document-verification-api-javascript",
+      "url": "https://github.com/veristack-ai/id-document-verification-api-javascript",
+      "description": "ID document verification API examples for Node.js: OCR, MRZ and barcode reading and document liveness, with a browser demo.",
+      "language": "JavaScript",
+      "stars": "242",
+      "starsToday": "",
+      "source": "GitHub Search: created today",
+      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、网页 / 前端体验、开发框架或工具库。"
     },
     {
-      "name": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Appl...",
-      "language": "C++",
-      "stars": "57,060",
-      "starsToday": "2852",
-      "source": "GitHub Trending",
-      "chineseMeaning": "C++ 项目，主要方向：AI / 大模型。"
+      "name": "veristack-ai/id-document-verification-api-python",
+      "url": "https://github.com/veristack-ai/id-document-verification-api-python",
+      "description": "ID document verification API examples for Python: OCR, MRZ and barcode reading, document liveness and CSV batch export.",
+      "language": "JavaScript",
+      "stars": "241",
+      "starsToday": "",
+      "source": "GitHub Search: created today",
+      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、开发框架或工具库。"
     },
     {
-      "name": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars": "92,170",
-      "starsToday": "573",
-      "source": "GitHub Trending",
-      "chineseMeaning": "C++ 项目，可理解为：围绕“Bitcoin Core integration/staging tree”的开源项目。"
+      "name": "veristack-ai/face-recognition-api-javascript",
+      "url": "https://github.com/veristack-ai/face-recognition-api-javascript",
+      "description": "Face recognition API examples for Node.js: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.",
+      "language": "JavaScript",
+      "stars": "241",
+      "starsToday": "",
+      "source": "GitHub Search: created today",
+      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、网页 / 前端体验、开发框架或工具库。"
     },
     {
-      "name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": "21,080",
-      "starsToday": "1306",
-      "source": "GitHub Trending",
-      "chineseMeaning": "TypeScript 项目，主要方向：网页 / 前端体验。"
+      "name": "veristack-ai/face-recognition-api-python",
+      "url": "https://github.com/veristack-ai/face-recognition-api-python",
+      "description": "Face recognition API examples for Python: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.",
+      "language": "JavaScript",
+      "stars": "241",
+      "starsToday": "",
+      "source": "GitHub Search: created today",
+      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、网页 / 前端体验、开发框架或工具库。"
     },
     {
-      "name": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "stars": "33,258",
-      "starsToday": "582",
-      "source": "GitHub Trending",
-      "chineseMeaning": "TypeScript 项目，主要方向：AI / 大模型。"
+      "name": "veristack-ai/synthetic-test-documents-api-javascript",
+      "url": "https://github.com/veristack-ai/synthetic-test-documents-api-javascript",
+      "description": "Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.",
+      "language": "JavaScript",
+      "stars": "241",
+      "starsToday": "",
+      "source": "GitHub Search: created today",
+      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、开发框架或工具库。"
     }
   ],
   "builderSignals": [
@@ -750,10 +749,10 @@
       "publishedRaw": "2026-12-08T07:43:18Z",
       "date": "2026-12-08",
       "points": 1,
-      "comments": 2,
+      "comments": 3,
       "demandType": "操作难题",
       "opportunity": "做一键化工具、教程产品或自动化脚本。",
-      "score": 71
+      "score": 73
     },
     {
       "title": "How to Defeat Copyright Abuse Serving Content via JavaScript?",
@@ -798,9 +797,9 @@
   "sourceWarnings": [
     "Engadget -> not RSS/Atom (content-type: text/html; charset=UTF-8)",
     "cnBeta -> not RSS/Atom (content-type: text/html; charset=utf-8)",
-    "Hacker News -> timeout after 10000ms",
-    "V2EX hot topics -> network error UND_ERR_CONNECT_TIMEOUT",
-    "follow-builders Blog -> timeout after 30000ms"
+    "极客公园 -> timeout after 10000ms",
+    "GitHub Trending -> network error UND_ERR_CONNECT_TIMEOUT",
+    "V2EX hot topics -> network error UND_ERR_CONNECT_TIMEOUT"
   ],
-  "markdown": "# 科技日报 · 2026-12-08\n\n生成时间：2026-12-08 17:46:45（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [小米米家咖啡杯发售：316L 不锈钢内胆 + 510mL 容量，69 元](https://www.ithome.com/1/038/768.htm)\n\n- 来源：IT之家 · 2026-12-08\n- 摘要：IT之家 12 月 8 日消息，小米旗下米家咖啡杯现已在京东发售，该产品采用白色外观，拥有 510ml 大容量，支持 6 小时保温保冷，建议零售价 99 元，首发价 69 元。 京东 小米米家咖啡杯 69 元 直达链接 该产品总容量为 510mL，适配主流咖啡饮品的大杯容量，外观采用简约圆筒造型，杯体外壳选用 304 不锈钢，杯身覆盖亲肤漆面，杯盖采用三头...\n\n### 2. [我的 2026 年度好物](https://sspai.com/post/120162)\n\n- 来源：少数派 · 2026-12-08\n- 摘要：完美的商品并不存在。\n\n### 3. [韩国支付服务 PAYCO 570 万用户信息泄露](https://www.solidot.org/story?sid=86110)\n\n- 来源：Solidot · 2026-12-08\n- 摘要：韩国快捷支付服务 PAYCO 提供商 NHN PAYCO 在网络攻击后约 570 万名用户信息及 36 万个加盟商信息泄露。NHN PAYCO 于 6 日检测到网络攻击。攻击方从 11 月 29 日上午 5 时 25 分许对公司使用的算力基础设施服务系统发动攻击，之后在服务器管理平台安装恶意程序，在此过程中发生用户信息泄露，具体时间为 5 日下午 2 时至...\n\n### 4. [坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构](https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article)\n\n- 来源：InfoQ 中文 · 2026-12-08\n\n### 5. [芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件](https://www.qbitai.com/2026/12/515980.html)\n\n- 来源：量子位 · 2026-12-08\n- 摘要：守护从终端到边缘的核心数据资产\n\n### 6. [苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store](https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-08\n- 摘要：门店即认知\n\n### 7. [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)\n\n- 来源：TechCrunch · 2026-12-08\n- 摘要：Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.\n\n### 8. [Lego is beginning to ship 3D-printed parts, like this working clock gearbox](https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox)\n\n- 来源：The Verge · 2026-12-08\n- 摘要：The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny w...\n\n### 9. [Recovered files expose years of bar exam tampering in Arkansas](https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/)\n\n- 来源：Ars Technica · 2026-12-08\n- 摘要：Alleged tampering went on for 5 years.\n\n### 10. [An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/)\n\n- 来源：Wired · 2026-12-08\n- 摘要：Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.\n\n## GitHub 热点（5 个）\n\n### 1. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)\n\n- 元信息：Python · Stars 9,461 · Today +1293 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder i...\n\n### 2. [Niko1221/Strata](https://github.com/Niko1221/Strata)\n\n- 元信息：C++ · Stars 57,060 · Today +2852 · GitHub Trending\n- 中文释义：C++ 项目，主要方向：AI / 大模型。\n- 原文简介：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Appl...\n\n### 3. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)\n\n- 元信息：C++ · Stars 92,170 · Today +573 · GitHub Trending\n- 中文释义：C++ 项目，可理解为：围绕“Bitcoin Core integration/staging tree”的开源项目。\n- 原文简介：Bitcoin Core integration/staging tree\n\n### 4. [thesysdev/openui](https://github.com/thesysdev/openui)\n\n- 元信息：TypeScript · Stars 21,080 · Today +1306 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：网页 / 前端体验。\n- 原文简介：The Open Standard for Generative UI\n\n### 5. [Infisical/infisical](https://github.com/Infisical/infisical)\n\n- 元信息：TypeScript · Stars 33,258 · Today +582 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型。\n- 原文简介：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\n\n## AI Builders 动态（5 条）\n\n### 1. [basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct](https://x.com/swyx/status/2130162035245937082)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct\n\n### 2. [i think it is interesting how codex suddenly stopped reporting daily growth numbers one d...](https://x.com/swyx/status/2130149628951793938)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it last updated chart fro...\n\n### 3. [@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7](https://x.com/swyx/status/2130027441737568402)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7\n\n### 4. [Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you cre...](https://x.com/joshwoodward/status/2130138895178506438)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin...\n\n### 5. [Most small businesses already have the photos and phone clips. Editing is the bottleneck....](https://x.com/joshwoodward/status/2130022205451026576)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo v...\n\n## 今日需求雷达（5 条）\n\n### 1. [让居民脚本主动使用同一套野外辅助设置](https://github.com/adwasd-dvd/stoneage-web/issues/305)\n\n- 需求强度：85/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · adwasd-dvd/stoneage-web · 2026-12-08\n- 原文摘要：承接 #61、#75、#72。用户要求居民想用时能够调用与真人一样的服务，保留居民自主决策。对照 3149bb56：原地及走动遇敌、脚本自动逃跑已经有实际服务端入口。战外自动恢复的准确阈值、药品与精灵选择仅有真人配置入口；脚本也不能显式关闭普通遇敌减免。验收：同一批原生药品和精...\n\n### 2. [Ask HN: How to deal with AIs that pretend to be humans?](https://news.ycombinator.com/item?id=50805391)\n\n- 需求强度：71/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n### 3. [How to Defeat Copyright Abuse Serving Content via JavaScript?](https://news.ycombinator.com/item?id=50798424)\n\n- 需求强度：69/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n### 4. [[CI Monitor\\] Daily Report - 2026-12-08](https://github.com/bingxche/sglang-ci-bot/issues/352)\n\n- 需求强度：60/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · bingxche/sglang-ci-bot · 2026-12-08\n- 原文摘要：## ⚠️ Runner health These workflows are not getting runners, so they have no failures for the reports below to analyse. | Workflow | Runner...\n\n### 5. [A11y: browser thread-switching shortcuts are dead and Tab labels render lowercase](https://github.com/skytuhua-org/Gen-V1/issues/4063)\n\n- 需求强度：59/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · skytuhua-org/Gen-V1 · 2026-12-08\n- 原文摘要：# Plan: Make browser thread-switching shortcuts functional and label Tab correctly ## META - Feature: thread switching keyboard shortcuts i...\n\n## 过滤统计\n\n- 推广/优惠码条目：21 条\n- 摘要样板清洗：61 条\n\n## 数据源提示\n\n- Engadget -> not RSS/Atom (content-type: text/html; charset=UTF-8)\n- cnBeta -> not RSS/Atom (content-type: text/html; charset=utf-8)\n- Hacker News -> timeout after 10000ms\n- V2EX hot topics -> network error UND_ERR_CONNECT_TIMEOUT\n- follow-builders Blog -> timeout after 30000ms\n"
+  "markdown": "# 科技日报 · 2026-12-08\n\n生成时间：2026-12-08 18:01:28（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [宏碁 2026 年 11 月合并营收 305.68 亿新台币，单月及累计均为 13 年来最高](https://www.ithome.com/1/038/779.htm)\n\n- 来源：IT之家 · 2026-12-08\n- 摘要：IT之家 12 月 8 日消息，宏碁 (Acer) 今日公布其 2026 年 11 月合并营收为 305.68 亿新台币 （IT之家注：现汇率约合 61.66 亿元人民币） ，环比 +15.8%、同比 +24.3%。 该公司前 11 个月累计合并营收 3,065.08 亿新台币 （现汇率约合 618.23 亿元人民币） ，同比 +24.0%。 单月和年初至...\n\n### 2. [社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票](https://sspai.com/post/120201)\n\n- 来源：少数派 · 2026-12-08\n- 摘要：除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递\n\n### 3. [韩国支付服务 PAYCO 570 万用户信息泄露](https://www.solidot.org/story?sid=86110)\n\n- 来源：Solidot · 2026-12-08\n- 摘要：韩国快捷支付服务 PAYCO 提供商 NHN PAYCO 在网络攻击后约 570 万名用户信息及 36 万个加盟商信息泄露。NHN PAYCO 于 6 日检测到网络攻击。攻击方从 11 月 29 日上午 5 时 25 分许对公司使用的算力基础设施服务系统发动攻击，之后在服务器管理平台安装恶意程序，在此过程中发生用户信息泄露，具体时间为 5 日下午 2 时至...\n\n### 4. [坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构](https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article)\n\n- 来源：InfoQ 中文 · 2026-12-08\n\n### 5. [芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件](https://www.qbitai.com/2026/12/515980.html)\n\n- 来源：量子位 · 2026-12-08\n- 摘要：守护从终端到边缘的核心数据资产\n\n### 6. [苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store](https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-08\n- 摘要：门店即认知\n\n### 7. [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)\n\n- 来源：TechCrunch · 2026-12-08\n- 摘要：Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.\n\n### 8. [Lego is beginning to ship 3D-printed parts, like this working clock gearbox](https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox)\n\n- 来源：The Verge · 2026-12-08\n- 摘要：The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny w...\n\n### 9. [Recovered files expose years of bar exam tampering in Arkansas](https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/)\n\n- 来源：Ars Technica · 2026-12-08\n- 摘要：Alleged tampering went on for 5 years.\n\n### 10. [An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/)\n\n- 来源：Wired · 2026-12-08\n- 摘要：Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.\n\n## GitHub 热点（5 个）\n\n### 1. [veristack-ai/id-document-verification-api-javascript](https://github.com/veristack-ai/id-document-verification-api-javascript)\n\n- 元信息：JavaScript · Stars 242 · GitHub Search: created today\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、网页 / 前端体验、开发框架或工具库。\n- 原文简介：ID document verification API examples for Node.js: OCR, MRZ and barcode reading and document liveness, with a browser demo.\n\n### 2. [veristack-ai/id-document-verification-api-python](https://github.com/veristack-ai/id-document-verification-api-python)\n\n- 元信息：JavaScript · Stars 241 · GitHub Search: created today\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、开发框架或工具库。\n- 原文简介：ID document verification API examples for Python: OCR, MRZ and barcode reading, document liveness and CSV batch export.\n\n### 3. [veristack-ai/face-recognition-api-javascript](https://github.com/veristack-ai/face-recognition-api-javascript)\n\n- 元信息：JavaScript · Stars 241 · GitHub Search: created today\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、网页 / 前端体验、开发框架或工具库。\n- 原文简介：Face recognition API examples for Node.js: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.\n\n### 4. [veristack-ai/face-recognition-api-python](https://github.com/veristack-ai/face-recognition-api-python)\n\n- 元信息：JavaScript · Stars 241 · GitHub Search: created today\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、网页 / 前端体验、开发框架或工具库。\n- 原文简介：Face recognition API examples for Python: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.\n\n### 5. [veristack-ai/synthetic-test-documents-api-javascript](https://github.com/veristack-ai/synthetic-test-documents-api-javascript)\n\n- 元信息：JavaScript · Stars 241 · GitHub Search: created today\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、开发框架或工具库。\n- 原文简介：Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.\n\n## AI Builders 动态（5 条）\n\n### 1. [basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct](https://x.com/swyx/status/2130162035245937082)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct\n\n### 2. [i think it is interesting how codex suddenly stopped reporting daily growth numbers one d...](https://x.com/swyx/status/2130149628951793938)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it last updated chart fro...\n\n### 3. [@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7](https://x.com/swyx/status/2130027441737568402)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7\n\n### 4. [Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you cre...](https://x.com/joshwoodward/status/2130138895178506438)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin...\n\n### 5. [Most small businesses already have the photos and phone clips. Editing is the bottleneck....](https://x.com/joshwoodward/status/2130022205451026576)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo v...\n\n## 今日需求雷达（5 条）\n\n### 1. [让居民脚本主动使用同一套野外辅助设置](https://github.com/adwasd-dvd/stoneage-web/issues/305)\n\n- 需求强度：85/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · adwasd-dvd/stoneage-web · 2026-12-08\n- 原文摘要：承接 #61、#75、#72。用户要求居民想用时能够调用与真人一样的服务，保留居民自主决策。对照 3149bb56：原地及走动遇敌、脚本自动逃跑已经有实际服务端入口。战外自动恢复的准确阈值、药品与精灵选择仅有真人配置入口；脚本也不能显式关闭普通遇敌减免。验收：同一批原生药品和精...\n\n### 2. [Ask HN: How to deal with AIs that pretend to be humans?](https://news.ycombinator.com/item?id=50805391)\n\n- 需求强度：73/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n### 3. [How to Defeat Copyright Abuse Serving Content via JavaScript?](https://news.ycombinator.com/item?id=50798424)\n\n- 需求强度：69/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-08\n\n### 4. [[CI Monitor\\] Daily Report - 2026-12-08](https://github.com/bingxche/sglang-ci-bot/issues/352)\n\n- 需求强度：60/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · bingxche/sglang-ci-bot · 2026-12-08\n- 原文摘要：## ⚠️ Runner health These workflows are not getting runners, so they have no failures for the reports below to analyse. | Workflow | Runner...\n\n### 5. [A11y: browser thread-switching shortcuts are dead and Tab labels render lowercase](https://github.com/skytuhua-org/Gen-V1/issues/4063)\n\n- 需求强度：59/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · skytuhua-org/Gen-V1 · 2026-12-08\n- 原文摘要：# Plan: Make browser thread-switching shortcuts functional and label Tab correctly ## META - Feature: thread switching keyboard shortcuts i...\n\n## 过滤统计\n\n- 推广/优惠码条目：21 条\n- 摘要样板清洗：61 条\n\n## 数据源提示\n\n- Engadget -> not RSS/Atom (content-type: text/html; charset=UTF-8)\n- cnBeta -> not RSS/Atom (content-type: text/html; charset=utf-8)\n- 极客公园 -> timeout after 10000ms\n- GitHub Trending -> network error UND_ERR_CONNECT_TIMEOUT\n- V2EX hot topics -> network error UND_ERR_CONNECT_TIMEOUT\n"
 }

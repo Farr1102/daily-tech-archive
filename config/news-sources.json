@@ -111,5 +111,6 @@
   ],
   "clusterMinKeywordOverlap": 0.3,
   "clusterMinEntityOverlap": 0.4,
-  "clusterStrongKeywordOverlap": 0.6
+  "clusterStrongKeywordOverlap": 0.6,
+  "clusterStrongEntityOverlap": 0.6
 }

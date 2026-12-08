@@ -417,9 +417,10 @@ const TITLE_STOPWORDS = new Set([
   'unveils', 'unveiled', 'release', 'releases', 'released', 'introduce', 'introduces', 'introduced', 'reveal',
   'reveals', 'revealed', 'debut', 'debuts', 'ai', 'own', 'director', 'commentary', 'author',
   'pro', 'max', 'plus', 'mini', 'air', 'ultra', 'lite', 'se', 'edition',
+  'quarter', 'quarterly', 'annual', 'yearly', 'monthly', 'q1', 'q2', 'q3', 'q4', 'year', 'month',
 ]);
 
-const TITLE_GENERIC_PHRASES = /新一代|正式|全新|新款|发布|推出|宣布|带来|亮相|上市|开售|今日|昨日|消息|报道|据悉|目前|已经|可以|如何|为什么|什么|我们|他们|以及|进行|一个|这款|那款|首次|开始|即将|计划|表示|认为|回应|官宣|最新|重磅|突发|快讯|昨日/g;
+const TITLE_GENERIC_PHRASES = /第三季度|第四季度|第一季度|第二季度|季度|第三|第四|第一|第二|财年|半年|全年|年度|月度|同比|环比|派早报|早报|晚报|快讯|简报|日报|周报|新一代|正式|全新|新款|发布|推出|宣布|带来|亮相|上市|开售|今日|昨日|消息|报道|据悉|目前|已经|可以|如何|为什么|什么|我们|他们|以及|进行|一个|这款|那款|首次|开始|即将|计划|表示|认为|回应|官宣|最新|重磅|突发|快讯|昨日/g;
 
 const CJK_STOP_GRAMS = new Set([
   '消息', '报道', '今日', '昨日', '今天', '昨天', '本周', '上周', '公司', '用户', '一个', '进行',
@@ -429,7 +430,17 @@ const CJK_STOP_GRAMS = new Set([
   '这个', '那个', '没有', '不是', '就是', '还是', '可能', '预计', '目前', '今年', '去年', '明年',
   '美国', '中国', '旗下', '联合', '首作', '实测', '杀入', '新顶', '顶流', '再度', '一镜', '到底',
   '秒一', '镜到', '底杀',
+  '第三', '三季', '季度', '第四', '四季', '财年', '半年', '全年', '年度', '月度', '同比', '环比', '月份',
+  '派早', '早报', '晚报', '快讯', '简报', '日报', '周报',
 ]);
+
+function timeNumberSet(text = '') {
+  const value = String(text);
+  const numbers = new Set();
+  for (const match of value.matchAll(/(\d{1,4})\s*(?:月|日|年|季度|季|q[1-4])/gi)) numbers.add(match[1]);
+  for (const match of value.matchAll(/(?:q|第)\s*(\d{1,2})/gi)) numbers.add(match[1]);
+  return numbers;
+}
 
 function normalizeNumberToken(token) {
   if (/^\d+(?:\.\d+)+$/.test(token)) {
@@ -448,9 +459,10 @@ function isYearToken(token) {
 function contentTokens(title = '') {
   const text = String(title).toLowerCase().normalize('NFKC');
   const tokens = new Set();
+  const timeNumbers = timeNumberSet(text);
   for (const match of text.matchAll(/[a-z0-9][a-z0-9.+-]*/g)) {
     const token = normalizeNumberToken(match[0].replace(/[.+-]+$/, ''));
-    if (token.length < 2 || TITLE_STOPWORDS.has(token) || isYearToken(token)) continue;
+    if (token.length < 2 || TITLE_STOPWORDS.has(token) || isYearToken(token) || timeNumbers.has(token)) continue;
     tokens.add(token);
   }
   const hanText = text.replace(TITLE_GENERIC_PHRASES, ' ');
@@ -468,12 +480,13 @@ function entityTokens(title = '', options = {}) {
   const text = String(title).toLowerCase().normalize('NFKC');
   const entities = new Set();
   const ascii = new Set();
+  const timeNumbers = timeNumberSet(text);
   const enEntitySet = new Set((options.enEntities || []).map((entity) => String(entity).toLowerCase()));
   const cnEntities = options.cnEntities || [];
 
   for (const match of text.matchAll(/[a-z0-9][a-z0-9.+-]*/g)) {
     const token = normalizeNumberToken(match[0].replace(/[.+-]+$/, ''));
-    if (token.length < 2) continue;
+    if (token.length < 2 || timeNumbers.has(token)) continue;
     ascii.add(token);
     if (!isYearToken(token) && (/\d/.test(token) || enEntitySet.has(token))) entities.add(token);
   }
@@ -482,10 +495,17 @@ function entityTokens(title = '', options = {}) {
   }
   for (const entity of cnEntities) {
     const value = String(entity).toLowerCase();
-    if (value && text.includes(value)) entities.add(value);
+    if (!value || !text.includes(value)) continue;
+    entities.add(value);
+    // 中文关键词是双字词，实体也要把双字片段纳入，避免把公司名当成主题词。
+    // 只对中文实体做双字拆分，避免把 openai 拆成 op/pe/en/na/ai。
+    if (/[\p{Script=Han}]/u.test(value)) {
+      for (let i = 0; i < value.length - 1; i += 1) entities.add(value.slice(i, i + 2));
+    }
   }
   for (const match of text.matchAll(/\d+(?:\.\d+)?%?/g)) {
     const token = normalizeNumberToken(match[0]);
+    if (timeNumbers.has(token.replace('%', ''))) continue;
     if (!isYearToken(token.replace('%', ''))) entities.add(`n:${token}`);
   }
   return entities;
@@ -549,16 +569,26 @@ function eventMatch(a, b, options = {}) {
   const tokensB = contentTokens(b);
   const sharedKeywords = [...tokensA].filter((token) => tokensB.has(token));
   const keyword = tokensA.size && tokensB.size ? sharedKeywords.length / Math.min(tokensA.size, tokensB.size) : 0;
-  if (keyword >= strongKeyword) {
-    return { matched: true, reason: 'keyword', bigram, keyword, entity: 0 };
-  }
   const entitiesA = entityTokens(a, options);
   const entitiesB = entityTokens(b, options);
   const entity = jaccard(entitiesA, entitiesB);
   // 除公司/产品名外，至少还要共享一个事件主题词，避免「同公司不同事件」误并。
   const sharedTopic = sharedKeywords.some((token) => !entitiesA.has(token) && !entitiesB.has(token));
-  const matched = keyword >= minKeyword && entity >= minEntity && sharedTopic;
-  return { matched, reason: matched ? 'keyword+entity' : 'none', bigram, keyword, entity, sharedTopic };
+  const strongEntity = options.strongEntityOverlap ?? 0.60;
+  const productFamilies = new Set((options.productFamilies || []).map((family) => String(family).toLowerCase()));
+  const modelShared = [...entitiesA].some((token) => {
+    if (!entitiesB.has(token) || token.startsWith('n:')) return false;
+    return productFamilies.has(token) || (/[a-z]/.test(token) && /\d/.test(token));
+  });
+  const matched =
+    (keyword >= minKeyword && entity >= minEntity && sharedTopic) ||
+    (keyword >= strongKeyword && entity >= strongEntity && modelShared);
+  const reason = matched
+    ? keyword >= strongKeyword && entity >= strongEntity
+      ? 'keyword+entity-strong'
+      : 'keyword+entity'
+    : 'none';
+  return { matched, reason, bigram, keyword, entity, sharedTopic };
 }
 
 function clusterNews(items, options = {}) {
@@ -594,6 +624,7 @@ async function collectNews(today) {
     minKeywordOverlap: numberEnv('CLUSTER_MIN_KEYWORD_OVERLAP', config.clusterMinKeywordOverlap || 0.30),
     minEntityOverlap: numberEnv('CLUSTER_MIN_ENTITY_OVERLAP', config.clusterMinEntityOverlap || 0.40),
     strongKeywordOverlap: numberEnv('CLUSTER_STRONG_KEYWORD_OVERLAP', config.clusterStrongKeywordOverlap || 0.60),
+    strongEntityOverlap: numberEnv('CLUSTER_STRONG_ENTITY_OVERLAP', config.clusterStrongEntityOverlap || 0.60),
   };
   const filters = await loadFilters();
   Object.assign(clusterOptions, {
