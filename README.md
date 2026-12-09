@@ -11,6 +11,19 @@ npm ci
 npm run dev
 ```
 
+## RSS 订阅
+
+站点提供 RSS 2.0 订阅地址 `https://news.vortoy.com/feed.xml`，输出最新 30 期日报（摘要，复用日报页标题与描述）。首页与每个日报页的 `<head>` 各有一条 `<link rel="alternate" type="application/rss+xml">` 指向它，首页 nav 也有「RSS 订阅」入口。
+
+feed 在构建期由 `app/feed.xml/route.ts` 静态生成；条目取 `getReportSummaries().slice(0, 30)`，`pubDate` 用 `generatedAtToRfc822`（`+0800`），与 sitemap 的 `lastmod` 同一时刻。改的是构建时代码，新增日报入库后需重新构建部署，feed 才会更新。
+
+离线自查（读构建产物，不联网）：
+
+```bash
+npm run build
+node scripts/check-feed.mjs
+```
+
 ## Cloudflare Workers 部署
 
 使用 Node.js 22.12 或更新的受支持版本和已获部署权限的 Wrangler 登录。生产 Worker 名为 `daily-tech-archive`，域名在 `wrangler.jsonc` 中配置。

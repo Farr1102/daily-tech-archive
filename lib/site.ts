@@ -105,3 +105,51 @@ export function generatedAtToIso(value?: string) {
 
   return `${year}-${month}-${day}T${hour}:${minute}:${second}+08:00`;
 }
+
+const RFC822_WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+const RFC822_MONTHS = [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec",
+];
+
+/**
+ * 把 generatedAtToIso 的输出（YYYY-MM-DDTHH:mm:ss+08:00）转成 RFC 822（+0800）。
+ * 直接按 +08:00 固定时区拼装，保证与 sitemap 的 lastmod 表示同一时刻（秒级相等），
+ * 且保留数字时区 +0800（RFC 822 合法，避免阅读器按本地时区误解）。
+ * 解析不出时返回 undefined，调用方据此跳过该条，不输出非法时间。
+ */
+export function isoToRfc822(iso?: string): string | undefined {
+  if (!iso) return undefined;
+  const matched = iso.match(
+    /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})\+08:00$/,
+  );
+  if (!matched) return undefined;
+
+  const [, year, month, day, hour, minute, second] = matched;
+  const timestamp = new Date(`${year}-${month}-${day}T${hour}:${minute}:${second}+08:00`);
+  if (Number.isNaN(timestamp.getTime())) return undefined;
+
+  // 星期按日历日期本身算（不是 UTC 时刻），否则凌晨的 +08:00 会被算成前一天。
+  // 取该日期的 00:00Z 只为拿到正确星期，与具体时刻和时区无关。
+  const weekday = RFC822_WEEKDAYS[new Date(`${year}-${month}-${day}T00:00:00Z`).getUTCDay()];
+  const monthName = RFC822_MONTHS[Number(month) - 1];
+  return `${weekday}, ${day} ${monthName} ${year} ${hour}:${minute}:${second} +0800`;
+}
+
+/**
+ * 归档 generatedAt 直出 RFC 822（+0800），feed 的 pubDate 唯一出口。
+ * 内部复用 generatedAtToIso，与 sitemap 同一解析口径，不重复解析逻辑。
+ */
+export function generatedAtToRfc822(value?: string): string | undefined {
+  return isoToRfc822(generatedAtToIso(value));
+}

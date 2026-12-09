@@ -10,7 +10,7 @@ import {
   githubMarkdownUrl,
   sourceDistribution,
 } from "@/lib/reports";
-import { reportCanonicalUrl, reportDescription, reportTitle } from "@/lib/site";
+import { canonicalUrl, reportCanonicalUrl, reportDescription, reportTitle } from "@/lib/site";
 
 const externalLinkProps = {
   target: "_blank",
@@ -44,6 +44,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description,
     alternates: {
       canonical,
+      types: {
+        "application/rss+xml": canonicalUrl("/feed.xml"),
+      },
     },
     openGraph: {
       type: "article",
