@@ -1433,6 +1433,8 @@ async function main() {
     generatedAt,
     timezone: TIMEZONE,
     timezoneLabel: TIMEZONE_LABEL,
+    // 生成方式：本地手动出报为 local-manual，工作流出报为 github-actions-schedule / github-actions-catchup。
+    generatedBy: process.env.DAILY_TECH_GENERATED_BY || 'local-manual',
     newsCount: news.length,
     githubCount: githubHot.length,
     builderSignalCount: builderSignals.length,

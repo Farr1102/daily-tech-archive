@@ -2,6 +2,10 @@
 set -euo pipefail
 
 # 仓库位置从脚本自身推导，仓库搬家后不再失效；仍可用 DAILY_TECH_REPO_DIR 覆盖
+#
+# 注意：launchd 拉起的进程没有 ~/Desktop 的访问授权（VTY-16 实测：读文件 exit=1、
+# 执行仓库脚本 exit=126，报 Operation not permitted），所以这个脚本只能在交互式
+# shell 里手动跑；定时出报与推送由 GitHub Actions 承担，见 README「出报触发口径」。
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_DIR="${DAILY_TECH_REPO_DIR:-$(cd "$SCRIPT_DIR/.." && pwd)}"
 BRANCH="${DAILY_TECH_BRANCH:-main}"

@@ -1,0 +1,89 @@
+#!/usr/bin/env bash
+# 本地巡检（VTY-16）：确认当日日报已进入 origin/main 且线上可见。
+#
+# 为什么是这个形态：
+#   macOS 的 launchd 上下文没有 ~/Desktop 的访问授权（实测读文件 exit=1、执行脚本 exit=126，
+#   报 "Operation not permitted"），仓库留在桌面目录时本地定时任务无法读写仓库。
+#   因此定时出报改由 GitHub Actions 承担（见 README「出报触发口径」），本任务只做巡检：
+#   只读网络与 ~/.local 状态目录，不触碰桌面目录，不做 git 写操作。
+#
+# 输出约定：
+#   正常状态写入 daily-tech-watch.log（滚动，超过阈值轮转）；
+#   告警写入 daily-tech-watch.alerts.log（同样滚动）；
+#   只有非预期错误才写 daily-tech-push.err.log —— 该文件必须保持不增长。
+set -uo pipefail
+
+REPO_SLUG="${DAILY_TECH_REPO_SLUG:-Farr1102/daily-tech-archive}"
+SITE_URL="${DAILY_TECH_SITE_URL:-https://news.vortoy.com/}"
+STATE_DIR="${DAILY_TECH_STATE_DIR:-/Users/farr/.local/state/daily-tech-archive}"
+STATUS_LOG="$STATE_DIR/daily-tech-watch.log"
+ALERT_LOG="$STATE_DIR/daily-tech-watch.alerts.log"
+ERR_LOG="$STATE_DIR/daily-tech-push.err.log"
+SITE_TMP="$STATE_DIR/.site-check.html"
+MAX_LOG_BYTES=$((200 * 1024))
+CURL_TIMEOUT="${DAILY_TECH_CURL_TIMEOUT:-20}"
+
+mkdir -p "$STATE_DIR"
+
+rotate_if_needed() {
+  local file="$1"
+  [ -f "$file" ] || return 0
+  local size
+  size=$(wc -c <"$file" | tr -d ' ')
+  if [ "$size" -ge "$MAX_LOG_BYTES" ]; then
+    mv -f "$file" "$file.1"
+  fi
+}
+
+now="$(TZ=Asia/Shanghai date '+%F %T')"
+today="$(TZ=Asia/Shanghai date +%F)"
+
+rotate_if_needed "$STATUS_LOG"
+rotate_if_needed "$ALERT_LOG"
+
+api_json="$(curl -fsS --max-time "$CURL_TIMEOUT" "https://api.github.com/repos/$REPO_SLUG/contents/daily-tech?ref=main" 2>/dev/null || true)"
+if [ -z "$api_json" ]; then
+  printf '%s github_api_failed repo=%s\n' "$now" "$REPO_SLUG" >>"$ALERT_LOG"
+  printf '%s fetch github api failed\n' "$now" >>"$ERR_LOG"
+  exit 1
+fi
+
+origin_date="$(printf '%s' "$api_json" | grep -o '20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]\.json' | sort | tail -n 1 | sed 's/\.json$//')"
+
+# 站点首页对 curl 会返回 Cloudflare 机器人挑战（403），不是站点故障；只有 200 才解析日报链接。
+site_status="$(curl -s -o "$SITE_TMP" -w '%{http_code}' --max-time "$CURL_TIMEOUT" "$SITE_URL" 2>/dev/null || echo 000)"
+site_date=""
+if [ "$site_status" = "200" ]; then
+  site_date="$(grep -o '/report/20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]' "$SITE_TMP" 2>/dev/null | sed 's#^/report/##' | sort | tail -n 1)"
+fi
+rm -f "$SITE_TMP"
+
+status="ok"
+note=""
+if [ -z "$origin_date" ]; then
+  status="no-archive"
+  note="origin/main 上没有读到任何日报归档"
+elif [[ "$origin_date" < "$today" ]]; then
+  status="archive-lagging"
+  note="origin/main 最新归档 ${origin_date} 早于今日 ${today}"
+elif [ "$site_status" != "200" ]; then
+  # 站点核对要用真实浏览器，curl 会被机器人挑战拦住，这里只记录状态，不算错误。
+  status="site-check-skipped"
+  note="站点首页 HTTP ${site_status}（curl 会被 Cloudflare 挑战拦住，需真实浏览器核对）"
+elif [ -z "$site_date" ]; then
+  status="site-unreachable"
+  note="站点首页读取不到日报链接"
+elif [[ "$site_date" < "$today" ]]; then
+  # 线上发布目前是人工部署，站点落后于归档是已知状态，记为告警但不算错误。
+  status="site-lagging"
+  note="线上最新日报 ${site_date} 早于今日 ${today}（归档已入库，等待部署）"
+fi
+
+if [ "$status" = "ok" ] || [ "$status" = "site-check-skipped" ] || [ "$status" = "site-lagging" ]; then
+  printf '%s status=%s origin=%s site=%s today=%s note=%s\n' "$now" "$status" "$origin_date" "${site_date:-unknown}" "$today" "$note" >>"$STATUS_LOG"
+else
+  printf '%s status=%s origin=%s site=%s today=%s note=%s\n' "$now" "$status" "$origin_date" "${site_date:-unknown}" "$today" "$note" >>"$ALERT_LOG"
+  printf '%s status=%s note=%s\n' "$now" "$status" "$note" >>"$STATUS_LOG"
+fi
+
+exit 0

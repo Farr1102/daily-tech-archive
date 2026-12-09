@@ -39,3 +39,40 @@ daily-tech/YYYY-MM-DD.md
 ```
 
 JSON 字段见 `lib/reports.ts` 中的 `DailyReport` 类型。
+
+## 出报触发口径
+
+定时出报由 GitHub Actions 承担，本机 launchd 不再参与生成与推送。
+
+- 主任务：`.github/workflows/daily-tech-digest.yml`，`schedule` 的 cron 写的是 **UTC 03:00 与 10:00**，对应北京时间 **11:00 与 18:00**。GitHub Actions 只按 UTC 评估 cron，工作流里的 `timezone` 字段不被识别，已删除；`env.TZ=Asia/Shanghai` 只影响脚本内部日期，不影响触发时刻。平台排队会带来分钟级延迟。
+- 巡检任务：`.github/workflows/daily-tech-catchup.yml`，每 15 分钟检查一次。当日归档缺失且已过北京时间 11:00 时补出报并提交；当日归档已存在则跳过，不重复生成。
+- 手动出报：本地跑 `npm run digest`，归档里 `generatedBy` 记为 `local-manual`，工作流出报记为 `github-actions-schedule` 或 `github-actions-catchup`，便于分辨当日归档是哪条路径产出的。
+- 两个工作流共用并发组 `daily-tech-digest`，不会同时写 `main`。
+
+## 发布口径
+
+线上发布目前是人工部署，步骤如下（`scripts/deploy-daily-tech.sh` 是同一套步骤的脚本版）：
+
+```bash
+git log -1 --pretty='%h %s'          # 确认归档提交已推送
+bash scripts/deploy-daily-tech.sh     # npm ci + npm run cf:deploy，并打印最新部署版本
+```
+
+部署后核对三处：部署版本号（`npx wrangler deployments list`）、`https://news.vortoy.com/report/<当日日期>` 能打开、首页列出当日日报入口。
+
+要让线上自动出现新归档，需要在 Cloudflare 控制台的 Workers Builds 里连接本仓库（部署命令 `npm run cf:deploy`），这一步需要账户管理员权限，属于独立跟进项。
+
+## 本地定时任务与 macOS 权限
+
+launchd 拉起的进程没有 `~/Desktop` 的访问授权：实测读桌面目录里的文件返回 `Operation not permitted`（读 exit=1，执行仓库脚本 exit=126），同一脚本在交互式 shell 里 exit=0。仓库在桌面目录时，本地定时任务无法读写仓库，改配置路径解决不了这个问题。
+
+所以本地定时任务只做巡检，不碰仓库：
+
+- 巡检脚本源码在 `scripts/daily-tech-watchdog.sh`，安装到 `~/.local/bin/daily-tech-watchdog.sh` 后由 launchd 任务 `com.farr.daily-tech-push` 每 15 分钟调用。launchd 读不到桌面目录，所以只能复制到 `~/.local/bin` 运行：
+
+  ```bash
+  cp scripts/daily-tech-watchdog.sh ~/.local/bin/daily-tech-watchdog.sh
+  ```
+
+- 巡检内容：读取 origin/main 上的最新日报日期、线上首页的最新日报日期，与当日北京时间比较，结果写入 `~/.local/state/daily-tech-archive/daily-tech-watch.log`，异常写入 `daily-tech-watch.alerts.log`；`daily-tech-push.err.log` 只收非预期错误，必须保持不增长。
+

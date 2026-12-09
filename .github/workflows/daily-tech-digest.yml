@@ -12,8 +12,9 @@ on:
           - "true"
           - "false"
   schedule:
-    - cron: "0 11,18 * * *"
-      timezone: "Asia/Shanghai"
+    # GitHub Actions 的 schedule 只按 UTC 评估 cron，workflow 里的 timezone 字段不被识别（VTY-16）。
+    # 这里写的是 UTC 03:00 与 10:00，对应北京时间 11:00 与 18:00；平台排队会带来分钟级延迟。
+    - cron: "0 3,10 * * *"
 
 permissions:
   contents: write
@@ -30,6 +31,7 @@ jobs:
 
     env:
       TZ: Asia/Shanghai
+      DAILY_TECH_GENERATED_BY: github-actions-schedule
       FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
       GITHUB_TOKEN: ${{ github.token }}
       SEND_FEISHU: ${{ github.event_name == 'schedule' || inputs.send_feishu == 'true' }}

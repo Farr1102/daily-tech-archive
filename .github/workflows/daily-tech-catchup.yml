@@ -1,0 +1,93 @@
+name: Daily Tech Catch-up
+
+# 巡检出报：定时任务漏跑或失败时，当日归档缺失就补一次（VTY-16）。
+# 主任务在 .github/workflows/daily-tech-digest.yml，cron 为 UTC 03:00 与 10:00（北京时间 11:00 与 18:00）。
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Generate and push even if today's archive already exists"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      send_feishu:
+        description: "Send the Feishu card after generating the digest"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "true"
+          - "false"
+  schedule:
+    # 每 15 分钟巡检一次（UTC 评估）。
+    - cron: "*/15 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-tech-digest
+  cancel-in-progress: false
+
+jobs:
+  catchup:
+    name: Generate missing digest
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    env:
+      TZ: Asia/Shanghai
+      DAILY_TECH_GENERATED_BY: github-actions-catchup
+      CATCHUP_START_HOUR: "11"
+      FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+      GITHUB_TOKEN: ${{ github.token }}
+      SEND_FEISHU: ${{ github.event_name == 'schedule' && inputs.force == 'true' }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+
+      - name: Check whether today's archive is missing
+        id: check
+        run: |
+          today="$(TZ=Asia/Shanghai date +%F)"
+          hour="$(TZ=Asia/Shanghai date +%H)"
+          echo "today=$today" >> "$GITHUB_OUTPUT"
+          echo "beijing_hour=$hour" >> "$GITHUB_OUTPUT"
+          if [ "$hour" -lt "$CATCHUP_START_HOUR" ]; then
+            echo "skip=too-early"
+            echo "reason=北京时间 ${hour} 点，早于 ${CATCHUP_START_HOUR} 点，不补当日日报" >> "$GITHUB_OUTPUT"
+          elif [ -f "daily-tech/${today}.json" ] && [ "${{ inputs.force }}" != "true" ]; then
+            echo "skip=exists"
+            echo "reason=当日归档 daily-tech/${today}.json 已存在" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=no"
+            echo "reason=当日归档缺失，需要补出报" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Report skip reason
+        if: steps.check.outputs.skip != 'no'
+        run: |
+          echo "skip=${{ steps.check.outputs.skip }} date=${{ steps.check.outputs.today }} hour=${{ steps.check.outputs.beijing_hour }}"
+          echo "${{ steps.check.outputs.reason }}"
+
+      - name: Generate digest
+        if: steps.check.outputs.skip == 'no'
+        run: node scripts/generate-daily-tech.mjs
+
+      - name: Commit archive
+        if: steps.check.outputs.skip == 'no'
+        run: |
+          git config user.name "daily-tech-bot"
+          git config user.email "actions@github.com"
+          git add daily-tech/*.md daily-tech/*.json
+          git diff --cached --quiet || git commit -m "chore: archive daily tech report $(TZ=Asia/Shanghai date +%F)"
+          git push
