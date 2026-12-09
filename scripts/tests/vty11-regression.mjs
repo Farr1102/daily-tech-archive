@@ -50,7 +50,10 @@ function crossSourceClusters(clusters) {
 
 const mod = await import(`file://${path.join(REPO, 'scripts/generate-daily-tech.mjs')}?diff2=${Date.now()}`);
 
-const baselineSrc = execFileSync('git', ['show', 'HEAD:scripts/generate-daily-tech.mjs'], {
+// 基线固定为 VTY-11 改动之前的提交，不能用 HEAD：
+// 否则提交之后 HEAD 就是新逻辑，差分变成自我对比，恒等于零差异。
+const BASELINE_REF = process.env.VTY11_BASELINE_REF || '1190c8f';
+const baselineSrc = execFileSync('git', ['show', `${BASELINE_REF}:scripts/generate-daily-tech.mjs`], {
   cwd: REPO, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024,
 });
 const tmpDir = fs.mkdtempSync(path.join(process.env.TMPDIR || '/tmp', 'vty11-base2-'));
@@ -110,6 +113,7 @@ for (const f of files) {
 }
 
 console.log('===== 差分回归（簇成员集合口径）=====');
+console.log(`基线参考提交        : ${BASELINE_REF}`);
 console.log(`归档期数              : ${files.length}`);
 console.log(`基线跨源簇数          : ${baseTotal}`);
 console.log(`新逻辑跨源簇数        : ${newTotal}`);
