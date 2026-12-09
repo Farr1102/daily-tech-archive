@@ -1,8 +1,9 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09 11:30:13",
+  "generatedAt": "2026-12-09 12:37:56",
   "timezone": "Asia/Shanghai",
   "timezoneLabel": "北京时间 UTC+8",
+  "generatedBy": "github-actions-catchup",
   "newsCount": 10,
   "githubCount": 5,
   "builderSignalCount": 5,
@@ -11,9 +12,9 @@
     "IT之家": 1,
     "少数派": 1,
     "InfoQ 中文": 1,
+    "量子位": 1,
     "爱范儿": 1,
     "开源中国": 1,
-    "cnBeta": 1,
     "TechCrunch": 1,
     "The Verge": 1,
     "Ars Technica": 1,
@@ -24,12 +25,18 @@
   "relaxedPerSourceCap": false,
   "filterStats": {
     "promo": {
-      "count": 17,
+      "count": 18,
       "bySource": {
-        "IT之家": 1,
+        "IT之家": 2,
         "Wired": 16
       },
       "items": [
+        {
+          "source": "IT之家",
+          "title": "易速马追风 E03 头戴式游戏耳机上市：53mm 单元，冰丝网布耳罩，到手价 199 元",
+          "link": "https://www.ithome.com/1/039/109.htm",
+          "reason": "title matched 到手价"
+        },
         {
           "source": "IT之家",
           "title": "机械革命星耀 15 柔光版 AI 9 H 365 轻薄本上市，到手价 5949.15 元",
@@ -104,12 +111,6 @@
         },
         {
           "source": "Wired",
-          "title": "Dyson Promo Codes: 25% Off in December 2026",
-          "link": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
           "title": "AT&T Promo Codes: $50 Off This December 2026",
           "link": "https://www.wired.com/story/att-promo-code/",
           "reason": "title matched \\bpromo\\s*codes?\\b"
@@ -128,6 +129,12 @@
         },
         {
           "source": "Wired",
+          "title": "Dyson Promo Codes: 25% Off in December 2026",
+          "link": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
           "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
           "link": "https://www.wired.com/story/hungryroot-promo-code/",
           "reason": "title matched \\bcoupons?\\b"
@@ -138,10 +145,10 @@
       "count": 214,
       "bySource": {
         "IT之家": 4,
-        "InfoQ 中文": 20,
         "少数派": 10,
-        "爱范儿": 20,
+        "InfoQ 中文": 20,
         "GitHub Blog": 10,
+        "爱范儿": 20,
         "cnBeta": 150
       },
       "items": [
@@ -171,6 +178,107 @@
           "title": "机械革命星耀 15 柔光版 AI 9 H 365 轻薄本上市，到手价 5949.15 元",
           "removed": [
             "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "我的 2026 年度好物",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+          "removed": [
+            "少数派的近期动态[\\s\\S]*?下载看看",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派评 | 近期值得关注的 App",
+          "removed": [
+            "下载少数派客户端[\\s\\S]*$"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "工作多年后，还有必要再读一个硕士吗？",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "LaunchOS：原生的启动台，给念旧的你",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：特斯拉 FSD 在中国落地",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AWS Context 正式上线，为业务智能体提供免费共享图谱",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AgentCore 现已推出代理质量优化功能，目前处于预览阶段",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Amazon Bedrock AgentCore Identity 正式推出：为 AI Agent 规模化应用提供身份安全保障",
+          "removed": [
+            "点击查看原文[>》]?"
           ]
         },
         {
@@ -286,104 +394,73 @@
           ]
         },
         {
-          "source": "InfoQ 中文",
-          "title": "使用Amazon Bedrock AgentCore可观察性优化生产代理",
+          "source": "GitHub Blog",
+          "title": "Secure your repository in two minutes with gh secure",
           "removed": [
-            "点击查看原文[>》]?"
+            "The post .+ appeared first on .+$"
           ]
         },
         {
-          "source": "InfoQ 中文",
-          "title": "AGENTCOST02-BP02 通过高效的提示工程优化成本令牌消耗",
+          "source": "GitHub Blog",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
           "removed": [
-            "点击查看原文[>》]?"
+            "The post .+ appeared first on .+$"
           ]
         },
         {
-          "source": "InfoQ 中文",
-          "title": "从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+          "source": "GitHub Blog",
+          "title": "How do you build securely when AI is writing more of the code?",
           "removed": [
-            "点击查看原文[>》]?"
+            "The post .+ appeared first on .+$"
           ]
         },
         {
-          "source": "InfoQ 中文",
-          "title": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业",
+          "source": "GitHub Blog",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "removed": [
-            "点击查看原文[>》]?"
+            "The post .+ appeared first on .+$"
           ]
         },
         {
-          "source": "少数派",
-          "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+          "source": "GitHub Blog",
+          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
           "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "The post .+ appeared first on .+$"
           ]
         },
         {
-          "source": "少数派",
-          "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+          "source": "GitHub Blog",
+          "title": "Art of play in the age of AI",
           "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "The post .+ appeared first on .+$"
           ]
         },
         {
-          "source": "少数派",
-          "title": "我的 2026 年度好物",
+          "source": "GitHub Blog",
+          "title": "How to choose the next safe step in application modernization",
           "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "The post .+ appeared first on .+$"
           ]
         },
         {
-          "source": "少数派",
-          "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+          "source": "GitHub Blog",
+          "title": "These are the gifts developers will actually want",
           "removed": [
-            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "The post .+ appeared first on .+$"
           ]
         },
         {
-          "source": "少数派",
-          "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+          "source": "GitHub Blog",
+          "title": "The best things in open source are built together",
           "removed": [
-            "少数派的近期动态[\\s\\S]*?下载看看",
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "The post .+ appeared first on .+$"
           ]
         },
         {
-          "source": "少数派",
-          "title": "派评 | 近期值得关注的 App",
+          "source": "GitHub Blog",
+          "title": "Maintainers don’t need more AI bug reports. They need fixes.",
           "removed": [
-            "下载少数派客户端[\\s\\S]*$"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "工作多年后，还有必要再读一个硕士吗？",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "LaunchOS：原生的启动台，给念旧的你",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "派早报：特斯拉 FSD 在中国落地",
-          "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
-          ]
-        },
-        {
-          "source": "少数派",
-          "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
-          "removed": [
-            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "The post .+ appeared first on .+$"
           ]
         },
         {
@@ -428,109 +505,63 @@
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?",
             "让好想法不再「倒」在开机前"
           ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "14.77 万元起！吉利星越 L PLUS 上市，这次轮到蓝牌车卷配置了",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "国产大模型的天花板，不该由英伟达决定",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "iPhone 输入法的「恐怖谷」，其实一点不恐怖",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
         }
       ]
     }
   },
   "news": [
     {
-      "title": "消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室",
-      "link": "https://www.ithome.com/1/039/076.htm",
-      "summary": "IT之家 12 月 9 日消息，据“创智记”公众号消息，从多位内部人士处了解，今年 10 月左右，华为常务董事、产品投资评审委员会主任、终端 BG 董事长 余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室 。 据IT之家此前报道，6 月 12 日，在华为开发者大会 HDC 2026 主题演讲中， 余承东正式发布开源盘古 open...",
-      "publishedRaw": "Wed, 09 Dec 2026 03:19:53 GMT",
-      "ts": 1796786393000,
+      "title": "曝三星酝酿大容量电池，Galaxy S28 系列手机有望冲击 6000mAh 级别",
+      "link": "https://www.ithome.com/1/038/993.htm",
+      "summary": "IT之家 12 月 9 日消息，荷兰科技 Galaxy Club 昨日（12 月 8 日）发布博文，报道称三星正在测试高容量的电池， 计划用于 Galaxy S28 系列手机，有望让其达到 6000mAh 级别。 报道称三星目前正在推进手机电池容量升级，Galaxy S27 Pro 和 S27 Ultra 将分别搭载 5200mAh 和 5700mAh（也...",
+      "publishedRaw": "Wed, 09 Dec 2026 01:24:39 GMT",
+      "ts": 1796779479000,
       "date": "2026-12-09",
       "source": "IT之家",
-      "lang": "zh"
+      "lang": "zh",
+      "related": [
+        {
+          "title": "三星据称正在为Galaxy S28系列测试更大容量电池",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1589954.htm",
+          "source": "cnBeta",
+          "date": "2026-12-09",
+          "score": 0.529,
+          "bigram": 0.508,
+          "keyword": 0.471,
+          "entity": 0.667,
+          "reason": "keyword+entity",
+          "topics": []
+        }
+      ]
     },
     {
-      "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-      "link": "https://sspai.com/post/120249",
-      "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。",
-      "publishedRaw": "Wed, 09 Dec 2026 08:30:59 +0800",
-      "ts": 1796776259000,
+      "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+      "link": "https://sspai.com/post/120073",
+      "summary": "",
+      "publishedRaw": "Wed, 09 Dec 2026 10:41:01 +0800",
+      "ts": 1796784061000,
       "date": "2026-12-09",
       "source": "少数派",
       "lang": "zh"
     },
     {
-      "title": "Datadog Java 生态现状报告",
-      "link": "https://www.infoq.cn/article/y5zV9xbHKlKOfXdvNqOa?utm_source=rss&utm_medium=article",
+      "title": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/N4z6iQidbP5vQJUCeBdy?utm_source=rss&utm_medium=article",
       "summary": "",
-      "publishedRaw": "Wed, 09 Dec 2026 11:00:00 GMT",
-      "ts": 1796814000000,
+      "publishedRaw": "Wed, 09 Dec 2026 12:00:00 GMT",
+      "ts": 1796817600000,
       "date": "2026-12-09",
       "source": "InfoQ 中文",
+      "lang": "zh"
+    },
+    {
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "link": "https://www.qbitai.com/2026/12/516091.html",
+      "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+      "publishedRaw": "Wed, 09 Dec 2026 02:36:50 +0000",
+      "ts": 1796783810000,
+      "date": "2026-12-09",
+      "source": "量子位",
       "lang": "zh"
     },
     {
@@ -566,60 +597,6 @@
       "date": "2026-12-09",
       "source": "开源中国",
       "lang": "zh"
-    },
-    {
-      "title": "Google推出新一代图像生成模型Nano Banana 3",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1589936.htm",
-      "summary": "Google推出新一代图像生成模型Nano Banana 3，主打非破坏性编辑与图层处理能力，进一步向专业图像编辑市场发起挑战。该公司表示，新模型在识别和区分图像中的不同对象方面较前代产品有明显提升，用户可通过点击、手绘草图或文字提示，选取并编辑画面中的任意元素。",
-      "publishedRaw": "Tue, 08 Dec 2026 17:30:27 GMT",
-      "ts": 1796751027000,
-      "date": "2026-12-09",
-      "source": "cnBeta",
-      "lang": "zh",
-      "related": [
-        {
-          "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-          "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-          "source": "TechCrunch",
-          "date": "2026-12-09",
-          "score": 0.488,
-          "bigram": 0.319,
-          "keyword": 0.429,
-          "entity": 1,
-          "reason": "keyword+entity",
-          "topics": [
-            "launch"
-          ]
-        },
-        {
-          "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-          "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-          "source": "Ars Technica",
-          "date": "2026-12-09",
-          "score": 0.383,
-          "bigram": 0.275,
-          "keyword": 0.375,
-          "entity": 0.667,
-          "reason": "keyword+entity",
-          "topics": [
-            "launch"
-          ]
-        },
-        {
-          "title": "Google’s Nano Banana 3 Is Here to Make AI Images Even More Realistic, for Better or Worse",
-          "link": "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/",
-          "source": "CNET",
-          "date": "2026-12-09",
-          "score": 0.457,
-          "bigram": 0.289,
-          "keyword": 0.375,
-          "entity": 1,
-          "reason": "keyword+entity",
-          "topics": [
-            "launch"
-          ]
-        }
-      ]
     },
     {
       "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
@@ -682,7 +659,7 @@
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars": "62,320",
+      "stars": "62,345",
       "starsToday": "398",
       "source": "GitHub Trending",
       "chineseMeaning": "TypeScript 项目，可理解为：围绕“Chrome DevTools for coding agents”的开源项目。"
@@ -692,7 +669,7 @@
       "url": "https://github.com/helm/helm",
       "description": "The Kubernetes Package Manager",
       "language": "Go",
-      "stars": "30,758",
+      "stars": "30,766",
       "starsToday": "23",
       "source": "GitHub Trending",
       "chineseMeaning": "Go 项目，主要方向：开发框架或工具库、云原生 / 运维基础设施。"
@@ -702,7 +679,7 @@
       "url": "https://github.com/RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder i...",
       "language": "Python",
-      "stars": "10,129",
+      "stars": "10,160",
       "starsToday": "1709",
       "source": "GitHub Trending",
       "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
@@ -712,7 +689,7 @@
       "url": "https://github.com/ruvnet/ruflo",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features...",
       "language": "TypeScript",
-      "stars": "83,463",
+      "stars": "83,482",
       "starsToday": "129",
       "source": "GitHub Trending",
       "chineseMeaning": "TypeScript 项目，主要方向：AI / 大模型、云原生 / 运维基础设施。"
@@ -722,7 +699,7 @@
       "url": "https://github.com/prettier/prettier",
       "description": "Prettier is an opinionated code formatter.",
       "language": "JavaScript",
-      "stars": "52,718",
+      "stars": "52,732",
       "starsToday": "19",
       "source": "GitHub Trending",
       "chineseMeaning": "JavaScript 项目，可理解为：围绕“Prettier is an opinionated code formatter.”的开源项目。"
@@ -778,6 +755,19 @@
   "demandSignals": [
     {
       "title": "Exercise: Secure your Repository's Supply Chain",
+      "summary": "## Secure your Repository's Supply Chain 👋 Hey there @shafiqmugabe! Welcome to your Skills exercise! Let's explore how to secure your repo...",
+      "link": "https://github.com/shafiqmugabe/skills-secure-repository-supply-chain/issues/1",
+      "source": "GitHub Issue · shafiqmugabe/skills-secure-repository-supply-chain",
+      "publishedRaw": "2026-12-09T03:19:48Z",
+      "date": "2026-12-09",
+      "points": 0,
+      "comments": 14,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 81
+    },
+    {
+      "title": "Exercise: Secure your Repository's Supply Chain",
       "summary": "## Secure your Repository's Supply Chain 👋 Hey there @Mecatronico26! Welcome to your Skills exercise! Let's explore how to secure your rep...",
       "link": "https://github.com/Mecatronico26/skills-secure-repository-supply-chain/issues/1",
       "source": "GitHub Issue · Mecatronico26/skills-secure-repository-supply-chain",
@@ -790,11 +780,11 @@
       "score": 81
     },
     {
-      "title": "Exercise: Integrate MCP with Copilot",
-      "summary": "## Integrate MCP with Copilot 👋 Hey there @ujohner! Welcome to your Skills exercise! This exercise will help you learn how to expand GitHu...",
-      "link": "https://github.com/ujohner/skills-integrate-mcp-with-copilot/issues/1",
-      "source": "GitHub Issue · ujohner/skills-integrate-mcp-with-copilot",
-      "publishedRaw": "2026-12-09T00:26:25Z",
+      "title": "Exercise: Secure your Repository's Supply Chain",
+      "summary": "## Secure your Repository's Supply Chain 👋 Hey there @shafiqhamdan! Welcome to your Skills exercise! Let's explore how to secure your repo...",
+      "link": "https://github.com/shafiqhamdan/skills-secure-repository-supply-chain/issues/1",
+      "source": "GitHub Issue · shafiqhamdan/skills-secure-repository-supply-chain",
+      "publishedRaw": "2026-12-09T03:17:40Z",
       "date": "2026-12-09",
       "points": 0,
       "comments": 14,
@@ -803,24 +793,11 @@
       "score": 81
     },
     {
-      "title": "Exercise: Integrate MCP with Copilot",
-      "summary": "## Integrate MCP with Copilot 👋 Hey there @RaihanPratama-cyber! Welcome to your Skills exercise! This exercise will help you learn how to...",
-      "link": "https://github.com/RaihanPratama-cyber/skills-integrate-mcp-with-copilot/issues/1",
-      "source": "GitHub Issue · RaihanPratama-cyber/skills-integrate-mcp-with-copilot",
-      "publishedRaw": "2026-12-09T02:12:37Z",
-      "date": "2026-12-09",
-      "points": 0,
-      "comments": 14,
-      "demandType": "操作难题",
-      "opportunity": "做一键化工具、教程产品或自动化脚本。",
-      "score": 81
-    },
-    {
-      "title": "Exercise: Publish Docker Packages",
-      "summary": "## Publish Docker Packages 👋 Hey there @Mecatronico26! Welcome to your Skills exercise! Learn how to build and publish Docker images using...",
-      "link": "https://github.com/Mecatronico26/skills-publish-docker-images/issues/1",
-      "source": "GitHub Issue · Mecatronico26/skills-publish-docker-images",
-      "publishedRaw": "2026-12-09T01:21:51Z",
+      "title": "Exercise: Secure your Repository's Supply Chain",
+      "summary": "## Secure your Repository's Supply Chain 👋 Hey there @FaizulZuraimi! Welcome to your Skills exercise! Let's explore how to secure your rep...",
+      "link": "https://github.com/FaizulZuraimi/secure-supply-chain/issues/1",
+      "source": "GitHub Issue · FaizulZuraimi/secure-supply-chain",
+      "publishedRaw": "2026-12-09T03:19:00Z",
       "date": "2026-12-09",
       "points": 0,
       "comments": 14,
@@ -836,7 +813,7 @@
       "publishedRaw": "2026-12-09T01:15:13Z",
       "date": "2026-12-09",
       "points": 0,
-      "comments": 125,
+      "comments": 149,
       "demandType": "潜在需求",
       "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
       "score": 60
@@ -845,5 +822,5 @@
   "sourceWarnings": [
     "极客公园 -> timeout after 15000ms"
   ],
-  "markdown": "# 科技日报 · 2026-12-09\n\n生成时间：2026-12-09 11:30:13（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室](https://www.ithome.com/1/039/076.htm)\n\n- 来源：IT之家 · 2026-12-09\n- 摘要：IT之家 12 月 9 日消息，据“创智记”公众号消息，从多位内部人士处了解，今年 10 月左右，华为常务董事、产品投资评审委员会主任、终端 BG 董事长 余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室 。 据IT之家此前报道，6 月 12 日，在华为开发者大会 HDC 2026 主题演讲中， 余承东正式发布开源盘古 open...\n\n### 2. [派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等](https://sspai.com/post/120249)\n\n- 来源：少数派 · 2026-12-09\n- 摘要：北京试点智驾专属车险，魅族发布魅蓝 30 等。\n\n### 3. [Datadog Java 生态现状报告](https://www.infoq.cn/article/y5zV9xbHKlKOfXdvNqOa?utm_source=rss&utm_medium=article)\n\n- 来源：InfoQ 中文 · 2026-12-09\n\n### 4. [连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」](https://www.ifanr.com/1699718?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-09\n- 摘要：改图比生图更重要\n- 相关报道：[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)\n\n### 5. [国产 PHP 工作流引擎 Ingenious 发布 v3：核心仍是 7 张表，新增事件订阅与双模式设计器](https://www.oschina.net/news/504149)\n\n- 来源：开源中国 · 2026-12-09\n- 摘要：2026-09-14 国产自研 PHP 工作流引擎 Ingenious 发布 v3 版本。新版本在保持 “7 张核心表” 轻量架构不变的前提下，加入了事件订阅、自定义任务与多 ORM 框架适配能力，并推出可在钉钉模式与画布模式之间自由切换的流程设计器。 轻量架构不变，向外扩展 Ingenious 的定位是 “轻量但不失全面”：以 7 张核心表承载流程定\n\n### 6. [Google推出新一代图像生成模型Nano Banana 3](https://www.cnbeta.com.tw/articles/tech/1589936.htm)\n\n- 来源：cnBeta · 2026-12-09\n- 摘要：Google推出新一代图像生成模型Nano Banana 3，主打非破坏性编辑与图层处理能力，进一步向专业图像编辑市场发起挑战。该公司表示，新模型在识别和区分图像中的不同对象方面较前代产品有明显提升，用户可通过点击、手绘草图或文字提示，选取并编辑画面中的任意元素。\n- 相关报道：[Google’s Nano Banana 3 adds layers to take on pro image editing](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)、[Google unveils Nano Banana 3 image model supporting transparency and layers](https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/)、[Google’s Nano Banana 3 Is Here to Make AI Images Even More Realistic, for Better or Worse](https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/)\n\n### 7. [Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)\n\n- 来源：TechCrunch · 2026-12-09\n- 摘要：Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for....\n- 相关报道：[Microsoft president says AI models converse using \"language\" humans don't understand](https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/)\n\n### 8. [Skydance’s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube)\n\n- 来源：The Verge · 2026-12-09\n- 摘要：Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference o...\n\n### 9. [Man lands in ICU after eating bear meat salad riddled with sinister worms](https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/)\n\n- 来源：Ars Technica · 2026-12-09\n- 摘要：In a bear vs. human vs. worms matchup, the worms have a sinister edge.\n\n### 10. [Reddit Will Begin Blocking Features if You Seem Like a Kid](https://www.cnet.com/tech/services-and-software/reddit-age-restrictions-kids-teens-age-prediction-rollout/)\n\n- 来源：CNET · 2026-12-09\n- 摘要：Adults mistakenly identified as teens by Reddit’s new age-prediction model might have to prove their age through a third party.\n\n## GitHub 热点（5 个）\n\n### 1. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)\n\n- 元信息：TypeScript · Stars 62,320 · Today +398 · GitHub Trending\n- 中文释义：TypeScript 项目，可理解为：围绕“Chrome DevTools for coding agents”的开源项目。\n- 原文简介：Chrome DevTools for coding agents\n\n### 2. [helm/helm](https://github.com/helm/helm)\n\n- 元信息：Go · Stars 30,758 · Today +23 · GitHub Trending\n- 中文释义：Go 项目，主要方向：开发框架或工具库、云原生 / 运维基础设施。\n- 原文简介：The Kubernetes Package Manager\n\n### 3. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)\n\n- 元信息：Python · Stars 10,129 · Today +1709 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder i...\n\n### 4. [ruvnet/ruflo](https://github.com/ruvnet/ruflo)\n\n- 元信息：TypeScript · Stars 83,463 · Today +129 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型、云原生 / 运维基础设施。\n- 原文简介：🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features...\n\n### 5. [prettier/prettier](https://github.com/prettier/prettier)\n\n- 元信息：JavaScript · Stars 52,718 · Today +19 · GitHub Trending\n- 中文释义：JavaScript 项目，可理解为：围绕“Prettier is an opinionated code formatter.”的开源项目。\n- 原文简介：Prettier is an opinionated code formatter.\n\n## AI Builders 动态（5 条）\n\n### 1. [basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct](https://x.com/swyx/status/2130162035245937082)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct\n\n### 2. [i think it is interesting how codex suddenly stopped reporting daily growth numbers one d...](https://x.com/swyx/status/2130149628951793938)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it last updated chart fro...\n\n### 3. [@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7](https://x.com/swyx/status/2130027441737568402)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7\n\n### 4. [Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you cre...](https://x.com/joshwoodward/status/2130138895178506438)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin...\n\n### 5. [Most small businesses already have the photos and phone clips. Editing is the bottleneck....](https://x.com/joshwoodward/status/2130022205451026576)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo v...\n\n## 今日需求雷达（5 条）\n\n### 1. [Exercise: Secure your Repository's Supply Chain](https://github.com/Mecatronico26/skills-secure-repository-supply-chain/issues/1)\n\n- 需求强度：81/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：GitHub Issue · Mecatronico26/skills-secure-repository-supply-chain · 2026-12-09\n- 原文摘要：## Secure your Repository's Supply Chain 👋 Hey there @Mecatronico26! Welcome to your Skills exercise! Let's explore how to secure your rep...\n\n### 2. [Exercise: Integrate MCP with Copilot](https://github.com/ujohner/skills-integrate-mcp-with-copilot/issues/1)\n\n- 需求强度：81/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：GitHub Issue · ujohner/skills-integrate-mcp-with-copilot · 2026-12-09\n- 原文摘要：## Integrate MCP with Copilot 👋 Hey there @ujohner! Welcome to your Skills exercise! This exercise will help you learn how to expand GitHu...\n\n### 3. [Exercise: Integrate MCP with Copilot](https://github.com/RaihanPratama-cyber/skills-integrate-mcp-with-copilot/issues/1)\n\n- 需求强度：81/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：GitHub Issue · RaihanPratama-cyber/skills-integrate-mcp-with-copilot · 2026-12-09\n- 原文摘要：## Integrate MCP with Copilot 👋 Hey there @RaihanPratama-cyber! Welcome to your Skills exercise! This exercise will help you learn how to...\n\n### 4. [Exercise: Publish Docker Packages](https://github.com/Mecatronico26/skills-publish-docker-images/issues/1)\n\n- 需求强度：81/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：GitHub Issue · Mecatronico26/skills-publish-docker-images · 2026-12-09\n- 原文摘要：## Publish Docker Packages 👋 Hey there @Mecatronico26! Welcome to your Skills exercise! Learn how to build and publish Docker images using...\n\n### 5. [Inventory: CHANGES entries 1.19–1.31 for change pages](https://github.com/shinagawa-web/tested-nginx/issues/73)\n\n- 需求强度：60/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · shinagawa-web/tested-nginx · 2026-12-09\n- 原文摘要：Inventory of nginx CHANGES entries from 1.19.0 to 1.31.10 (mainline), plus stable-only entries from the 1.20–1.30 stable branches (stable b...\n\n## 过滤统计\n\n- 推广/优惠码条目：17 条\n- 摘要样板清洗：214 条\n\n## 数据源提示\n\n- 极客公园 -> timeout after 15000ms\n"
+  "markdown": "# 科技日报 · 2026-12-09\n\n生成时间：2026-12-09 12:37:56（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [曝三星酝酿大容量电池，Galaxy S28 系列手机有望冲击 6000mAh 级别](https://www.ithome.com/1/038/993.htm)\n\n- 来源：IT之家 · 2026-12-09\n- 摘要：IT之家 12 月 9 日消息，荷兰科技 Galaxy Club 昨日（12 月 8 日）发布博文，报道称三星正在测试高容量的电池， 计划用于 Galaxy S28 系列手机，有望让其达到 6000mAh 级别。 报道称三星目前正在推进手机电池容量升级，Galaxy S27 Pro 和 S27 Ultra 将分别搭载 5200mAh 和 5700mAh（也...\n- 相关报道：[三星据称正在为Galaxy S28系列测试更大容量电池](https://www.cnbeta.com.tw/articles/tech/1589954.htm)\n\n### 2. [城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋](https://sspai.com/post/120073)\n\n- 来源：少数派 · 2026-12-09\n\n### 3. [生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京](https://www.infoq.cn/article/N4z6iQidbP5vQJUCeBdy?utm_source=rss&utm_medium=article)\n\n- 来源：InfoQ 中文 · 2026-12-09\n\n### 4. [千问创作上线HappyWan，首次生成限时免费](https://www.qbitai.com/2026/12/516091.html)\n\n- 来源：量子位 · 2026-12-09\n- 摘要：千问创作首发上线阿里新一代视频生成大模型HappyWan\n\n### 5. [连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」](https://www.ifanr.com/1699718?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-09\n- 摘要：改图比生图更重要\n- 相关报道：[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)\n\n### 6. [国产 PHP 工作流引擎 Ingenious 发布 v3：核心仍是 7 张表，新增事件订阅与双模式设计器](https://www.oschina.net/news/504149)\n\n- 来源：开源中国 · 2026-12-09\n- 摘要：2026-09-14 国产自研 PHP 工作流引擎 Ingenious 发布 v3 版本。新版本在保持 “7 张核心表” 轻量架构不变的前提下，加入了事件订阅、自定义任务与多 ORM 框架适配能力，并推出可在钉钉模式与画布模式之间自由切换的流程设计器。 轻量架构不变，向外扩展 Ingenious 的定位是 “轻量但不失全面”：以 7 张核心表承载流程定\n\n### 7. [Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)\n\n- 来源：TechCrunch · 2026-12-09\n- 摘要：Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for....\n- 相关报道：[Microsoft president says AI models converse using \"language\" humans don't understand](https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/)\n\n### 8. [Skydance’s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube)\n\n- 来源：The Verge · 2026-12-09\n- 摘要：Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference o...\n\n### 9. [Man lands in ICU after eating bear meat salad riddled with sinister worms](https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/)\n\n- 来源：Ars Technica · 2026-12-09\n- 摘要：In a bear vs. human vs. worms matchup, the worms have a sinister edge.\n\n### 10. [Reddit Will Begin Blocking Features if You Seem Like a Kid](https://www.cnet.com/tech/services-and-software/reddit-age-restrictions-kids-teens-age-prediction-rollout/)\n\n- 来源：CNET · 2026-12-09\n- 摘要：Adults mistakenly identified as teens by Reddit’s new age-prediction model might have to prove their age through a third party.\n\n## GitHub 热点（5 个）\n\n### 1. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)\n\n- 元信息：TypeScript · Stars 62,345 · Today +398 · GitHub Trending\n- 中文释义：TypeScript 项目，可理解为：围绕“Chrome DevTools for coding agents”的开源项目。\n- 原文简介：Chrome DevTools for coding agents\n\n### 2. [helm/helm](https://github.com/helm/helm)\n\n- 元信息：Go · Stars 30,766 · Today +23 · GitHub Trending\n- 中文释义：Go 项目，主要方向：开发框架或工具库、云原生 / 运维基础设施。\n- 原文简介：The Kubernetes Package Manager\n\n### 3. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)\n\n- 元信息：Python · Stars 10,160 · Today +1709 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder i...\n\n### 4. [ruvnet/ruflo](https://github.com/ruvnet/ruflo)\n\n- 元信息：TypeScript · Stars 83,482 · Today +129 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型、云原生 / 运维基础设施。\n- 原文简介：🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features...\n\n### 5. [prettier/prettier](https://github.com/prettier/prettier)\n\n- 元信息：JavaScript · Stars 52,732 · Today +19 · GitHub Trending\n- 中文释义：JavaScript 项目，可理解为：围绕“Prettier is an opinionated code formatter.”的开源项目。\n- 原文简介：Prettier is an opinionated code formatter.\n\n## AI Builders 动态（5 条）\n\n### 1. [basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct](https://x.com/swyx/status/2130162035245937082)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct\n\n### 2. [i think it is interesting how codex suddenly stopped reporting daily growth numbers one d...](https://x.com/swyx/status/2130149628951793938)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it last updated chart fro...\n\n### 3. [@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7](https://x.com/swyx/status/2130027441737568402)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7\n\n### 4. [Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you cre...](https://x.com/joshwoodward/status/2130138895178506438)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin...\n\n### 5. [Most small businesses already have the photos and phone clips. Editing is the bottleneck....](https://x.com/joshwoodward/status/2130022205451026576)\n\n- 来源：follow-builders X · 2026-12-08\n- 摘要：Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo v...\n\n## 今日需求雷达（5 条）\n\n### 1. [Exercise: Secure your Repository's Supply Chain](https://github.com/shafiqmugabe/skills-secure-repository-supply-chain/issues/1)\n\n- 需求强度：81/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：GitHub Issue · shafiqmugabe/skills-secure-repository-supply-chain · 2026-12-09\n- 原文摘要：## Secure your Repository's Supply Chain 👋 Hey there @shafiqmugabe! Welcome to your Skills exercise! Let's explore how to secure your repo...\n\n### 2. [Exercise: Secure your Repository's Supply Chain](https://github.com/Mecatronico26/skills-secure-repository-supply-chain/issues/1)\n\n- 需求强度：81/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：GitHub Issue · Mecatronico26/skills-secure-repository-supply-chain · 2026-12-09\n- 原文摘要：## Secure your Repository's Supply Chain 👋 Hey there @Mecatronico26! Welcome to your Skills exercise! Let's explore how to secure your rep...\n\n### 3. [Exercise: Secure your Repository's Supply Chain](https://github.com/shafiqhamdan/skills-secure-repository-supply-chain/issues/1)\n\n- 需求强度：81/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：GitHub Issue · shafiqhamdan/skills-secure-repository-supply-chain · 2026-12-09\n- 原文摘要：## Secure your Repository's Supply Chain 👋 Hey there @shafiqhamdan! Welcome to your Skills exercise! Let's explore how to secure your repo...\n\n### 4. [Exercise: Secure your Repository's Supply Chain](https://github.com/FaizulZuraimi/secure-supply-chain/issues/1)\n\n- 需求强度：81/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：GitHub Issue · FaizulZuraimi/secure-supply-chain · 2026-12-09\n- 原文摘要：## Secure your Repository's Supply Chain 👋 Hey there @FaizulZuraimi! Welcome to your Skills exercise! Let's explore how to secure your rep...\n\n### 5. [Inventory: CHANGES entries 1.19–1.31 for change pages](https://github.com/shinagawa-web/tested-nginx/issues/73)\n\n- 需求强度：60/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · shinagawa-web/tested-nginx · 2026-12-09\n- 原文摘要：Inventory of nginx CHANGES entries from 1.19.0 to 1.31.10 (mainline), plus stable-only entries from the 1.20–1.30 stable branches (stable b...\n\n## 过滤统计\n\n- 推广/优惠码条目：18 条\n- 摘要样板清洗：214 条\n\n## 数据源提示\n\n- 极客公园 -> timeout after 15000ms\n"
 }
