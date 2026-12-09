@@ -97,14 +97,82 @@ function reportPath(date: string) {
   return path.join(REPORT_DIR, `${date}.json`);
 }
 
+// 归档文件名过滤：只认日期命名的 json。
+// daily-tech/.push-request.json 这类非日期命名的本地遗留文件因此被排除，
+// 不计入任何对外数字（VTY-18）。
+const REPORT_FILE_PATTERN = /^\d{4}-\d{2}-\d{2}\.json$/;
+
+/** 归档文件名列表，对外日期集合的候选。 */
 export function getReportDates() {
   if (!fs.existsSync(REPORT_DIR)) return [];
 
   return fs
     .readdirSync(REPORT_DIR)
-    .filter((fileName) => /^\d{4}-\d{2}-\d{2}\.json$/.test(fileName))
+    .filter((fileName) => REPORT_FILE_PATTERN.test(fileName))
     .map((fileName) => fileName.replace(/\.json$/, ""))
     .sort((a, b) => b.localeCompare(a));
+}
+
+/** 解析失败的归档记录，供构建期留痕。 */
+export type BrokenReport = {
+  date: string;
+  reason: string;
+};
+
+export type ReportArchive = {
+  /** 能解析成功的归档日期（倒序），对外数字的统一来源。 */
+  dates: string[];
+  /** 解析失败的归档，构建期需要留可见记录。 */
+  broken: BrokenReport[];
+};
+
+let archiveCache: ReportArchive | null = null;
+
+/**
+ * 对外数字的唯一来源（VTY-18）。
+ *
+ * 首页描述的「已收录 N 期」、sitemap 的 loc 条数、首页归档列表行数
+ * 一律从这里的 dates 派生，避免三者各自取数而分叉。
+ *
+ * 判定规则：取「文件名匹配日期格式且内容能通过 isReport() 校验」的归档日期集合。
+ * 解析失败的那期不进任何对外数字——sitemap 的职责是告诉爬虫「哪些日期有可索引的页面」，
+ * 一期渲染不出内容的归档放进 sitemap 等于给出打不开的链接；首页期数同理，
+ * 写进描述却没有对应列表条目，用户点进去找不到。
+ * 失败不静默吞掉，由 broken 列出，构建期打印出来。
+ */
+export function getReportArchive(): ReportArchive {
+  if (archiveCache) return archiveCache;
+
+  const broken: BrokenReport[] = [];
+  const dates: string[] = [];
+
+  for (const date of getReportDates()) {
+    const report = getReport(date);
+    if (report) {
+      dates.push(date);
+      continue;
+    }
+
+    let reason = "内容校验未通过";
+    try {
+      const raw = fs.readFileSync(reportPath(date), "utf8");
+      const parsed = JSON.parse(raw);
+      reason = "缺少 date 字段或 news/githubHot 不是数组";
+      if (parsed && typeof parsed === "object") {
+        const missing: string[] = [];
+        if (typeof parsed.date !== "string") missing.push("date");
+        if (!Array.isArray(parsed.news)) missing.push("news");
+        if (!Array.isArray(parsed.githubHot)) missing.push("githubHot");
+        if (missing.length) reason = `缺少字段 ${missing.join(", ")}`;
+      }
+    } catch {
+      reason = "JSON 解析失败";
+    }
+    broken.push({ date, reason });
+  }
+
+  archiveCache = { dates, broken };
+  return archiveCache;
 }
 
 export function getReport(date: string) {
@@ -120,8 +188,9 @@ export function getReport(date: string) {
 }
 
 export function getAllReports() {
-  return getReportDates()
-    .map((date) => getReport(date))
+  // 与 getReportArchive() 同源：只取能解析成功的归档。
+  return getReportArchive()
+    .dates.map((date) => getReport(date))
     .filter((report): report is DailyReport => Boolean(report));
 }
 

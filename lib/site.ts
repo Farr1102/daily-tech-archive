@@ -1,4 +1,4 @@
-import { formatDate, getReportDates, getReportSummaries } from "@/lib/reports";
+import { formatDate, getReportArchive, getReportSummaries } from "@/lib/reports";
 
 export const SITE_URL = "https://news.vortoy.com";
 export const SITE_NAME = "Daily Tech Archive";
@@ -20,21 +20,24 @@ export function reportCanonicalUrl(date: string) {
 }
 
 /**
- * 归档统计。首页描述里的「已收录 N 期」与首页归档列表行数同源，
- * sitemap 的 loc 集合与 daily-tech/*.json 文件名集合同源。
- * 两者都读自同一个 daily-tech 目录，正常情况下完全一致。
+ * 归档统计（VTY-18）。
+ *
+ * 首页描述的「已收录 N 期」、首页归档列表行数、sitemap 的 loc 条数
+ * 全部从 getReportArchive() 派生，三者同源，不会分叉。
  */
 export function getArchiveStats() {
+  const archive = getReportArchive();
   const summaries = getReportSummaries();
-  const dates = getReportDates();
 
   return {
     summaries,
-    dates,
+    dates: archive.dates,
     /** 首页实际渲染的归档行数。 */
     total: summaries.length,
-    /** daily-tech 目录下归档 JSON 文件数。 */
-    archiveCount: dates.length,
+    /** 与 total 同源，都取能解析成功的归档日期数。 */
+    archiveCount: archive.dates.length,
+    /** 解析失败的归档，构建期需留可见记录。 */
+    broken: archive.broken,
     latest: summaries[0],
   };
 }
