@@ -85,18 +85,43 @@ const before = measure('正常态');
 const brokenDate = '2026-08-10';
 const src = path.join(REPO, 'daily-tech', `${brokenDate}.json`);
 const backup = fs.readFileSync(src);
+
+// 还原必须可靠：build() 失败或被锁跳过时走的是 process.exit()，
+// 而 process.exit() 不会执行 try/finally（Node 的 process.exit 是立即终止，
+// 不做栈展开），所以 finally 兜不住。改用 exit 监听器：process.exit()
+// 与正常退出都会触发 exit 事件，信号中断也一并处理。
+let restoreNeeded = false;
+const restoreArchive = () => {
+  if (!restoreNeeded) return;
+  restoreNeeded = false;
+  try {
+    fs.writeFileSync(src, backup);
+    console.log(`已还原 ${brokenDate}.json`);
+  } catch (err) {
+    console.error(`还原 ${brokenDate}.json 失败：${err.message}`);
+  }
+};
+process.on('exit', restoreArchive);
+for (const sig of ['SIGINT', 'SIGTERM', 'SIGHUP']) {
+  process.on(sig, () => {
+    restoreArchive();
+    process.exit(1);
+  });
+}
+
 fs.writeFileSync(src, '{ "date": "2026-08-10", "news": "not-an-array" }\n');
+restoreNeeded = true;
 console.log(`\n已人为破坏 ${brokenDate}.json（news 不是数组），重新构建…`);
-try {
+
+// 测试钩子：在破坏归档之后模拟一次构建失败，用来验证坏归档一定会被还原。
+// 正常使用不设这个变量。
+if (process.env.VTY18_FAIL_AFTER_BREAK === '1') {
+  console.error('测试钩子：在破坏归档之后模拟构建失败。');
+  process.exit(1);
+}
 
 build('一期解析失败');
-} finally {
-  // 无论构建成功还是被锁跳过（退出码 75），都必须还原这期归档。
-  // 否则被跳过时仓库里会留下一期坏归档，之后的构建与部署会把它当真实数据，
-  // 站点期数会莫名少一期。
-  fs.writeFileSync(src, backup);
-  console.log(`已还原 ${brokenDate}.json`);
-}
+restoreArchive();
 
 const after = measure('一期解析失败时');
 
