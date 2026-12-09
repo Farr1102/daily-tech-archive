@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { formatDate, formatDateTime, getReportSummaries } from "@/lib/reports";
+import { canonicalUrl } from "@/lib/site";
 
 export default function HomePage() {
   const reports = getReportSummaries();
@@ -10,6 +11,8 @@ export default function HomePage() {
 
   return (
     <main>
+      <link rel="canonical" href={canonicalUrl("/")} />
+      <meta property="og:url" content={canonicalUrl("/")} />
       <section className="topbar">
         <div className="shell nav">
           <Link className="brand" href="/">

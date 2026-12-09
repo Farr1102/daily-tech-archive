@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -9,6 +10,7 @@ import {
   githubMarkdownUrl,
   sourceDistribution,
 } from "@/lib/reports";
+import { reportCanonicalUrl, reportDescription, reportTitle } from "@/lib/site";
 
 const externalLinkProps = {
   target: "_blank",
@@ -21,6 +23,36 @@ type PageProps = {
 
 export function generateStaticParams() {
   return getReportDates().map((date) => ({ date }));
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { date } = await params;
+  const report = getReport(date);
+  if (!report) return {};
+
+  const title = reportTitle(report.date);
+  const description = reportDescription(
+    report.date,
+    report.news[0]?.title,
+    report.news.length,
+    report.githubHot.length,
+  );
+  const canonical = reportCanonicalUrl(report.date);
+
+  return {
+    title,
+    description,
+    alternates: {
+      canonical,
+    },
+    openGraph: {
+      type: "article",
+      url: canonical,
+      title,
+      description,
+      siteName: "Daily Tech Archive",
+    },
+  };
 }
 
 export default async function ReportPage({ params }: PageProps) {
