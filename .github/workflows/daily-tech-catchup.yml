@@ -24,6 +24,11 @@ on:
   schedule:
     # 每 15 分钟巡检一次（UTC 评估）。
     - cron: "*/15 * * * *"
+  push:
+    # 自检入口：推到 ci-proof/** 分支时，在真实 runner 上跑一遍生成与提交流程，
+    # 结果只落在该分支，不影响 main 的归档（VTY-16 复测用）。
+    branches:
+      - "ci-proof/**"
 
 permissions:
   contents: write
@@ -65,7 +70,7 @@ jobs:
           if [ "$hour" -lt "$CATCHUP_START_HOUR" ]; then
             echo "skip=too-early"
             echo "reason=北京时间 ${hour} 点，早于 ${CATCHUP_START_HOUR} 点，不补当日日报" >> "$GITHUB_OUTPUT"
-          elif [ -f "daily-tech/${today}.json" ] && [ "${{ inputs.force }}" != "true" ]; then
+          elif [ -f "daily-tech/${today}.json" ] && [ "${{ github.event_name }}" != "push" ] && [ "${{ inputs.force }}" != "true" ]; then
             echo "skip=exists"
             echo "reason=当日归档 daily-tech/${today}.json 已存在" >> "$GITHUB_OUTPUT"
           else
@@ -90,4 +95,8 @@ jobs:
           git config user.email "actions@github.com"
           git add daily-tech/*.md daily-tech/*.json
           git diff --cached --quiet || git commit -m "chore: archive daily tech report $(TZ=Asia/Shanghai date +%F)"
-          git push
+          if [ "${{ github.event_name }}" = "push" ]; then
+            git push origin HEAD:"${{ github.ref_name }}"
+          else
+            git push
+          fi
