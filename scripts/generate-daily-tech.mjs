@@ -171,8 +171,18 @@ async function loadFilters() {
     productFamilies: merged.productFamilies || [],
     productQualifiers: merged.productQualifiers || [],
     productPlatforms: merged.productPlatforms || [],
+    // VTY-12：数量容差档、型号后缀闭集、交付判断规则，都放在同一份配置里。
+    quantityTolerance: merged.quantityTolerance || null,
+    modelSuffixes: merged.modelSuffixes || null,
+    deliveryRules: merged.deliveryRules || null,
   };
 }
+
+// 模块加载时读一次配置：QA 的隔离复跑脚本只把实体与产品清单传进 eventMatch，
+// 数量容差与型号后缀表若只能从 options 传入，隔离复跑就拿不到新规则。
+// 读取配置放在这里（而不是写死在函数里）也让 NEWS_FILTERS_CONFIG 的四份变体
+// 只需改环境变量并启动新进程即可生效（VTY-12 AC-05）。
+const activeFilters = await loadFilters();
 
 function matchRule(text, rules = []) {
   const value = String(text || '');
@@ -626,7 +636,61 @@ function productSignature(title = '', options = {}) {
 // 数量单位：允许 50 万 vs 50.2 万这类四舍五入差异；型号、制程、版本数字不适用。
 const QUANTITY_UNITS = new Set(['万', '亿', '%', '％', '元', '辆', '台', '人', '美元', '欧元', '英镑', '港元', '人民币']);
 
-function quantityEquivalent(a, b) {
+// 「万」「亿」先折算成绝对值，只为选取容差档；其余单位按原值比较。
+const QUANTITY_UNIT_SCALE = new Map([
+  ['万', 1e4],
+  ['亿', 1e8],
+]);
+
+// 默认容差档（VTY-12）：较大一侧达到 100 万取 1%，其下取 2%。阈值含等号。
+const DEFAULT_QUANTITY_TIERS = [
+  { minMagnitude: 1000000, threshold: 0.01 },
+  { minMagnitude: 0, threshold: 0.02 },
+];
+
+// 默认型号后缀闭集（VTY-12）：ti / super / x3d / xt / xtx。
+const DEFAULT_MODEL_SUFFIXES = ['ti', 'super', 'x3d', 'xt', 'xtx'];
+
+// 相对差 |a-b|/max(|a|,|b|)：阈值含等号，所以 100 万对 101 万判为相近。
+function quantityRelativeDifference(a, b) {
+  const base = Math.max(Math.abs(a), Math.abs(b), 1);
+  return Math.abs(a - b) / base;
+}
+
+// 按数量级选容差档：较大一侧达到 100 万取 1%，其下取 2%。配置优先。
+function quantityTolerance(magnitude, options = {}) {
+  const tiers = options.quantityTolerance?.tiers?.length
+    ? options.quantityTolerance.tiers
+    : activeFilters?.quantityTolerance?.tiers?.length
+      ? activeFilters.quantityTolerance.tiers
+      : DEFAULT_QUANTITY_TIERS;
+  let threshold = null;
+  let best = -Infinity;
+  for (const tier of tiers) {
+    const min = Number(tier.minMagnitude ?? 0);
+    const value = Number(tier.threshold);
+    if (!Number.isFinite(value)) continue;
+    // 档位按 minMagnitude 从大到小匹配：量级越大用越紧的阈值。
+    if (magnitude >= min && min > best) {
+      best = min;
+      threshold = value;
+    }
+  }
+  return threshold ?? 0.02;
+}
+
+// 同一单位下两个数量是否相近：相对差不超过按数量级选出的阈值。
+// 1000 万与 1019 万因此分开（1.9% > 1%），4 万与 4.05 万仍然相近。
+function quantityValuesClose(valueA, unitA, valueB, unitB, options = {}) {
+  if (unitA !== unitB) return false;
+  const scale = QUANTITY_UNIT_SCALE.get(unitA) ?? 1;
+  const a = Math.abs(valueA * scale);
+  const b = Math.abs(valueB * scale);
+  if (!Number.isFinite(a) || !Number.isFinite(b)) return false;
+  return quantityRelativeDifference(a, b) <= quantityTolerance(Math.max(a, b), options);
+}
+
+function quantityEquivalent(a, b, options = {}) {
   for (const x of a.numbers) {
     const unit = a.numberUnits.get(x);
     if (!QUANTITY_UNITS.has(unit)) continue;
@@ -635,14 +699,178 @@ function quantityEquivalent(a, b) {
       const nx = Number(x);
       const ny = Number(y);
       if (!Number.isFinite(nx) || !Number.isFinite(ny)) continue;
-      const base = Math.max(Math.abs(nx), Math.abs(ny), 1);
-      if (Math.abs(nx - ny) / base <= 0.02) return true;
+      if (quantityValuesClose(nx, unit, ny, unit, options)) return true;
     }
   }
   return false;
 }
 
-function productCompatible(a, b) {
+// ---- 型号后缀（VTY-12）----
+// 闭集只认「紧跟型号数字」的完整后缀：RTX 5090 Ti、RTX 5090-Ti、5090ti 都是 ti；
+// 「预告亮相 Super Bowl」里的 Super 后面没有型号数字，不算后缀。
+// 基础型号相同而后缀集合不同（含只有一侧有后缀），必须在近重复判定前分开。
+function modelSuffixChains(title = '', options = {}) {
+  const suffixes = new Set(
+    (options.modelSuffixes ?? activeFilters?.modelSuffixes ?? DEFAULT_MODEL_SUFFIXES)
+      .map((suffix) => String(suffix).toLowerCase()),
+  );
+  const chains = new Map();
+  if (suffixes.size === 0) return chains;
+  const text = String(title).toLowerCase().normalize('NFKC');
+  // 切出含数字的型号 token：5090、5090ti、9800x3d、su7。
+  for (const tokenMatch of text.matchAll(/[a-z0-9]*\d+(?:\.\d+)*[a-z0-9]*/g)) {
+    const token = tokenMatch[0];
+    const chain = [];
+    let base = token;
+    // 先剥离紧贴在末尾的后缀（5090ti、9800x3d）。
+    for (;;) {
+      const hit = [...suffixes]
+        .filter((suffix) => suffix.length < base.length && base.endsWith(suffix))
+        .sort((a, b) => b.length - a.length)[0];
+      if (!hit) break;
+      const candidate = base.slice(0, base.length - hit.length);
+      if (!/\d/.test(candidate)) break;
+      chain.unshift(hit);
+      base = candidate;
+    }
+    if (chain.length === 0) {
+      // 再看分开的下一个 token（5090 Ti、5090-Ti、5090 Ti Super）。
+      const rest = text.slice(tokenMatch.index + token.length);
+      const next = /^[\s\-‐‑]+([a-z][a-z0-9]{0,7})/.exec(rest);
+      if (next && suffixes.has(next[1])) {
+        chain.push(next[1]);
+        let position = tokenMatch.index + token.length + next[0].length;
+        for (;;) {
+          const more = /^[\s\-‐‑]*([a-z][a-z0-9]{0,7})/.exec(text.slice(position));
+          if (!more || !suffixes.has(more[1])) break;
+          chain.push(more[1]);
+          position += more[0].length;
+        }
+      }
+    }
+    const merged = new Set([...(chains.get(base) || []), ...chain]);
+    chains.set(base, [...merged].sort());
+  }
+  return chains;
+}
+
+function modelSuffixConflict(chainsA, chainsB) {
+  for (const [base, chainA] of chainsA) {
+    const chainB = chainsB.get(base);
+    if (!chainB) continue;
+    if (chainA.join('|') !== chainB.join('|')) return base;
+  }
+  return null;
+}
+
+// ---- 交付报道判断（VTY-12）----
+// 双方都明确写「交付」才进入判断；单侧未标明范围或期间不拦截，也不进补充判断。
+function deliveryProfile(title = '', options = {}) {
+  const rules = options.deliveryRules ?? activeFilters?.deliveryRules ?? {};
+  const keywords = rules.keywords || ['交付'];
+  const scopeTotals = rules.scopeTotals || ['全系'];
+  const text = String(title).normalize('NFKC');
+  const lower = text.toLowerCase();
+  const mentionsDelivery = keywords.some((keyword) => lower.includes(String(keyword).toLowerCase()));
+  const brands = new Set();
+  for (const entity of [...(options.cnEntities || []), ...(options.enEntities || [])]) {
+    const value = String(entity).toLowerCase();
+    if (value && lower.includes(value)) brands.add(value);
+  }
+  let scopeType = 'unmarked';
+  let scopeKey = '';
+  if (scopeTotals.some((marker) => text.includes(marker))) {
+    scopeType = 'total';
+    scopeKey = 'total';
+  } else {
+    const models = new Set();
+    for (const family of options.productFamilies || []) {
+      const value = String(family).toLowerCase();
+      if (value && lower.includes(value)) models.add(value);
+    }
+    for (const model of lower.matchAll(/[a-z]{1,6}\d{1,4}[a-z]?/g)) models.add(model[0]);
+    if (models.size > 0) {
+      scopeType = 'model';
+      scopeKey = [...models].sort().join('+');
+    }
+  }
+  const period = { stated: false, month: null, year: null };
+  const yearMonth = /(\d{4})\s*年\s*(\d{1,2})\s*月/.exec(text);
+  const monthOnly = /(\d{1,2})\s*月/.exec(text);
+  if (yearMonth) {
+    period.stated = true;
+    period.year = Number(yearMonth[1]);
+    period.month = Number(yearMonth[2]);
+  } else if (monthOnly) {
+    period.stated = true;
+    period.month = Number(monthOnly[1]);
+  }
+  const quantities = [...text.matchAll(/(\d+(?:\.\d+)?)\s*(万|亿)?\s*辆/g)].map((item) =>
+    Number(item[1]) * (item[2] === '万' ? 1e4 : item[2] === '亿' ? 1e8 : 1),
+  );
+  return {
+    mentionsDelivery,
+    brands,
+    scopeType,
+    scopeKey,
+    period,
+    quantity: quantities.length === 1 ? quantities[0] : null,
+  };
+}
+
+// 交付判断的三种结果：
+//   conflict  范围互斥、期间冲突或交付量越过容差 → 先拦下，不合并；
+//   eligible  范围与期间都明确、交付量在容差内、关键词强重叠 → 补充合并，原因 delivery-quantity；
+//   none      不满足上述条件，沿用既有匹配规则。
+function deliveryDecision(a, b, options = {}) {
+  const profileA = deliveryProfile(a, options);
+  const profileB = deliveryProfile(b, options);
+  if (!profileA.mentionsDelivery || !profileB.mentionsDelivery) return { state: 'none' };
+  const sameBrand = [...profileA.brands].some((brand) => profileB.brands.has(brand));
+  if (!sameBrand) return { state: 'none' };
+
+  // 范围互斥：双方都写明范围且不一致（品牌总量对车型、车型对车型）。
+  const scopeStated = profileA.scopeType !== 'unmarked' && profileB.scopeType !== 'unmarked';
+  if (scopeStated && profileA.scopeKey !== profileB.scopeKey) {
+    return { state: 'conflict', reason: 'delivery-scope-conflict' };
+  }
+
+  // 期间冲突：双方都写明报告月份或年份且互相矛盾。
+  const periodA = profileA.period;
+  const periodB = profileB.period;
+  if (periodA.stated && periodB.stated) {
+    if (periodA.month !== null && periodB.month !== null && periodA.month !== periodB.month) {
+      return { state: 'conflict', reason: 'delivery-period-conflict' };
+    }
+    if (periodA.year !== null && periodB.year !== null && periodA.year !== periodB.year) {
+      return { state: 'conflict', reason: 'delivery-period-conflict' };
+    }
+  }
+
+  const bothMonths = periodA.stated && periodB.stated && periodA.month !== null && periodB.month !== null;
+  // 只有一边写了年份时，靠其余月份相同不足以进入补充判断。
+  const oneSidedYear = (periodA.year !== null) !== (periodB.year !== null);
+  const periodConsistent = bothMonths && periodA.month === periodB.month && !oneSidedYear;
+
+  // 范围与期间都明确一致时，交付量越过容差先拦下，避免型号数字代替交付量比较。
+  if (scopeStated && periodConsistent && profileA.quantity !== null && profileB.quantity !== null) {
+    if (!quantityValuesClose(profileA.quantity, '辆', profileB.quantity, '辆', options)) {
+      return { state: 'conflict', reason: 'delivery-quantity-conflict' };
+    }
+  }
+
+  if (!scopeStated || !periodConsistent) return { state: 'none' };
+  if (profileA.quantity === null || profileB.quantity === null) return { state: 'none' };
+  const tokensA = contentTokens(a);
+  const tokensB = contentTokens(b);
+  const shared = [...tokensA].filter((token) => tokensB.has(token));
+  const keyword = tokensA.size && tokensB.size ? shared.length / Math.min(tokensA.size, tokensB.size) : 0;
+  const strongKeyword = options.strongKeywordOverlap ?? 0.60;
+  if (keyword < strongKeyword) return { state: 'none' };
+  return { state: 'eligible', reason: 'delivery-quantity', keyword };
+}
+
+function productCompatible(a, b, options = {}) {
   if (a.platforms.size && b.platforms.size) {
     const sharedPlatforms = [...a.platforms].filter((platform) => b.platforms.has(platform));
     if (sharedPlatforms.length === 0) return false;
@@ -658,7 +886,7 @@ function productCompatible(a, b) {
   // 数量型数字（万/亿/元/辆等）允许四舍五入级差异：50 万 vs 50.2 万是同一销量。
   if (a.numbers.size && b.numbers.size) {
     const sharedNumbers = [...a.numbers].filter((number) => b.numbers.has(number));
-    if (sharedNumbers.length === 0 && !quantityEquivalent(a, b)) return false;
+    if (sharedNumbers.length === 0 && !quantityEquivalent(a, b, options)) return false;
   }
   if (a.anchors.size && b.anchors.size) {
     const sharedAnchors = [...a.anchors].filter((anchor) => b.anchors.has(anchor));
@@ -695,7 +923,7 @@ function eventMatch(a, b, options = {}) {
   const topics = [...new Set([...topicsA, ...topicsB])];
 
   // 同一产品线的不同型号 / 不同平台 / 不同代次，不是同一事件；近重复也不能绕过。
-  if (!productCompatible(signatureA, signatureB)) {
+  if (!productCompatible(signatureA, signatureB, options)) {
     return { matched: false, reason: 'different-product', bigram, keyword: 0, entity: 0, topics };
   }
   // 事件主题不同（发布 vs 涨价、交付 vs 财报等）直接判不同事件。
@@ -705,8 +933,24 @@ function eventMatch(a, b, options = {}) {
       return { matched: false, reason: 'different-topic', bigram, keyword: 0, entity: 0, topics };
     }
   }
+  // 型号后缀不同（VTY-12）：基础型号相同而后缀集合不同，或只有一侧有后缀。
+  // 必须落在近重复之前，否则 RTX 5090 与 RTX 5090 Ti 会按标题近似度被判成同一条。
+  const suffixBase = modelSuffixConflict(modelSuffixChains(a, options), modelSuffixChains(b, options));
+  if (suffixBase) {
+    return { matched: false, reason: 'different-model-suffix', bigram, keyword: 0, entity: 0, topics };
+  }
+  // 交付报道判断（VTY-12）：范围互斥、期间冲突或交付量越过容差，都先于近重复与关键词匹配拦下。
+  const delivery = deliveryDecision(a, b, options);
+  if (delivery.state === 'conflict') {
+    return { matched: false, reason: delivery.reason, bigram, keyword: 0, entity: 0, topics };
+  }
   if (bigram >= nearDuplicate) {
     return { matched: true, reason: 'near-duplicate', bigram, keyword: 1, entity: 1, topics };
+  }
+  // 交付补充判断（VTY-12）：范围与期间都明确、交付量在容差内、关键词强重叠时合并，
+  // 原因写 delivery-quantity，归档 related[].reason 沿用该字段。
+  if (delivery.state === 'eligible') {
+    return { matched: true, reason: 'delivery-quantity', bigram, keyword: delivery.keyword, entity: 0, topics };
   }
 
   // 跨语言型号锚点（VTY-11）：两端命中同一「字母+数字」锚点即判同一事件。
@@ -789,6 +1033,30 @@ function clusterNews(items, options = {}) {
   return clusters;
 }
 
+// 归档写出：同簇的相关报道转成归档条目。
+// reason 沿用 eventMatch 的判定原因，VTY-12 的交付补充判断会写 delivery-quantity，
+// 归档 related[].reason 因此能直接统计交付补充判断的命中条数。
+function relatedEntriesFor(cluster, options = {}) {
+  if (!cluster) return [];
+  return uniqueBy(cluster.related, itemKey)
+    .filter((rel) => itemKey(rel) !== itemKey(cluster.main))
+    .map((rel) => {
+      const match = eventMatch(cluster.main.title, rel.title, options);
+      return {
+        title: rel.title,
+        link: rel.link,
+        source: rel.source,
+        date: rel.date,
+        score: Number((0.5 * match.bigram + 0.3 * match.keyword + 0.2 * match.entity).toFixed(3)),
+        bigram: Number(match.bigram.toFixed(3)),
+        keyword: Number(match.keyword.toFixed(3)),
+        entity: Number(match.entity.toFixed(3)),
+        reason: match.reason,
+        topics: match.topics || [],
+      };
+    });
+}
+
 function itemKey(item) {
   return (item.link || '').toLowerCase() || normalizeTitle(item.title);
 }
@@ -813,6 +1081,10 @@ async function collectNews(today) {
     productFamilies: filters.productFamilies,
     productQualifiers: filters.productQualifiers,
     productPlatforms: filters.productPlatforms,
+    // VTY-12：数量容差档、型号后缀闭集、交付判断规则从同一份配置读。
+    quantityTolerance: filters.quantityTolerance,
+    modelSuffixes: filters.modelSuffixes,
+    deliveryRules: filters.deliveryRules,
   });
   resetFilterStats();
   selectionStats.availableSources = 0;
@@ -977,25 +1249,7 @@ async function collectNews(today) {
   const clusterByMain = new Map(clusters.map((cluster) => [itemKey(cluster.main), cluster]));
   return selected.map((main) => {
     const cluster = clusterByMain.get(itemKey(main));
-    const related = cluster
-      ? uniqueBy(cluster.related, itemKey)
-          .filter((rel) => itemKey(rel) !== itemKey(main))
-          .map((rel) => {
-            const match = eventMatch(cluster.main.title, rel.title, clusterOptions);
-            return {
-              title: rel.title,
-              link: rel.link,
-              source: rel.source,
-              date: rel.date,
-              score: Number((0.5 * match.bigram + 0.3 * match.keyword + 0.2 * match.entity).toFixed(3)),
-              bigram: Number(match.bigram.toFixed(3)),
-              keyword: Number(match.keyword.toFixed(3)),
-              entity: Number(match.entity.toFixed(3)),
-              reason: match.reason,
-              topics: match.topics || [],
-            };
-          })
-      : [];
+    const related = relatedEntriesFor(cluster, clusterOptions);
     return related.length > 0 ? { ...main, related } : main;
   });
 }
@@ -1540,14 +1794,21 @@ export {
   cleanSummary,
   clusterNews,
   contentTokens,
+  deliveryDecision,
+  deliveryProfile,
   entityTokens,
   eventMatch,
   fetchText,
   isPromotionalItem,
   loadFilters,
   loadNewsConfig,
+  modelSuffixChains,
   normalizeTitle,
   parseFeed,
+  quantityRelativeDifference,
+  quantityTolerance,
+  quantityValuesClose,
+  relatedEntriesFor,
   requestText,
   titleSimilarity,
 };

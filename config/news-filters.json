@@ -294,5 +294,34 @@
     "鸿蒙",
     "fuchsia",
     "chromeos"
-  ]
+  ],
+  "quantityTolerance": {
+    "tiers": [
+      {
+        "minMagnitude": 1000000,
+        "threshold": 0.01
+      },
+      {
+        "minMagnitude": 0,
+        "threshold": 0.02
+      }
+    ]
+  },
+  "modelSuffixes": [
+    "ti",
+    "super",
+    "x3d",
+    "xt",
+    "xtx"
+  ],
+  "deliveryRules": {
+    "keywords": [
+      "交付"
+    ],
+    "scopeTotals": [
+      "全系",
+      "全车系"
+    ],
+    "quantityUnit": "辆"
+  }
 }
