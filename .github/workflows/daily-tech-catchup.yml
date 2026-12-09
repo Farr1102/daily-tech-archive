@@ -68,13 +68,13 @@ jobs:
           echo "today=$today" >> "$GITHUB_OUTPUT"
           echo "beijing_hour=$hour" >> "$GITHUB_OUTPUT"
           if [ "$hour" -lt "$CATCHUP_START_HOUR" ]; then
-            echo "skip=too-early"
+            echo "skip=too-early" >> "$GITHUB_OUTPUT"
             echo "reason=北京时间 ${hour} 点，早于 ${CATCHUP_START_HOUR} 点，不补当日日报" >> "$GITHUB_OUTPUT"
           elif [ -f "daily-tech/${today}.json" ] && [ "${{ github.event_name }}" != "push" ] && [ "${{ inputs.force }}" != "true" ]; then
-            echo "skip=exists"
+            echo "skip=exists" >> "$GITHUB_OUTPUT"
             echo "reason=当日归档 daily-tech/${today}.json 已存在" >> "$GITHUB_OUTPUT"
           else
-            echo "skip=no"
+            echo "skip=no" >> "$GITHUB_OUTPUT"
             echo "reason=当日归档缺失，需要补出报" >> "$GITHUB_OUTPUT"
           fi
 
