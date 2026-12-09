@@ -51,6 +51,33 @@ function measure(label) {
   return { same, nums, desc };
 }
 
+const { execFileSync: exec } = await import('node:child_process');
+
+// 重建必须在每次测量前跑，并且要能区分「构建失败」与「因锁被占用而跳过」。
+// npm run build 在 build 锁被占用时以退出码 75 跳过，此时 .next 保持旧内容，
+// 继续测量就会读到上一轮的陈旧数字，得出假结论。
+function build(label) {
+  try {
+    exec('npm', ['run', 'build'], { cwd: REPO, stdio: 'pipe', encoding: 'utf8' });
+    return true;
+  } catch (err) {
+    const status = err.status ?? (err.stdout ? 'see output' : 'unknown');
+    const out = (err.stdout || '') + (err.stderr || '');
+    if (status === 75) {
+      console.error(`构建在「${label}」被跳过（退出码 75，build 锁被占用）。`);
+      console.error('本轮结论无效：.next 仍是旧内容，测到的是陈旧数字。请待部署结束后重跑。');
+      process.exit(2);
+    }
+    console.error(`构建失败（${label}，退出码 ${status}）：`);
+    console.error(out.slice(-1500));
+    process.exit(1);
+  }
+}
+
+// 先构建一次，确保正常态测的是当前归档而不是上一轮的 .next
+console.log('构建当前状态…');
+build('正常态');
+
 // 正常态
 const before = measure('正常态');
 
@@ -61,16 +88,15 @@ const backup = fs.readFileSync(src);
 fs.writeFileSync(src, '{ "date": "2026-08-10", "news": "not-an-array" }\n');
 console.log(`\n已人为破坏 ${brokenDate}.json（news 不是数组），重新构建…`);
 
-const { execFileSync: exec } = await import('node:child_process');
-try {
-  exec('npm', ['run', 'build'], { cwd: REPO, stdio: 'pipe', encoding: 'utf8' });
-} catch (err) {
-  console.log('构建失败:', (err.stdout || '').slice(-1500));
-}
+build('一期解析失败');
 fs.writeFileSync(src, backup);
 console.log(`已还原 ${brokenDate}.json`);
 
 const after = measure('一期解析失败时');
+
+// 把 .next 恢复到正常态，别把「一期损坏」时的产物留给后续使用
+console.log('\n还原后重建，恢复 .next 到正常态…');
+build('还原');
 
 console.log('\n===== 结论 =====');
 const ok = before.same && after.same && after.nums[0] === before.nums[0] - 1;
