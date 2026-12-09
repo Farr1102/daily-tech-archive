@@ -456,6 +456,43 @@ function isYearToken(token) {
   return /^\d{4}$/.test(token) && Number(token) >= 2000 && Number(token) <= 2099;
 }
 
+// 跨语言型号锚点（VTY-11）。
+// 中英文报道里写的是同一串型号字母数字，例如「英伟达发布 RTX 5090 显卡」与
+// 「NVIDIA 推出 RTX 5090 显卡」都含 rtx5090；「苹果发布 iOS 26.2 测试版」与
+// 「Apple releases iOS 26.2 beta」都含 ios26.2；「华为发布 Mate 80 系列」与
+// 「Huawei launches Mate 80 series」都含 mate80。
+// 锚点只由字母与数字构成，与叙述语言无关，因此两端命中同一锚点即可跨语言合并。
+//
+// 约束：
+//   1. 锚点必须同时含字母与数字，纯数字（26.2）或纯字母（RTX）都不算；
+//   2. 字母部分至少 1 位、数字部分至少 1 位，数字部分允许带小数点（26.2）；
+//   3. 去掉字母与数字之间的分隔符后比较，RTX 5090 / rtx-5090 / RTX5090 同为一个锚点；
+//   4. 年份（2026）单独不成锚点，但 4K、8K 这类规格数字需要字母前缀才成立；
+//   5. 纯中文表述（第三季度、罗曼空间望远镜）抽不出锚点，按口径不要求跨语言合并。
+const MODEL_ANCHOR_PATTERN = /([a-z][a-z0-9]*)[-_. ]*(\d+(?:\.\d+)?)/g;
+
+function modelAnchors(title = '') {
+  const text = String(title).toLowerCase().normalize('NFKC');
+  const anchors = new Set();
+  for (const match of text.matchAll(MODEL_ANCHOR_PATTERN)) {
+    const letters = match[1];
+    const digits = match[2];
+    // 年份单独不成锚点，避免「2026 年」这类时间锚点误合并。
+    if (isYearToken(digits)) continue;
+    anchors.add(`${letters}${digits}`);
+  }
+  return anchors;
+}
+
+// 两端命中同一型号锚点时，跨语言合并成立。
+// 只认共享锚点，不认单侧锚点：一侧有 rtx5090、另一侧有 rtx5080 时不合并。
+function sharedModelAnchor(anchorsA, anchorsB) {
+  for (const anchor of anchorsA) {
+    if (anchorsB.has(anchor)) return anchor;
+  }
+  return null;
+}
+
 // 把标题拆成「可比较的关键词」：英文/型号词 + 中文双字词，去掉报告动词与泛词。
 function contentTokens(title = '') {
   const text = String(title).toLowerCase().normalize('NFKC');
@@ -672,6 +709,15 @@ function eventMatch(a, b, options = {}) {
     return { matched: true, reason: 'near-duplicate', bigram, keyword: 1, entity: 1, topics };
   }
 
+  // 跨语言型号锚点（VTY-11）：两端命中同一「字母+数字」锚点即判同一事件。
+  // 中文与英文报道的叙述词不重叠，但型号写法一致（rtx5090 / ios26.2 / mate80），
+  // 因此锚点命中可以绕过关键词与实体重叠的门槛。
+  // 纯中文表述（第三季度、罗曼空间望远镜）抽不出锚点，按口径不要求跨语言合并。
+  const modelAnchor = sharedModelAnchor(modelAnchors(a), modelAnchors(b));
+  if (modelAnchor) {
+    return { matched: true, reason: 'model-anchor', bigram, keyword: 0, entity: 0, modelAnchor, topics };
+  }
+
   const tokensA = contentTokens(a);
   const tokensB = contentTokens(b);
   const sharedKeywords = [...tokensA].filter((token) => tokensB.has(token));
@@ -720,6 +766,22 @@ function clusterNews(items, options = {}) {
         cluster.related.push(item);
         placed = true;
         break;
+      }
+    }
+    if (!placed) {
+      // 已有簇的主条与本条不匹配，但簇里可能已有条目与本条是同一事件
+      // （例如同一事件被多家报道、其中一条先入簇）。此时应挂到那个已有簇，
+      // 而不是新开一个簇，否则同一事件会被拆成多条主条（VTY-11）。
+      for (const cluster of clusters) {
+        if (cluster.main.source === item.source || isDigestTitle(cluster.main.title)) continue;
+        const hit = cluster.related.some((rel) =>
+          eventMatch(rel.title, item.title, options).matched,
+        );
+        if (hit) {
+          cluster.related.push(item);
+          placed = true;
+          break;
+        }
       }
     }
     if (!placed) clusters.push({ main: item, related: [] });
