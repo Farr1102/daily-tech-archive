@@ -1,5 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
+// @ts-expect-error lib/demand-noise.mjs 是纯 JS 共享模块，webpack 可解析，但 allowJs=false 下无 TS 声明。
+import { isNoisyDemand } from "@/lib/demand-noise";
 
 export type RelatedReport = {
   title: string;
@@ -77,6 +79,9 @@ export type ReportSummary = {
   generatedAt?: string;
   newsCount: number;
   githubCount: number;
+  // VTY-31：首页四类内容计数与日报页同源，来自同一份归档摘要。
+  builderCount: number;
+  demandCount: number;
   firstNewsTitle?: string;
   firstGithubName?: string;
 };
@@ -195,14 +200,26 @@ export function getAllReports() {
 }
 
 export function getReportSummaries(): ReportSummary[] {
-  return getAllReports().map((report) => ({
-    date: report.date,
-    generatedAt: report.generatedAt,
-    newsCount: report.newsCount ?? report.news.length,
-    githubCount: report.githubCount ?? report.githubHot.length,
-    firstNewsTitle: report.news[0]?.title,
-    firstGithubName: report.githubHot[0]?.name,
-  }));
+  return getAllReports().map((report) => {
+    // VTY-31：归档 JSON 里这两个字段是可选的旧期没有键，按无键记 0；
+    // demand 与日报页共用 isNoisyDemand 过滤，绝不返回未过滤的 581。
+    const withSignals = report as typeof report & {
+      builderSignals?: unknown[];
+      demandSignals?: unknown[];
+    };
+    return {
+      date: report.date,
+      generatedAt: report.generatedAt,
+      newsCount: report.newsCount ?? report.news.length,
+      githubCount: report.githubCount ?? report.githubHot.length,
+      builderCount: Array.isArray(withSignals.builderSignals) ? withSignals.builderSignals.length : 0,
+      demandCount: Array.isArray(withSignals.demandSignals)
+        ? withSignals.demandSignals.filter((item) => !isNoisyDemand(item)).length
+        : 0,
+      firstNewsTitle: report.news[0]?.title,
+      firstGithubName: report.githubHot[0]?.name,
+    };
+  });
 }
 
 export function sourceDistribution(report: DailyReport): string {

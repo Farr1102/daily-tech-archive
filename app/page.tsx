@@ -8,6 +8,9 @@ export default function HomePage() {
   const latest = reports[0];
   const totalNews = reports.reduce((sum, report) => sum + report.newsCount, 0);
   const totalGithub = reports.reduce((sum, report) => sum + report.githubCount, 0);
+  // VTY-31：四类内容合计同源 getReportSummaries()；demandCount 已是 isNoisyDemand 过滤后值。
+  const totalBuilder = reports.reduce((sum, report) => sum + report.builderCount, 0);
+  const totalDemand = reports.reduce((sum, report) => sum + report.demandCount, 0);
 
   return (
     <main>
@@ -45,7 +48,7 @@ export default function HomePage() {
             <p className="eyebrow">Tech News / GitHub Trending</p>
             <h1>科技日报归档</h1>
             <p className="lead">
-              每天固定归档 10 条科技新闻和 5 个 GitHub 热点，保留结构化 JSON 与 Markdown 版本。
+              每天归档 10 条科技新闻、5 个 GitHub 热点，另有 AI Builders 动态与今日需求雷达，保留结构化 JSON 与 Markdown 版本。
             </p>
           </div>
           <div className="metricPanel" aria-label="归档统计">
@@ -61,6 +64,14 @@ export default function HomePage() {
               <span>{totalGithub}</span>
               <p>仓库</p>
             </div>
+            <div>
+              <span>{totalBuilder}</span>
+              <p>AI Builders</p>
+            </div>
+            <div>
+              <span>{totalDemand}</span>
+              <p>需求雷达</p>
+            </div>
           </div>
         </div>
       </section>
@@ -68,11 +79,23 @@ export default function HomePage() {
       <section className="contentBand">
         <div className="shell">
           {latest ? (
-            <Link className="latestStrip" href={`/report/${latest.date}`}>
-              <span>最新归档</span>
-              <strong>{formatDate(latest.date)}</strong>
-              <em>{latest.newsCount} 条新闻 · {latest.githubCount} 个 GitHub 热点</em>
-            </Link>
+            <div className="latestStrip">
+              <Link href={`/report/${latest.date}`}>
+                <span>最新归档</span>
+                <strong>{formatDate(latest.date)}</strong>
+                <em>{latest.newsCount} 条新闻 · {latest.githubCount} 个 GitHub 热点</em>
+              </Link>
+              <div className="sourceLinks">
+                <Link href={`/report/${latest.date}#news-1`}>新闻 {latest.newsCount}</Link>
+                <Link href={`/report/${latest.date}#githubHot-1`}>GitHub 热点 {latest.githubCount}</Link>
+                {latest.builderCount > 0 ? (
+                  <Link href={`/report/${latest.date}#builderSignals-1`}>AI Builders {latest.builderCount}</Link>
+                ) : null}
+                {latest.demandCount > 0 ? (
+                  <Link href={`/report/${latest.date}#demandSignals-1`}>需求雷达 {latest.demandCount}</Link>
+                ) : null}
+              </div>
+            </div>
           ) : (
             <div className="emptyState">
               <strong>还没有日报归档</strong>
