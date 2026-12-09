@@ -60,6 +60,20 @@ bash scripts/deploy-daily-tech.sh     # npm ci + npm run cf:deploy，并打印�
 
 部署后核对三处：部署版本号（`npx wrangler deployments list`）、`https://news.vortoy.com/report/<当日日期>` 能打开、首页列出当日日报入口。
 
+证据口径：需三项齐全——Worker 版本号 + 绑定归档日期 + 该归档 JSON 的 `generatedBy` 值。18:00 出报后的归档会带 `generatedBy`，18:00 之前的版本号不算出报改造的证据。
+
+### 部署必须串行
+
+同一个仓库里 `next build` 与 `opennext build` 必须串行，不能并发。两个构建进程同时跑会互相清理 `.next`，报错为 `.next/required-server-files.json` 的 `ENOENT` 或 `EISDIR`，而 `next build` 本身其实是成功的。
+
+`scripts/deploy-daily-tech.sh` 与手动部署脚本共用同一把锁：
+
+```
+/tmp/daily-tech-archive-deploy.lock
+```
+
+取不到锁就跳过本轮，不排队等待，避免两个进程轮番进来。跑 `scripts/tests/` 下的复测脚本前也要先确认没有部署在进行——复测脚本会重建 `.next`，与部署并发同样会命中上面的问题。
+
 要让线上自动出现新归档，需要在 Cloudflare 控制台的 Workers Builds 里连接本仓库（部署命令 `npm run cf:deploy`），这一步需要账户管理员权限，属于独立跟进项。
 
 ## 本地定时任务与 macOS 权限

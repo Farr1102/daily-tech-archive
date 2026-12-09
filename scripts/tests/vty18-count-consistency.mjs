@@ -2,9 +2,22 @@
 // 另测：人为制造一期解析失败的归档时，三处数字同步下降且失败记录可见。
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 
 const REPO = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const APP = path.join(REPO, '.next/server/app');
+
+// 本脚本会重建 .next，与部署并发会互相清理 .next，报 ENOENT / EISDIR。
+// 部署锁与 scripts/deploy-daily-tech.sh 共用：/tmp/daily-tech-archive-deploy.lock
+const LOCK_FILE = process.env.DAILY_TECH_DEPLOY_LOCK || '/tmp/daily-tech-archive-deploy.lock';
+if (fs.existsSync(LOCK_FILE)) {
+  console.error(
+    `检测到部署在进行（锁 ${LOCK_FILE}），本轮跳过。\n` +
+      `本脚本会重建 .next，与 next build / opennext build 并发会命中 ENOENT 或 EISDIR。\n` +
+      `确认无部署进程后重跑，或先移除锁：rmdir ${LOCK_FILE}`,
+  );
+  process.exit(2);
+}
 
 const readPage = (rel) => {
   for (const p of [path.join(APP, rel), path.join(APP, rel, 'index.html')]) {
@@ -48,9 +61,9 @@ const backup = fs.readFileSync(src);
 fs.writeFileSync(src, '{ "date": "2026-08-10", "news": "not-an-array" }\n');
 console.log(`\n已人为破坏 ${brokenDate}.json（news 不是数组），重新构建…`);
 
-const { execFileSync } = await import('node:child_process');
+const { execFileSync: exec } = await import('node:child_process');
 try {
-  execFileSync('npm', ['run', 'build'], { cwd: REPO, stdio: 'pipe', encoding: 'utf8' });
+  exec('npm', ['run', 'build'], { cwd: REPO, stdio: 'pipe', encoding: 'utf8' });
 } catch (err) {
   console.log('构建失败:', (err.stdout || '').slice(-1500));
 }
