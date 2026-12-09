@@ -59,6 +59,8 @@ JSON 字段见 `lib/reports.ts` 中的 `DailyReport` 类型。
 
 飞书 webhook 返回非 2xx、业务码非 0 或请求异常时，生成器**只记日志不抛错**，退出码仍为 0。因此工作流的 `Generate digest` 步骤不会失败，随后的 `Commit archive` 步骤照常执行，当日归档仍然入库，站点照常出现当日日报。最坏情况只是当日没有飞书消息。
 
+飞书 webhook 从发起请求到读完响应，默认最多等待 **10 秒**。可通过 `FEISHU_TIMEOUT_MS` 设置正整数毫秒数。超时后记录 `notification.delivered=false` 与超时原因，当次通知不重试，随后照常提交归档。
+
 反过来，如果把顺序倒过来（先通知后写归档），一次 webhook 抖动或网络卡住就会让当日归档根本没写出来。所以这里选的是「先写归档、后发通知」加上「通知失败只记日志」。
 
 工作流刻意**没有**给 `Generate digest` 步骤加 `continue-on-error`：那样会把生成本身的真实失败也伪装成成功。失败只在通知这一处被降级，其余错误照常暴露。
@@ -75,7 +77,7 @@ python3 -c "import json;print(json.load(open('daily-tech/$(TZ=Asia/Shanghai date
 node scripts/tests/vty19-notification-decoupled.mjs
 ```
 
-该脚本用本地假 webhook 分别制造「返回 500」与「业务码非 0」两种失败，跑完整生成器并把输出隔离到临时目录，确认归档照常写出、退出码为 0、`notification` 字段记录了失败原因，且仓库 `daily-tech/` 不被污染。
+该脚本用本地假 webhook 验证正常响应、HTTP 500、业务码非 0、连接后无响应和响应正文未读完五种情形。它把生成器输出隔离到临时目录，核对归档文件、退出码和 `notification` 字段，并验证超时后进程退出且测试端口可以重新绑定。
 
 
 ## 发布口径

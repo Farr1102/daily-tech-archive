@@ -1711,11 +1711,18 @@ async function sendFeishu(report) {
     return { attempted: false, delivered: false, reason: 'FEISHU_WEBHOOK_URL 未配置' };
   }
 
+  const configuredTimeoutMs = Number(process.env.FEISHU_TIMEOUT_MS);
+  const timeoutMs = Number.isInteger(configuredTimeoutMs) && configuredTimeoutMs > 0 && configuredTimeoutMs <= 2_147_483_647
+    ? configuredTimeoutMs
+    : 10_000;
+  const signal = AbortSignal.timeout(timeoutMs);
+
   try {
     const response = await fetch(FEISHU_WEBHOOK_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(buildFeishuCard(report)),
+      signal,
     });
     const text = await response.text();
     if (!response.ok) {
@@ -1740,7 +1747,9 @@ async function sendFeishu(report) {
     console.log('Feishu delivery succeeded.');
     return { attempted: true, delivered: true };
   } catch (error) {
-    const reason = `请求异常：${error && error.message ? error.message : String(error)}`;
+    const reason = signal.aborted
+      ? `飞书 webhook 请求超时（${timeoutMs} ms）`
+      : `请求异常：${error && error.message ? error.message : String(error)}`;
     console.error(`Feishu delivery failed: ${reason}`);
     console.error('通知失败不影响出报：归档已写入，出报流程继续。');
     return { attempted: true, delivered: false, reason };
