@@ -49,6 +49,35 @@ JSON 字段见 `lib/reports.ts` 中的 `DailyReport` 类型。
 - 手动出报：本地跑 `npm run digest`，归档里 `generatedBy` 记为 `local-manual`，工作流出报记为 `github-actions-schedule` 或 `github-actions-catchup`，便于分辨当日归档是哪条路径产出的。
 - 两个工作流共用并发组 `daily-tech-digest`，不会同时写 `main`。
 
+### 通知与归档的解耦
+
+归档入库不依赖通知渠道（VTY-19）。生成器的顺序是**先写归档文件、再发通知**：
+
+1. `daily-tech/<日期>.md` 与 `daily-tech/<日期>.json` 先写盘；
+2. 然后才发飞书通知；
+3. 通知结果写回归档 JSON 的 `notification` 字段（`attempted` / `delivered` / `reason`）。
+
+飞书 webhook 返回非 2xx、业务码非 0 或请求异常时，生成器**只记日志不抛错**，退出码仍为 0。因此工作流的 `Generate digest` 步骤不会失败，随后的 `Commit archive` 步骤照常执行，当日归档仍然入库，站点照常出现当日日报。最坏情况只是当日没有飞书消息。
+
+反过来，如果把顺序倒过来（先通知后写归档），一次 webhook 抖动或网络卡住就会让当日归档根本没写出来。所以这里选的是「先写归档、后发通知」加上「通知失败只记日志」。
+
+工作流刻意**没有**给 `Generate digest` 步骤加 `continue-on-error`：那样会把生成本身的真实失败也伪装成成功。失败只在通知这一处被降级，其余错误照常暴露。
+
+查当日是否发出过通知，看归档 JSON 的 `notification` 字段：
+
+```bash
+python3 -c "import json;print(json.load(open('daily-tech/$(TZ=Asia/Shanghai date +%F).json'))['notification'])"
+```
+
+自查：
+
+```bash
+node scripts/tests/vty19-notification-decoupled.mjs
+```
+
+该脚本用本地假 webhook 分别制造「返回 500」与「业务码非 0」两种失败，跑完整生成器并把输出隔离到临时目录，确认归档照常写出、退出码为 0、`notification` 字段记录了失败原因，且仓库 `daily-tech/` 不被污染。
+
+
 ## 发布口径
 
 线上发布目前是人工部署，步骤如下（`scripts/deploy-daily-tech.sh` 是同一套步骤的脚本版）：

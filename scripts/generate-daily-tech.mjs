@@ -1698,33 +1698,53 @@ function buildFeishuCard(report) {
 }
 
 async function sendFeishu(report) {
+  // 通知失败不得影响出报（VTY-19）。
+  // 归档文件在调用本函数之前就已经写好，本函数只返回结果、不抛错：
+  // 抛错会让工作流的 run 步骤失败，随后的「Commit archive」步骤被跳过，
+  // 当日归档就进不了仓库。一次 webhook 抖动不应该让一整期日报颗粒无收。
   if (!SEND_FEISHU) {
     console.log('SEND_FEISHU=false, skipped Feishu delivery.');
-    return;
+    return { attempted: false, delivered: false, reason: 'SEND_FEISHU=false，未要求发送' };
   }
   if (!FEISHU_WEBHOOK_URL) {
     console.log('FEISHU_WEBHOOK_URL is empty, skipped Feishu delivery.');
-    return;
+    return { attempted: false, delivered: false, reason: 'FEISHU_WEBHOOK_URL 未配置' };
   }
 
-  const response = await fetch(FEISHU_WEBHOOK_URL, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(buildFeishuCard(report)),
-  });
-  const text = await response.text();
-  if (!response.ok) throw new Error(`Feishu webhook failed: ${response.status} ${response.statusText}: ${truncate(text, 180)}`);
-
-  let data = {};
   try {
-    data = JSON.parse(text);
-  } catch {
-    data = {};
+    const response = await fetch(FEISHU_WEBHOOK_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(buildFeishuCard(report)),
+    });
+    const text = await response.text();
+    if (!response.ok) {
+      const reason = `webhook 返回 HTTP ${response.status} ${response.statusText}: ${truncate(text, 180)}`;
+      console.error(`Feishu delivery failed: ${reason}`);
+      console.error('通知失败不影响出报：归档已写入，出报流程继续。');
+      return { attempted: true, delivered: false, status: response.status, reason };
+    }
+
+    let data = {};
+    try {
+      data = JSON.parse(text);
+    } catch {
+      data = {};
+    }
+    if (data.code && data.code !== 0) {
+      const reason = `webhook 业务码非 0：code=${data.code} msg=${data.msg || text}`;
+      console.error(`Feishu delivery failed: ${reason}`);
+      console.error('通知失败不影响出报：归档已写入，出报流程继续。');
+      return { attempted: true, delivered: false, code: data.code, reason };
+    }
+    console.log('Feishu delivery succeeded.');
+    return { attempted: true, delivered: true };
+  } catch (error) {
+    const reason = `请求异常：${error && error.message ? error.message : String(error)}`;
+    console.error(`Feishu delivery failed: ${reason}`);
+    console.error('通知失败不影响出报：归档已写入，出报流程继续。');
+    return { attempted: true, delivered: false, reason };
   }
-  if (data.code && data.code !== 0) {
-    throw new Error(`Feishu webhook returned code ${data.code}: ${data.msg || text}`);
-  }
-  console.log('Feishu delivery succeeded.');
 }
 
 async function main() {
@@ -1769,8 +1789,10 @@ async function main() {
 
   const markdown = buildMarkdown(report);
   await fs.mkdir(OUTPUT_DIR, { recursive: true });
-  await fs.writeFile(path.join(OUTPUT_DIR, `${date}.md`), markdown, 'utf8');
-  await fs.writeFile(path.join(OUTPUT_DIR, `${date}.json`), `${JSON.stringify({ ...report, markdown }, null, 2)}\n`, 'utf8');
+  const mdPath = path.join(OUTPUT_DIR, `${date}.md`);
+  const jsonPath = path.join(OUTPUT_DIR, `${date}.json`);
+  await fs.writeFile(mdPath, markdown, 'utf8');
+  await fs.writeFile(jsonPath, `${JSON.stringify({ ...report, markdown }, null, 2)}\n`, 'utf8');
 
   console.log(`Wrote ${OUTPUT_DIR}/${date}.md and ${OUTPUT_DIR}/${date}.json`);
   if (warnings.length > 0) {
@@ -1778,7 +1800,14 @@ async function main() {
     warnings.forEach((warning) => console.log(`- ${warning}`));
   }
 
-  await sendFeishu(report);
+  // 通知与归档解耦（VTY-19）：归档先写，通知后发，通知失败不影响归档。
+  // sendFeishu 只返回结果不抛错，所以通知失败时工作流不会挂，
+  // 「Commit archive」步骤照常执行，当日归档仍然入库。
+  const notification = await sendFeishu(report);
+
+  // 把通知结果回写到归档 JSON，这样当日是否发出过通知在归档里就能查，
+  // 不必去翻工作流日志（AC-02）。Markdown 不变，它不含这个字段。
+  await fs.writeFile(jsonPath, `${JSON.stringify({ ...report, markdown, notification }, null, 2)}\n`, 'utf8');
 }
 
 const isDirectRun = process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href;
