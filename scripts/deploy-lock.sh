@@ -62,23 +62,68 @@ holder_is_ancestor() {
   return 1
 }
 
-if ! mkdir "$LOCK_DIR" 2>/dev/null; then
+# 判断持锁进程是否还活着。
+# 用 ps 而不是 kill -0：kill -0 对属于其他用户的进程返回 EPERM，也是非零退出，
+# 分不清「进程不存在」与「进程在但没权限」；ps -p 对存在的进程返回 0、对不存在的
+# 返回非零，正好合适。
+holder_alive() {
+  local holder="$1"
+  [ -n "$holder" ] || return 1
+  ps -p "$holder" >/dev/null 2>&1
+}
+
+# 取锁。最多试三次：清理陈旧锁后可能刚好被另一个进程抢走，那就再判定一次。
+# 返回 0 = 已取到锁；1 = 别人持有且持有者活着；2 = 无法判定。
+acquire_lock() {
+  local owner attempt=0
+  while [ "$attempt" -lt 3 ]; do
+    attempt=$((attempt + 1))
+    if mkdir "$LOCK_DIR" 2>/dev/null; then
+      echo "$$" > "$LOCK_DIR/pid"
+      return 0
+    fi
+
+    owner="$(lock_owner | tr -d '[:space:]')"
+    if [ -z "$owner" ]; then
+      # 没有 pid 文件：无法判断持有者是否活着，保守起见当作有人在用。
+      return 2
+    fi
+    if holder_is_ancestor "$owner"; then
+      # 重入：锁由本进程链上的祖先持有，直接放行，不取锁也不释放锁。
+      echo "重入放行：${LOCK_NAME} 锁已由本进程链持有（pid $owner），不重复取锁。"
+      exec "$@"
+    fi
+    if holder_alive "$owner"; then
+      return 1
+    fi
+
+    # 陈旧锁：持锁进程已经不在了（被 SIGKILL、机器断电或强杀）。
+    # 不清理的话，这把锁会永久阻塞之后所有的构建与部署。
+    echo "发现陈旧锁：持锁进程 pid $owner 已不存在（锁：$LOCK_DIR），自动清理后继续取锁。"
+    rm -f "$LOCK_DIR/pid" 2>/dev/null
+    rmdir "$LOCK_DIR" 2>/dev/null
+  done
+  return 2
+}
+
+acquire_lock "$@"
+lock_status=$?
+
+if [ "$lock_status" -eq 1 ]; then
   owner="$(lock_owner | tr -d '[:space:]')"
-  if [ -n "$owner" ] && holder_is_ancestor "$owner"; then
-    echo "重入放行：${LOCK_NAME} 锁已由本进程链持有（pid $owner），不重复取锁。"
-    exec "$@"
-  fi
-  if [ -n "$owner" ]; then
-    echo "跳过本轮：已有 ${LOCK_NAME} 在进行（锁：$LOCK_DIR，持有进程 pid $owner）。"
-  else
-    echo "跳过本轮：已有 ${LOCK_NAME} 在进行（锁：$LOCK_DIR，持有进程未知）。"
-  fi
+  echo "跳过本轮：已有 ${LOCK_NAME} 在进行（锁：$LOCK_DIR，持有进程 pid $owner，仍在运行）。"
   echo "  原因：同一个仓库里 next build 与 opennext build 必须串行，否则会互相清理 .next。"
-  echo "  如确认无进程在跑，可手工清理：rmdir $LOCK_DIR"
+  echo "  等持锁进程结束后重跑；如确认它已死但这里没识别出来，手工清理：rm -rf $LOCK_DIR"
   exit 75
 fi
 
-echo "$$" > "$LOCK_DIR/pid"
+if [ "$lock_status" -eq 2 ]; then
+  echo "跳过本轮：已有 ${LOCK_NAME} 在进行（锁：$LOCK_DIR，持有进程未知）。"
+  echo "  原因：同一个仓库里 next build 与 opennext build 必须串行，否则会互相清理 .next。"
+  echo "  如确认无进程在跑，手工清理：rm -rf $LOCK_DIR"
+  exit 75
+fi
+
 trap release_lock EXIT INT TERM
 
 "$@"

@@ -122,6 +122,37 @@ check "重入时不释放祖先持有的锁" "$([ -f "$BUILD_LOCK/pid" ] && echo
 rm -f "$BUILD_LOCK/pid" 2>/dev/null
 rmdir "$BUILD_LOCK" 2>/dev/null
 
+# 5. 陈旧锁：持锁进程已死时，自动清理并接管，构建能正常执行
+#    持锁 pid 写一个确定不存在的进程号，模拟 SIGKILL / 断电后遗留的锁目录。
+#    这种锁不清理的话，会永久阻塞之后所有的构建与部署。
+stale_pid=999999
+while ps -p "$stale_pid" >/dev/null 2>&1; do
+  stale_pid=$((stale_pid + 1))
+done
+mkdir -p "$BUILD_LOCK"
+echo "$stale_pid" > "$BUILD_LOCK/pid"
+run_capture bash scripts/deploy-lock.sh build echo STALE_TAKEOVER
+check "陈旧锁被自动接管（退出码 0）" "$status" "0"
+check "陈旧锁被接管时确实执行了构建命令" "$(printf '%s' "$out" | grep -c STALE_TAKEOVER)" "1"
+check "陈旧锁被接管时打印了说明" \
+  "$(printf '%s' "$out" | grep -c '陈旧锁' | awk '{print ($1>=1)?1:0}')" "1"
+check "陈旧锁被接管后锁已释放" "$([ -d "$BUILD_LOCK" ] && echo 1 || echo 0)" "0"
+
+# 6. 持锁进程还活着时仍然要拦住，且提示语与陈旧锁可区分
+bash scripts/deploy-lock.sh build sleep 30 &
+holder2=$!
+for _ in 1 2 3 4 5 6 7 8 9 10; do
+  [ -d "$BUILD_LOCK" ] && break
+  sleep 0.2
+done
+run_capture bash scripts/deploy-lock.sh build echo SHOULD_NOT_RUN
+check "持锁进程活着时仍然被拦住（退出码 75）" "$status" "75"
+check "活着持锁的提示语与陈旧锁可区分" \
+  "$(printf '%s' "$out" | grep -c '仍在运行' | awk '{print ($1>=1)?1:0}')" "1"
+kill "$holder2" 2>/dev/null
+wait "$holder2" 2>/dev/null
+sleep 0.3
+
 rm -f /tmp/vty18-lock-run-a.txt /tmp/vty18-lock-run-b.txt 2>/dev/null
 
 echo
