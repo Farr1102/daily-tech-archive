@@ -5,12 +5,13 @@
   "license": "MIT",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "bash scripts/deploy-lock.sh build ./node_modules/.bin/next build",
     "start": "next start",
     "digest": "node scripts/generate-daily-tech.mjs",
     "typecheck": "tsc --noEmit",
-    "cf:build": "opennextjs-cloudflare build",
-    "cf:deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
+    "cf:build": "bash scripts/deploy-lock.sh build ./node_modules/.bin/opennextjs-cloudflare build",
+    "cf:deploy": "bash scripts/deploy-lock.sh build npm run cf:deploy:raw",
+    "cf:deploy:raw": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
   },
   "dependencies": {
     "next": "^15.5.29",

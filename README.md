@@ -62,17 +62,38 @@ bash scripts/deploy-daily-tech.sh     # npm ci + npm run cf:deploy，并打印�
 
 证据口径：需三项齐全——Worker 版本号 + 绑定归档日期 + 该归档 JSON 的 `generatedBy` 值。18:00 出报后的归档会带 `generatedBy`，18:00 之前的版本号不算出报改造的证据。
 
+### 部署调用点
+
+仓库与本机侧会触发部署的入口只有以下几处，逐一核对过：
+
+- `scripts/deploy-daily-tech.sh`：仓库内的规范入口，取 deploy 锁，取不到就跳过本轮。
+- 手动部署脚本：走 `deploy` 锁，与上一条同一路径，两个入口因此互斥。
+- `npm run cf:deploy`：直接跑也取 build 锁，与另一轮构建并发时会被拦下（退出码 75），不会破坏 `.next`。
+- `.github/workflows/daily-tech-digest.yml` 与 `daily-tech-catchup.yml`：**只出报与提交归档，不做部署**，两个工作流里没有任何 `cf:deploy` 或 `wrangler` 调用。
+- 本机 launchd 任务 `com.farr.daily-tech-push`：只做只读巡检，**不触发部署**（见下节），`~/.local/bin/daily-tech-watchdog.sh` 里没有任何 `cf:deploy` 或 `deploy-daily-tech.sh` 调用。
+
 ### 部署必须串行
 
-同一个仓库里 `next build` 与 `opennext build` 必须串行，不能并发。两个构建进程同时跑会互相清理 `.next`，报错为 `.next/required-server-files.json` 的 `ENOENT` 或 `EISDIR`，而 `next build` 本身其实是成功的。
+同一个仓库里 `next build` 与 `opennext build` 必须串行，不能并发。两个构建进程同时跑会互相清理 `.next`，报错为 `.next/required-server-files.json` 的 `ENOENT` 或 `EISDIR`，而 `next build` 本身其实是成功的。2026-12-09 13:11 手动部署与 13:05 例行部署并发时命中过 `ENOENT`，14:28 复跑测试脚本时命中过 `EISDIR`。
 
-`scripts/deploy-daily-tech.sh` 与手动部署脚本共用同一把锁：
+仓库里有两把锁，路径可用 `DAILY_TECH_LOCK_ROOT` 覆盖根目录：
 
+| 锁 | 路径 | 保护对象 | 持有方 |
+|---|---|---|---|
+| build | `/tmp/daily-tech-archive-build.lock` | `.next` | `npm run build`、`cf:build`、`cf:deploy` |
+| deploy | `/tmp/daily-tech-archive-deploy.lock` | 整轮部署 | `scripts/deploy-daily-tech.sh`、手动部署脚本 |
+
+两把锁都用 `mkdir` 原子创建目录实现（macOS 默认没有 `flock`），目录内写 `pid` 文件便于识别持有者与排查残留。取不到锁就跳过本轮并打印原因，不排队等待，避免两个进程轮番进来。
+
+`npm run build`、`cf:build`、`cf:deploy` 都经 `scripts/deploy-lock.sh` 取 build 锁，所以**直接跑 `npm run cf:deploy` 也无法与另一轮构建并发**，不存在绕过路径。锁被占用时退出码是 75（`EX_TEMPFAIL`），可据此区分「被拦下」与「构建失败」。
+
+跑 `scripts/tests/` 下的复测脚本前也要先确认没有部署在进行——复测脚本会重建 `.next`，与部署并发同样会命中上面的问题。`scripts/tests/vty18-count-consistency.mjs` 已在开头检测锁并以退出码 2 跳过。
+
+自查锁的行为：
+
+```bash
+bash scripts/tests/vty18-build-lock.sh
 ```
-/tmp/daily-tech-archive-deploy.lock
-```
-
-取不到锁就跳过本轮，不排队等待，避免两个进程轮番进来。跑 `scripts/tests/` 下的复测脚本前也要先确认没有部署在进行——复测脚本会重建 `.next`，与部署并发同样会命中上面的问题。
 
 要让线上自动出现新归档，需要在 Cloudflare 控制台的 Workers Builds 里连接本仓库（部署命令 `npm run cf:deploy`），这一步需要账户管理员权限，属于独立跟进项。
 
