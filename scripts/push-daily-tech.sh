@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_DIR="${DAILY_TECH_REPO_DIR:-/Users/farr/Desktop/code/daily-tech-archive}"
+# 仓库位置从脚本自身推导，仓库搬家后不再失效；仍可用 DAILY_TECH_REPO_DIR 覆盖
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_DIR="${DAILY_TECH_REPO_DIR:-$(cd "$SCRIPT_DIR/.." && pwd)}"
 BRANCH="${DAILY_TECH_BRANCH:-main}"
 REMOTE="${DAILY_TECH_REMOTE:-origin}"
 
