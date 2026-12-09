@@ -87,10 +87,16 @@ const src = path.join(REPO, 'daily-tech', `${brokenDate}.json`);
 const backup = fs.readFileSync(src);
 fs.writeFileSync(src, '{ "date": "2026-08-10", "news": "not-an-array" }\n');
 console.log(`\n已人为破坏 ${brokenDate}.json（news 不是数组），重新构建…`);
+try {
 
 build('一期解析失败');
-fs.writeFileSync(src, backup);
-console.log(`已还原 ${brokenDate}.json`);
+} finally {
+  // 无论构建成功还是被锁跳过（退出码 75），都必须还原这期归档。
+  // 否则被跳过时仓库里会留下一期坏归档，之后的构建与部署会把它当真实数据，
+  // 站点期数会莫名少一期。
+  fs.writeFileSync(src, backup);
+  console.log(`已还原 ${brokenDate}.json`);
+}
 
 const after = measure('一期解析失败时');
 

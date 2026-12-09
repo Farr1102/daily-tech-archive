@@ -44,9 +44,11 @@ release_lock() {
   rmdir "$LOCK_DIR" 2>/dev/null
 }
 
-# 判断锁的持有者是不是当前进程的祖先（含自身）。
-# 嵌套调用需要它：cf:deploy 先取 build 锁，opennext 内部又执行 npm run build，
+# 同一进程链上的重入：锁被本进程链上的祖先持有时直接放行，不再重复取锁，
+# 也不释放祖先的锁（锁由祖先负责释放）。
+# 嵌套调用需要重入：cf:deploy 先取 build 锁，opennext 内部又执行 npm run build，
 # 那次调用是同一条进程链上的重入，不该被自己挡住（2026-12-09 13:36 自锁）。
+# 别人的锁（非祖先持有）仍然拦下，退出码 75。
 holder_is_ancestor() {
   local holder="$1" pid="$$" guard=0
   [ -n "$holder" ] || return 1
@@ -63,7 +65,6 @@ holder_is_ancestor() {
 if ! mkdir "$LOCK_DIR" 2>/dev/null; then
   owner="$(lock_owner | tr -d '[:space:]')"
   if [ -n "$owner" ] && holder_is_ancestor "$owner"; then
-    # 重入：锁由本进程链上的祖先持有，直接放行，不取锁也不释放锁。
     echo "重入放行：${LOCK_NAME} 锁已由本进程链持有（pid $owner），不重复取锁。"
     exec "$@"
   fi
