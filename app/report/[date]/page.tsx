@@ -11,6 +11,28 @@ import {
   sourceDistribution,
 } from "@/lib/reports";
 import { canonicalUrl, reportCanonicalUrl, reportDescription, reportTitle } from "@/lib/site";
+// @ts-expect-error lib/demand-noise.mjs 是纯 JS 共享模块，webpack 可解析，但 allowJs=false 下无 TS 声明。
+import { isNoisyDemand } from "@/lib/demand-noise";
+
+type BuilderSignal = {
+  title?: string;
+  summary?: string;
+  link?: string;
+  source?: string;
+  author?: string;
+  date?: string;
+};
+
+type DemandSignal = {
+  title?: string;
+  summary?: string;
+  link?: string;
+  source?: string;
+  date?: string;
+  score?: number;
+  demandType?: string;
+  opportunity?: string;
+};
 
 const externalLinkProps = {
   target: "_blank",
@@ -62,6 +84,17 @@ export default async function ReportPage({ params }: PageProps) {
   const { date } = await params;
   const report = getReport(date);
   if (!report) notFound();
+
+  // VTY-30：归档是原始记录，页面是阅读视图。builder/demand 两个可选字段来自归档 JSON；
+  // demand 渲染前套共享 isNoisyDemand 过滤，锚点按过滤后顺序连续编号（与 VTY-25 索引同构）。
+  const withSignals = report as typeof report & {
+    builderSignals?: BuilderSignal[];
+    demandSignals?: DemandSignal[];
+  };
+  const builders = Array.isArray(withSignals.builderSignals) ? withSignals.builderSignals : [];
+  const demands = (Array.isArray(withSignals.demandSignals) ? withSignals.demandSignals : []).filter(
+    (item) => !isNoisyDemand(item),
+  );
 
   return (
     <main>
@@ -123,7 +156,7 @@ export default async function ReportPage({ params }: PageProps) {
             ) : null}
             <div className="itemStack">
               {report.news.map((item, index) => (
-                <article className="itemCard" key={`${item.link || item.title}-${index}`}>
+                <article className="itemCard" id={`news-${index + 1}`} key={`${item.link || item.title}-${index}`}>
                   <span className="index">{String(index + 1).padStart(2, "0")}</span>
                   <h3>
                     {item.link ? (
@@ -170,7 +203,7 @@ export default async function ReportPage({ params }: PageProps) {
             </div>
             <div className="itemStack">
               {report.githubHot.map((repo, index) => (
-                <article className="repoCard" key={`${repo.url || repo.name}-${index}`}>
+                <article className="repoCard" id={`githubHot-${index + 1}`} key={`${repo.url || repo.name}-${index}`}>
                   <span className="index">{String(index + 1).padStart(2, "0")}</span>
                   <h3>
                     {repo.url ? (
@@ -194,6 +227,81 @@ export default async function ReportPage({ params }: PageProps) {
           </aside>
         </div>
       </section>
+
+      {builders.length > 0 ? (
+        <section className="contentBand">
+          <div className="shell">
+            <div className="sectionTitle tight">
+              <h2>AI Builders 动态</h2>
+              <p>{builders.length} 条</p>
+            </div>
+            <div className="itemStack">
+              {builders.map((item, index) => (
+                <article
+                  className="itemCard"
+                  id={`builderSignals-${index + 1}`}
+                  key={`${item.link || item.title}-${index}`}
+                >
+                  <span className="index">{String(index + 1).padStart(2, "0")}</span>
+                  <h3>
+                    {item.link ? (
+                      <a href={item.link} {...externalLinkProps}>
+                        {item.title}
+                      </a>
+                    ) : (
+                      item.title
+                    )}
+                  </h3>
+                  <p>{item.summary || "暂无简介"}</p>
+                  <div className="metaLine">
+                    <span>{[item.source, item.author].filter(Boolean).join(" · ") || "未知来源"}</span>
+                    <span>{item.date || "日期未知"}</span>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      {demands.length > 0 ? (
+        <section className="contentBand">
+          <div className="shell">
+            <div className="sectionTitle tight">
+              <h2>今日需求雷达</h2>
+              <p>{demands.length} 条</p>
+            </div>
+            <div className="itemStack">
+              {demands.map((item, index) => (
+                <article
+                  className="itemCard"
+                  id={`demandSignals-${index + 1}`}
+                  key={`${item.link || item.title}-${index}`}
+                >
+                  <span className="index">{String(index + 1).padStart(2, "0")}</span>
+                  <h3>
+                    {item.link ? (
+                      <a href={item.link} {...externalLinkProps}>
+                        {item.title}
+                      </a>
+                    ) : (
+                      item.title
+                    )}
+                  </h3>
+                  <p>{item.summary || "暂无摘要"}</p>
+                  <div className="metaLine">
+                    <span>需求强度 {typeof item.score === "number" ? item.score : 0}/100</span>
+                    {item.demandType ? <span>{item.demandType}</span> : null}
+                    <span>{item.source || "未知来源"}</span>
+                    <span>{item.date || "日期未知"}</span>
+                  </div>
+                  {item.opportunity ? <p>产品机会：{item.opportunity}</p> : null}
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
     </main>
   );
 }

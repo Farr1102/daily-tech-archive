@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { isNoisyDemand, noisyDemandRules, summarizeNoise } from '../lib/demand-noise.mjs';
 
 const TIMEZONE = 'Asia/Shanghai';
 const TIMEZONE_LABEL = '北京时间 UTC+8';
@@ -1517,8 +1518,20 @@ async function collectDemandSignals(today) {
   candidates = candidates.concat(v2exHot);
 
   const demandPattern = /求|推荐|有没有|怎么|如何|太难用|替代|需求|想做|\b(recommend|alternative|tool|how to|is there|looking for|pain|problem|manual)\b/i;
-  candidates = uniqueBy(candidates, (item) => item.link || item.title)
-    .filter((item) => !isLowQualityDemand(item))
+
+  // VTY-30：质量门槛加在旁路之前。先挡课程练习/空壳模板/机器人报告（共享 isNoisyDemand），
+  // 再走原有关键词或 GitHub 旁路（旁路保留，见 PRD v1.2 §6.4）。排除原因写构建日志，非静默丢弃。
+  const deduped = uniqueBy(candidates, (item) => item.link || item.title).filter((item) => !isLowQualityDemand(item));
+  const noiseDropped = deduped.filter((item) => isNoisyDemand(item));
+  const noiseReasons = summarizeNoise(noiseDropped);
+  const noiseRulesDetail = noiseDropped.reduce((acc, item) => {
+    for (const rule of noisyDemandRules(item)) acc[rule] = (acc[rule] || 0) + 1;
+    return acc;
+  }, {});
+  console.log(`[daily-tech] demand noise excluded=${noiseDropped.length} reasons=${JSON.stringify(noiseReasons)} rules=${JSON.stringify(noiseRulesDetail)}`);
+
+  candidates = deduped
+    .filter((item) => !isNoisyDemand(item))
     .filter((item) => demandPattern.test(`${item.title} ${item.summary || ''}`) || item.source.includes('GitHub Issue'))
     .map((item) => {
       const text = `${item.title} ${item.summary || ''}`;

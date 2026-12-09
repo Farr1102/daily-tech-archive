@@ -155,3 +155,16 @@ launchd 拉起的进程没有 `~/Desktop` 的访问授权：实测读桌面目�
 
 - 巡检内容：读取 origin/main 上的最新日报日期、线上首页的最新日报日期，与当日北京时间比较，结果写入 `~/.local/state/daily-tech-archive/daily-tech-watch.log`，异常写入 `daily-tech-watch.alerts.log`；`daily-tech-push.err.log` 只收非预期错误，必须保持不增长。
 
+
+## 日报页内容与需求雷达口径（VTY-30）
+
+日报页 `/report/{date}` 除「科技新闻」「GitHub 热点」外，还渲染归档 JSON 里已有的 `builderSignals`（AI Builders 动态）与过滤后的 `demandSignals`（今日需求雷达）两块。归档 JSON 是原始记录，页面是阅读视图：页面条数不等于 JSON 原始长度，右上角 JSON/Markdown 导出与飞书推送仍保持原文。
+
+1. **两区块字段口径**：builder 每条取 `title` / `summary` / `source` / `author` / `date` / `link`；demand 每条取 `title` / `summary` / `score` / `demandType` / `opportunity` / `source` / `date` / `link`。字段一律来自归档 JSON 现有键，不新增字段。
+2. **锚点命名规则**：每条渲染条目 `id="{kind}-{index}"`，kind 用归档全称 `news` / `githubHot` / `builderSignals` / `demandSignals`，index 从 1 起按过滤后顺序连续编号。这是检索索引（VTY-25）`link` 的 `#` 落点，两侧逐字同源。
+3. **五条噪音规则**（共享模块 `lib/demand-noise.mjs` 的 `isNoisyDemand`，命中任一即排除）：E1 标题 `/^\s*exercise\s*:/i`（49 条）、E2 `source+link+title` 含 `/skills-[a-z0-9-]+/i`（47 条，含于 E1）、E3 标题+摘要含 `Welcome to your Skills exercise`（49 条）、N1 标题 trim 恰为 `feature request`（8 条）、N2 机器人/CI 报告特征（6 条）。E 组∪N 组无交集，合计排除 **63** 条：`excluded=63 reasons={exercise:49, template:8, bot:6}`，demand 581→**518**，全站可见 3191→**3128**。规则只声明这 63 条不上站，不是通用质量模型。
+4. **保留 GitHub 旁路**：`|| item.source.includes('GitHub Issue')` 保留。那批「仅靠旁路入池」的条目里有 11 条是真需求或真实问题（如 `Serve a browser dashboard page at /`、`Import rewrites metadata.opf`、`Rebuild WASM wheel for PyMuPDF`、`Support custom OpenAI-compatible AI endpoints`、`[HELP] Forward Auth with Authentik`、WSL 时间同步、`Termux: TaskBridge`、`move boxy to a MINCERAFT tunnel`、失败模式重试策略、这个项目是什么技术栈、12-09 的 `Inventory: CHANGES entries 1.19–1.31`），删旁路会全部误杀。改为旁路保留、质量门槛前置：五条规则对 GitHub 与其它来源一视同仁。`isNoisyDemand` 只有一处实现，渲染页与生成脚本共用。
+5. **旧 14 期不补空块**：2026-07-23 至 2026-08-10 共 14 期归档没有 `builderSignals` / `demandSignals` 键，页面不渲染这两个区块、不出现空标题、不报错；`Array.isArray` 且过滤后非空才渲染。
+6. **与 VTY-25 索引的依赖**：检索索引须套同一 `isNoisyDemand`、kind 用全称、基线为过滤后的 **3128** 条（不是原始 3191），其 `link` 的 `#` 片段与本卡锚点逐字一致，否则 63 条被过滤的条目会点空锚点。
+
+自查：`node scripts/tests/vty30-demand-noise.mjs`（对 134 期归档断言排除 63 / 剩余 518 / 每期 ≥1 / 11 条真需求不误杀）。
