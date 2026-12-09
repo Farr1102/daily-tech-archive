@@ -7,6 +7,13 @@
 #   因此定时出报改由 GitHub Actions 承担（见 README「出报触发口径」），本任务只做巡检：
 #   只读网络与 ~/.local 状态目录，不触碰桌面目录，不做 git 写操作。
 #
+# 为什么用本地 bare mirror 而不是 GitHub API：
+#   未认证的 api.github.com 请求限额只有 60 次/小时，出报与巡检叠加必然被限流。
+#   实测 2026-12-09 12:49 在 launchd 上下文里匿名请求返回
+#   403 "API rate limit exceeded for <ip>"，导致看门狗把网络正常误判成故障。
+#   改为在 ~/.local/state/daily-tech-archive/mirror 维护一个 bare mirror，
+#   用 git fetch + git ls-tree 读归档文件名，不消耗任何 API 配额。
+#
 # 输出约定：
 #   正常状态写入 daily-tech-watch.log（滚动，超过阈值轮转）；
 #   告警写入 daily-tech-watch.alerts.log（同样滚动）；
@@ -14,14 +21,17 @@
 set -uo pipefail
 
 REPO_SLUG="${DAILY_TECH_REPO_SLUG:-Farr1102/daily-tech-archive}"
+REPO_URL="${DAILY_TECH_REPO_URL:-https://github.com/$REPO_SLUG.git}"
 SITE_URL="${DAILY_TECH_SITE_URL:-https://news.vortoy.com/}"
 STATE_DIR="${DAILY_TECH_STATE_DIR:-/Users/farr/.local/state/daily-tech-archive}"
+MIRROR_DIR="$STATE_DIR/mirror"
 STATUS_LOG="$STATE_DIR/daily-tech-watch.log"
 ALERT_LOG="$STATE_DIR/daily-tech-watch.alerts.log"
 ERR_LOG="$STATE_DIR/daily-tech-push.err.log"
 SITE_TMP="$STATE_DIR/.site-check.html"
 MAX_LOG_BYTES=$((200 * 1024))
 CURL_TIMEOUT="${DAILY_TECH_CURL_TIMEOUT:-20}"
+GIT_TIMEOUT="${DAILY_TECH_GIT_TIMEOUT:-120}"
 
 mkdir -p "$STATE_DIR"
 
@@ -41,14 +51,33 @@ today="$(TZ=Asia/Shanghai date +%F)"
 rotate_if_needed "$STATUS_LOG"
 rotate_if_needed "$ALERT_LOG"
 
-api_json="$(curl -fsS --max-time "$CURL_TIMEOUT" "https://api.github.com/repos/$REPO_SLUG/contents/daily-tech?ref=main" 2>/dev/null || true)"
-if [ -z "$api_json" ]; then
-  printf '%s github_api_failed repo=%s\n' "$now" "$REPO_SLUG" >>"$ALERT_LOG"
-  printf '%s fetch github api failed\n' "$now" >>"$ERR_LOG"
-  exit 1
+# ---- 取 origin/main 上的最新归档日期（走 bare mirror，不消耗 API 配额）----
+ensure_mirror() {
+  if [ ! -d "$MIRROR_DIR/objects" ]; then
+    git clone --bare --quiet "$REPO_URL" "$MIRROR_DIR" 2>/dev/null || return 1
+  fi
+  return 0
+}
+
+fetch_mirror() {
+  git --git-dir="$MIRROR_DIR" fetch --quiet --prune origin \
+    "+refs/heads/*:refs/remotes/origin/*" 2>/dev/null
+}
+
+origin_date=""
+if ensure_mirror && fetch_mirror; then
+  origin_date="$(git --git-dir="$MIRROR_DIR" ls-tree --name-only \
+    refs/remotes/origin/main daily-tech/ 2>/dev/null |
+    grep -o '20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]\.json' | sort | tail -n 1 | sed 's/\.json$//')"
 fi
 
-origin_date="$(printf '%s' "$api_json" | grep -o '20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]\.json' | sort | tail -n 1 | sed 's/\.json$//')"
+if [ -z "$origin_date" ]; then
+  # 网络或 mirror 出问题都归为告警，不写 err.log：这是可恢复的瞬时故障，不是未捕获错误。
+  printf '%s status=mirror-unavailable repo=%s note=无法从本地 mirror 读到 origin/main 的归档列表\n' \
+    "$now" "$REPO_SLUG" >>"$ALERT_LOG"
+  printf '%s status=mirror-unavailable note=mirror fetch 失败\n' "$now" >>"$STATUS_LOG"
+  exit 0
+fi
 
 # 站点首页对 curl 会返回 Cloudflare 机器人挑战（403），不是站点故障；只有 200 才解析日报链接。
 site_status="$(curl -s -o "$SITE_TMP" -w '%{http_code}' --max-time "$CURL_TIMEOUT" "$SITE_URL" 2>/dev/null || echo 000)"
@@ -60,10 +89,7 @@ rm -f "$SITE_TMP"
 
 status="ok"
 note=""
-if [ -z "$origin_date" ]; then
-  status="no-archive"
-  note="origin/main 上没有读到任何日报归档"
-elif [[ "$origin_date" < "$today" ]]; then
+if [[ "$origin_date" < "$today" ]]; then
   status="archive-lagging"
   note="origin/main 最新归档 ${origin_date} 早于今日 ${today}"
 elif [ "$site_status" != "200" ]; then
