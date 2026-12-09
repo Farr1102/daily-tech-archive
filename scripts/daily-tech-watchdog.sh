@@ -14,6 +14,12 @@
 #   改为在 ~/.local/state/daily-tech-archive/mirror 维护一个 bare mirror，
 #   用 git fetch + git ls-tree 读归档文件名，不消耗任何 API 配额。
 #
+# 站点核对的前提（现状）：
+#   站点首页对 curl 返回 Cloudflare 机器人挑战（403），是 Bot Fight Mode 开启时的行为。
+#   PM 已于 2026-12-09 13:00 把 zone vortoy.com 的 Bot Fight Mode 的 fight_mode 置为 false，
+#   只改了这一项，其余 bot 管理开关原样保留；实测当前 curl 可直连并解析出当日日报。
+#   site-check-skipped 分支保留作为兜底（challenge 拦截随时可能被重新开启），而非常态路径。
+#
 # 输出约定：
 #   正常状态写入 daily-tech-watch.log（滚动，超过阈值轮转）；
 #   告警写入 daily-tech-watch.alerts.log（同样滚动）；
@@ -94,6 +100,7 @@ if [[ "$origin_date" < "$today" ]]; then
   note="origin/main 最新归档 ${origin_date} 早于今日 ${today}"
 elif [ "$site_status" != "200" ]; then
   # 站点核对要用真实浏览器，curl 会被机器人挑战拦住，这里只记录状态，不算错误。
+  # Bot Fight Mode 已于 2026-12-09 13:00 关闭，此分支现为兜底路径而非常态。
   status="site-check-skipped"
   note="站点首页 HTTP ${site_status}（curl 会被 Cloudflare 挑战拦住，需真实浏览器核对）"
 elif [ -z "$site_date" ]; then
