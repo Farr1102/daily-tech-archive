@@ -1,0 +1,829 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11 01:27:12",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "generatedBy": "github-actions-schedule",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 5,
+  "sourceCounts": {
+    "InfoQ 中文": 2,
+    "cnBeta": 2,
+    "TechCrunch": 2,
+    "The Verge": 2,
+    "Ars Technica": 1,
+    "CNET": 1
+  },
+  "sourcesUsed": 6,
+  "availableSources": 17,
+  "relaxedPerSourceCap": false,
+  "filterStats": {
+    "promo": {
+      "count": 26,
+      "bySource": {
+        "IT之家": 1,
+        "Wired": 24,
+        "cnBeta": 1
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "到手价 599 元：小米 Xiaomi 智能音箱 2 Pro 开售，全新球形外观、支持小米妙播 / 苹果隔空播放",
+          "link": "https://www.ithome.com/1/040/128.htm",
+          "reason": "title matched 到手价"
+        },
+        {
+          "source": "Wired",
+          "title": "Sam's Club Promo Codes and Membership Deals for December 2026",
+          "link": "https://www.wired.com/story/sams-club-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Naturepedic Promo Codes: Get 20% Off Plus Free Pillows",
+          "link": "https://www.wired.com/story/naturepedic-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Lovehoney Coupon Offers: 70% Off",
+          "link": "https://www.wired.com/story/lovehoney-discount-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Ruggable Discount Code: 30% Off Rugs | December 2026",
+          "link": "https://www.wired.com/story/ruggable-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Chirp Discount Codes: 67% Off",
+          "link": "https://www.wired.com/story/chirp-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Barkbox Promo Codes and Discounts: Up to 50% Off",
+          "link": "https://www.wired.com/story/barkbox-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Breville Promo Code: $700 Off | December 2026",
+          "link": "https://www.wired.com/story/breville-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Visible Promo Codes and Coupons for December 2026",
+          "link": "https://www.wired.com/story/visible-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Factor Promo Code: 50% Off Off Meal Prep",
+          "link": "https://www.wired.com/story/factor-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Vivid Seats Promo Codes and Deals: Get 10% Off",
+          "link": "https://www.wired.com/story/vivid-seats-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "T-Mobile Promo Codes: 25% Off | December 2026",
+          "link": "https://www.wired.com/story/t-mobile-business-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "SelectBlinds Promo Codes & Coupons: 10% Off",
+          "link": "https://www.wired.com/story/select-blinds-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "AirPods Pro 3 Are Still at Their Black Friday Price",
+          "link": "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/",
+          "reason": "title matched \\bblack\\s+friday\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Rover Promo Codes and Referral Deals for December 2026",
+          "link": "https://www.wired.com/story/rover-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Walmart Promo Codes: 20% Off for December 2026",
+          "link": "https://www.wired.com/story/top-walmart-promo-codes/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Udemy Coupon Codes: 20% Off December 2026",
+          "link": "https://www.wired.com/story/udemy-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Instacart Promo Code: $15 Off | December 2026",
+          "link": "https://www.wired.com/story/instacart-promo/code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Expedia Coupons: 50% Off",
+          "link": "https://www.wired.com/story/expedia-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Best Buy Discount Codes: 60% Off",
+          "link": "https://www.wired.com/story/best-buy-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Whoop Promo Codes: 20% Off This December 2026",
+          "link": "https://www.wired.com/story/whoop-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "eBay Coupons: 20% Off in December 2026",
+          "link": "https://www.wired.com/story/ebay-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "HP Coupon Codes and Deals December 2026",
+          "link": "https://www.wired.com/story/hp-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Casetify Promo Codes | 15% Off December 2026",
+          "link": "https://www.wired.com/story/casetify-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Braun Promo Codes: 15% Off December 2026",
+          "link": "https://www.wired.com/story/braun-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "cnBeta",
+          "title": "小米18标准版发布：国补到手价4999元起 搭载第六代骁龙8至尊版",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1590230.htm",
+          "reason": "title matched 到手价"
+        }
+      ]
+    },
+    "boilerplate": {
+      "count": 213,
+      "bySource": {
+        "IT之家": 3,
+        "少数派": 10,
+        "InfoQ 中文": 20,
+        "GitHub Blog": 10,
+        "爱范儿": 20,
+        "cnBeta": 150
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "6999 元：海信大白闺蜜机 X8 Pro Max 开启预售，32 英寸 4K 面板",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "小米推出 299 元米家智能电动窗帘伴侣（卷帘版）：IP44 防水，4 个月超长续航",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "小米手环 11 原神定制版发布：「魈」印象配色，礼盒定价 499 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "我的 2026 年度好物",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "一个端点开放整段 CIDR：PrivateLink 是更方便了，还是风险更大了？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "NetWasm 0.10 提升了 C# 在 WebAssembly 上的运行速度，现已比 Mono AOT 更快",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI Infra 的下一场效率革命：从极致优化到自我进化",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "谷歌如何将 GKE API 超时问题追溯到 Linux 内核中的一个 TCP 漏洞",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "不止买量：中国App出海如何建立增长新引擎",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "GitHub availability report: November 2026",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Creative coding from algoraves to quantum computing",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "12 years of the GitHub Security Bug Bounty program",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Secure your repository in two minutes with gh secure",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Art of play in the age of AI",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How to choose the next safe step in application modernization",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "快 20 岁的 Kindle 越卖越贵，为什么买单的年轻人却越来越多？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+      "link": "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&utm_medium=article",
+      "summary": "",
+      "publishedRaw": "Thu, 10 Dec 2026 21:39:39 GMT",
+      "ts": 1796938779000,
+      "date": "2026-12-11",
+      "source": "InfoQ 中文",
+      "lang": "zh"
+    },
+    {
+      "title": "天王星和海王星的内部极端环境可能使它们的磁极发生剧烈漂移",
+      "link": "https://www.cnbeta.com.tw/articles/science/1590272.htm",
+      "summary": "上世纪80年代，美国宇航局的\"旅行者2号\"探测器飞掠天王星和海王星时，发现这两颗行星的磁场都极不规则。天王星的磁轴相对其自转轴倾斜达59度，海王星则为47度。相比之下，地球的这一倾角仅为11度。",
+      "publishedRaw": "Thu, 10 Dec 2026 16:42:57 GMT",
+      "ts": 1796920977000,
+      "date": "2026-12-11",
+      "source": "cnBeta",
+      "lang": "zh"
+    },
+    {
+      "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+      "link": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&utm_medium=article",
+      "summary": "",
+      "publishedRaw": "Thu, 10 Dec 2026 18:41:51 GMT",
+      "ts": 1796928111000,
+      "date": "2026-12-11",
+      "source": "InfoQ 中文",
+      "lang": "zh"
+    },
+    {
+      "title": "效仿雄鹰滑翔 DARPA让小型无人机续航翻倍",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590270.htm",
+      "summary": "小型无人机长期面临一个两难困境：续航能力至关重要，但这类飞行器依赖电力驱动，电池容量严重制约了飞行时间。若想延长续航，就只能换装更重的电池，而这又要求更大的机体和更多的重量，最终陷入收益递减的困境。美国国防高级研究计划局（DARPA）给出的答案是：向鸟类学习。",
+      "publishedRaw": "Thu, 10 Dec 2026 16:41:33 GMT",
+      "ts": 1796920893000,
+      "date": "2026-12-11",
+      "source": "cnBeta",
+      "lang": "zh"
+    },
+    {
+      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "link": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+      "summary": "Users will be able to checkout from YouTube mobile and TV in the U.S. in a few steps.",
+      "publishedRaw": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "ts": 1796922000000,
+      "date": "2026-12-11",
+      "source": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
+      "link": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
+      "summary": "Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as r...",
+      "publishedRaw": "2026-12-10T12:01:08-05:00",
+      "ts": 1796922068000,
+      "date": "2026-12-11",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "The 2027 Rivian R2 more than lives up to the hype",
+      "link": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+      "summary": "The electric midsize SUV goes right to the head of the pack.",
+      "publishedRaw": "Thu, 10 Dec 2026 16:19:39 +0000",
+      "ts": 1796919579000,
+      "date": "2026-12-11",
+      "source": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "title": "NYT Year in Games Reveals Your Streaks, Stats and Solving Habits",
+      "link": "https://www.cnet.com/tech/gaming/nyt-games-year-in-review/",
+      "summary": "Find out your favorite Wordle starter words, your longest Spelling Bee word and more in the puzzle-solver’s equivalent of Spotify Wrapped.",
+      "publishedRaw": "2026-12-10T17:00:00Z",
+      "ts": 1796922000000,
+      "date": "2026-12-11",
+      "source": "CNET",
+      "lang": "en"
+    },
+    {
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "publishedRaw": "Thu, 10 Dec 2026 16:39:55 +0000",
+      "ts": 1796920795000,
+      "date": "2026-12-11",
+      "source": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
+      "link": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
+      "summary": "iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document...",
+      "publishedRaw": "2026-12-10T11:50:15-05:00",
+      "ts": 1796921415000,
+      "date": "2026-12-11",
+      "source": "The Verge",
+      "lang": "en"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / We...",
+      "language": "Python",
+      "stars": "21,449",
+      "starsToday": "845",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots fo..."
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA,...",
+      "language": "Rust",
+      "stars": "16,040",
+      "starsToday": "1750",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Rust 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Work...",
+      "language": "JavaScript",
+      "stars": "35,758",
+      "starsToday": "438",
+      "source": "GitHub Trending",
+      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、数据存储与检索。"
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "stars": "1,296",
+      "starsToday": "4",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": "270,061",
+      "starsToday": "376",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "you think you know what visual perception is and then you see the vision banana examples...",
+      "summary": "you think you know what visual perception is and then you see the vision banana examples here where you could honestly make a case for either directi...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2130672517320949942",
+      "publishedRaw": "2026-12-09T14:34:48.000Z",
+      "date": "2026-12-09",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "https://t.co/RgYHc21iyt kind of a cool ranking but we dont do as well as we should given...",
+      "summary": "https://t.co/RgYHc21iyt kind of a cool ranking but we dont do as well as we should given our focus on engineers https://t.co/HX5s9RYFym https://t.co/...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2130668728190894114",
+      "publishedRaw": "2026-12-09T14:19:45.000Z",
+      "date": "2026-12-09",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "There's been a big Apple podcasts algo update recently that reranks pods by listening pat...",
+      "summary": "There's been a big Apple podcasts algo update recently that reranks pods by listening patterns and completion rates - they recently took down their p...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2130639720166404205",
+      "publishedRaw": "2026-12-09T12:24:29.000Z",
+      "date": "2026-12-09",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "This is crazy https://t.co/J8YCkv746n",
+      "summary": "This is crazy https://t.co/J8YCkv746n",
+      "author": "",
+      "link": "https://x.com/joshwoodward/status/2130769342522638603",
+      "publishedRaw": "2026-12-09T20:59:33.000Z",
+      "date": "2026-12-10",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out,...",
+      "summary": "In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn't believe it worked. I wrote about that sandwic...",
+      "author": "",
+      "link": "https://x.com/bcherny/status/2130776914809979363",
+      "publishedRaw": "2026-12-09T21:29:39.000Z",
+      "date": "2026-12-10",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "How to Find",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=50840355",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-10T16:28:19Z",
+      "date": "2026-12-11",
+      "points": 1,
+      "comments": 0,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 65
+    },
+    {
+      "title": "你们公司有这样的人吗",
+      "summary": "事情是这样的： 济南分公司有个运营小伙喜欢折腾代码，挺受分公司领导的喜欢，就买了 claude 套餐，把我们技术部的一个小系统重构了，重构完拿着界面去给分公司领导看，分公司领导觉得挺好，claude 套餐随便他开，要是封了就再买，系统也在分公司推开使用，两个月后把我们的那个小系...",
+      "link": "https://www.v2ex.com/t/1263560",
+      "source": "V2EX · 职场话题",
+      "publishedRaw": "2026-12-10T03:17:16.000Z",
+      "date": "2026-12-10",
+      "points": 0,
+      "comments": 162,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "115 网盘， 18 年 VIP/800 元/无空间，值不值得上车，有没有跑路风险？",
+      "summary": "如题，115 生活 18 周年三重礼领了 75T 空间，开个这个无空间的会员怎么样？",
+      "link": "https://www.v2ex.com/t/1263499",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2026-12-10T01:36:16.000Z",
+      "date": "2026-12-10",
+      "points": 0,
+      "comments": 101,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "为啥我在 V2EX 逛了这么久, 没有人向我主动推荐 WD-40 ?",
+      "summary": "这两天手柄漂移，就在 B 站上面研究了下怎么修理，接触到了 WD-40 这款产品。 后来发现这个东西很好用，我就很奇怪，为什么 V2EX 上面这么多技术达人，没有人主动向我推荐这一款产品呢？ 如果早知道有这么个好东西的话，家里面的很多问题早都解决了. (注意, 这东西网上有假货)",
+      "link": "https://www.v2ex.com/t/1263521",
+      "source": "V2EX · 分享发现",
+      "publishedRaw": "2026-12-10T02:10:49.000Z",
+      "date": "2026-12-10",
+      "points": 0,
+      "comments": 101,
+      "demandType": "工具选型",
+      "opportunity": "做细分场景榜单、决策助手或模板库。",
+      "score": 85
+    },
+    {
+      "title": "真是离了大谱了，我司要求 Redis 挂了的情况下应用必须正常运行",
+      "summary": "理由是技术规范里明确说明 [Redis 只能作为缓存，不应作为唯一数据源] 最近有一个生产故障是因为 Redis 挂了导致的，举一反三要求各应用去分析 但是这种情况不应该去推动运维提高 Redis 可用性吗？反倒是倒逼应用开发侧实现 Redis 挂了要降级，但是服务不能挂 我就...",
+      "link": "https://www.v2ex.com/t/1263638",
+      "source": "V2EX · 程序员",
+      "publishedRaw": "2026-12-10T07:14:02.000Z",
+      "date": "2026-12-10",
+      "points": 0,
+      "comments": 99,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 85
+    }
+  ],
+  "sourceWarnings": [],
+  "markdown": "# 科技日报 · 2026-12-11\n\n生成时间：2026-12-11 01:27:12（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？](https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&utm_medium=article)\n\n- 来源：InfoQ 中文 · 2026-12-11\n\n### 2. [天王星和海王星的内部极端环境可能使它们的磁极发生剧烈漂移](https://www.cnbeta.com.tw/articles/science/1590272.htm)\n\n- 来源：cnBeta · 2026-12-11\n- 摘要：上世纪80年代，美国宇航局的\"旅行者2号\"探测器飞掠天王星和海王星时，发现这两颗行星的磁场都极不规则。天王星的磁轴相对其自转轴倾斜达59度，海王星则为47度。相比之下，地球的这一倾角仅为11度。\n\n### 3. [跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力](https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&utm_medium=article)\n\n- 来源：InfoQ 中文 · 2026-12-11\n\n### 4. [效仿雄鹰滑翔 DARPA让小型无人机续航翻倍](https://www.cnbeta.com.tw/articles/tech/1590270.htm)\n\n- 来源：cnBeta · 2026-12-11\n- 摘要：小型无人机长期面临一个两难困境：续航能力至关重要，但这类飞行器依赖电力驱动，电池容量严重制约了飞行时间。若想延长续航，就只能换装更重的电池，而这又要求更大的机体和更多的重量，最终陷入收益递减的困境。美国国防高级研究计划局（DARPA）给出的答案是：向鸟类学习。\n\n### 5. [Google updates its shopping protocol to let users buy directly from YouTube ads](https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/)\n\n- 来源：TechCrunch · 2026-12-11\n- 摘要：Users will be able to checkout from YouTube mobile and TV in the U.S. in a few steps.\n\n### 6. [FCC Chair Brendan Carr indicates more China tech bans are coming](https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans)\n\n- 来源：The Verge · 2026-12-11\n- 摘要：Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as r...\n\n### 7. [The 2027 Rivian R2 more than lives up to the hype](https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/)\n\n- 来源：Ars Technica · 2026-12-11\n- 摘要：The electric midsize SUV goes right to the head of the pack.\n\n### 8. [NYT Year in Games Reveals Your Streaks, Stats and Solving Habits](https://www.cnet.com/tech/gaming/nyt-games-year-in-review/)\n\n- 来源：CNET · 2026-12-11\n- 摘要：Find out your favorite Wordle starter words, your longest Spelling Bee word and more in the puzzle-solver’s equivalent of Spotify Wrapped.\n\n### 9. [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/)\n\n- 来源：TechCrunch · 2026-12-11\n- 摘要：The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.\n\n### 10. [Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time](https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps)\n\n- 来源：The Verge · 2026-12-11\n- 摘要：iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document....\n\n## GitHub 热点（5 个）\n\n### 1. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)\n\n- 元信息：Python · Stars 21,449 · Today +845 · GitHub Trending\n- 中文释义：Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots fo...\n- 原文简介：Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / We...\n\n### 2. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)\n\n- 元信息：Rust · Stars 16,040 · Today +1750 · GitHub Trending\n- 中文释义：Rust 项目，主要方向：AI / 大模型。\n- 原文简介：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA,...\n\n### 3. [mksglu/context-mode](https://github.com/mksglu/context-mode)\n\n- 元信息：JavaScript · Stars 35,758 · Today +438 · GitHub Trending\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、数据存储与检索。\n- 原文简介：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Work...\n\n### 4. [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)\n\n- 元信息：Python · Stars 1,296 · Today +4 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.\n\n### 5. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)\n\n- 元信息：Python · Stars 270,061 · Today +376 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：The agent that grows with you\n\n## AI Builders 动态（5 条）\n\n### 1. [you think you know what visual perception is and then you see the vision banana examples...](https://x.com/swyx/status/2130672517320949942)\n\n- 来源：follow-builders X · 2026-12-09\n- 摘要：you think you know what visual perception is and then you see the vision banana examples here where you could honestly make a case for either directi...\n\n### 2. [https://t.co/RgYHc21iyt kind of a cool ranking but we dont do as well as we should given...](https://x.com/swyx/status/2130668728190894114)\n\n- 来源：follow-builders X · 2026-12-09\n- 摘要：https://t.co/RgYHc21iyt kind of a cool ranking but we dont do as well as we should given our focus on engineers https://t.co/HX5s9RYFym https://t.co/...\n\n### 3. [There's been a big Apple podcasts algo update recently that reranks pods by listening pat...](https://x.com/swyx/status/2130639720166404205)\n\n- 来源：follow-builders X · 2026-12-09\n- 摘要：There's been a big Apple podcasts algo update recently that reranks pods by listening patterns and completion rates - they recently took down their p...\n\n### 4. [This is crazy https://t.co/J8YCkv746n](https://x.com/joshwoodward/status/2130769342522638603)\n\n- 来源：follow-builders X · 2026-12-10\n- 摘要：This is crazy https://t.co/J8YCkv746n\n\n### 5. [In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out,...](https://x.com/bcherny/status/2130776914809979363)\n\n- 来源：follow-builders X · 2026-12-10\n- 摘要：In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn't believe it worked. I wrote about that sandwic...\n\n## 今日需求雷达（5 条）\n\n### 1. [How to Find](https://news.ycombinator.com/item?id=50840355)\n\n- 需求强度：65/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-11\n\n### 2. [你们公司有这样的人吗](https://www.v2ex.com/t/1263560)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 职场话题 · 2026-12-10\n- 原文摘要：事情是这样的： 济南分公司有个运营小伙喜欢折腾代码，挺受分公司领导的喜欢，就买了 claude 套餐，把我们技术部的一个小系统重构了，重构完拿着界面去给分公司领导看，分公司领导觉得挺好，claude 套餐随便他开，要是封了就再买，系统也在分公司推开使用，两个月后把我们的那个小系...\n\n### 3. [115 网盘， 18 年 VIP/800 元/无空间，值不值得上车，有没有跑路风险？](https://www.v2ex.com/t/1263499)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 问与答 · 2026-12-10\n- 原文摘要：如题，115 生活 18 周年三重礼领了 75T 空间，开个这个无空间的会员怎么样？\n\n### 4. [为啥我在 V2EX 逛了这么久, 没有人向我主动推荐 WD-40 ?](https://www.v2ex.com/t/1263521)\n\n- 需求强度：85/100\n- 痛点类型：工具选型\n- 产品机会：做细分场景榜单、决策助手或模板库。\n- 来源：V2EX · 分享发现 · 2026-12-10\n- 原文摘要：这两天手柄漂移，就在 B 站上面研究了下怎么修理，接触到了 WD-40 这款产品。 后来发现这个东西很好用，我就很奇怪，为什么 V2EX 上面这么多技术达人，没有人主动向我推荐这一款产品呢？ 如果早知道有这么个好东西的话，家里面的很多问题早都解决了. (注意, 这东西网上有假货)\n\n### 5. [真是离了大谱了，我司要求 Redis 挂了的情况下应用必须正常运行](https://www.v2ex.com/t/1263638)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 程序员 · 2026-12-10\n- 原文摘要：理由是技术规范里明确说明 [Redis 只能作为缓存，不应作为唯一数据源] 最近有一个生产故障是因为 Redis 挂了导致的，举一反三要求各应用去分析 但是这种情况不应该去推动运维提高 Redis 可用性吗？反倒是倒逼应用开发侧实现 Redis 挂了要降级，但是服务不能挂 我就...\n\n## 过滤统计\n\n- 推广/优惠码条目：26 条\n- 摘要样板清洗：213 条\n",
+  "notification": {
+    "attempted": true,
+    "delivered": true
+  }
+}
