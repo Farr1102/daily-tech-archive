@@ -28,6 +28,9 @@ export default function HomePage() {
             <Image src="/archive-mark.svg" alt="" width={38} height={38} priority />
             <span>Daily Tech Archive</span>
           </Link>
+          <Link className="navLink" href="/search">
+            检索
+          </Link>
           <a className="navLink" href="/feed.xml">
             RSS 订阅
           </a>

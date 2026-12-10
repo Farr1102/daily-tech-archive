@@ -192,3 +192,13 @@ launchd 拉起的进程没有 `~/Desktop` 的访问授权：实测读桌面目�
 4. **与 VTY-25 的边界**：本卡解决「读完这一期往哪走」（相邻期导航），VTY-25 解决「知道关键词怎么跨期找」（检索 / 索引 / `/search`），不是同层需求；本卡不做检索、不建索引，也不改首页、sitemap、feed、归档 JSON。
 
 自查：`node scripts/tests/vty32-issue-nav.mjs`（纯离线读 daily-tech 文件名 + 构建产物 HTML，双向对照 + 134 期图遍历，`PASS 134/134` 退出 0）；负面测试：把某期产物 HTML 的「下一期」href 改错一天（不改归档文件），脚本必须退出 1，还原产物后退出 0。
+
+## 主题检索口径（VTY-25）
+
+`/search` 做跨期回查，构建期生成静态索引，运行时只做客户端子串过滤。
+
+1. **索引生成时机与字段**：`lib/search-index.ts` 在 `next build` 时读 `daily-tech/*.json`，按自然月生成 `/search/index-YYYY-MM.json` 分片与一份 `/search/index.json` 清单；生成失败即构建失败，不留空索引。条目字段固定 `date / kind / title / summary / source / link / anchor`，`kind` 只用归档全称 `news / githubHot / builderSignals / demandSignals`，`sourceWarnings` 不计入。`demandSignals` 套用 `lib/demand-noise.mjs` 的 `isNoisyDemand` 过滤，锚点按过滤后顺序编号，与日报页 `{kind}-{index}` 逐字一致；`link` 指向 `https://news.vortoy.com/report/{date}#{anchor}`。
+2. **分片规则与体积上限**：按自然月一片，`summary` 截断到 120 字。`githubHot` 只用 `description` 本体、不拼 `chineseMeaning` 前缀：DeepSeek 在 08-16/08-17/12-05/12-10 的 description 位置 80–102，拼前缀再截 120 会挤出，导致跨期命中集合漏 4 期；description-only + 120 字时命中集合与 `grep -ril deepseek daily-tech/*.json` 现算一致，且单片 gzip < 100 KB（按单片判，不按合计）。清单含月份、条目数、分片路径与内容哈希，`/search` 首屏不加载任何分片，输入满 2 字才从最新月倒序取。
+3. **迁移触发条件**：全部索引 gzip 合计超 2 MB，或 `/search` 从输入到出首屏结果的 p95 超 3 秒，由 PM 另开卡评估服务端检索；在此之前不上服务端、不上第三方搜索。
+4. **不做服务端检索与第三方搜索的理由**：归档已是静态 JSON，构建期一次生成即可覆盖全部回查；加数据库或 Algolia/Meilisearch 会引入运维、费用与数据同步成本，而当前规模（合计约 0.5 MB gzip）用客户端子串匹配足够。检索只做标题与摘要的大小写不敏感子串匹配、多词 AND，不做拼音、同义词、向量或语义检索；同形词靠展示来源与摘要由读者自行分辨。
+5. **输入边界与降级**：少于 2 字不发任何分片请求，给出提示；无命中显示空状态与回首页链接；无 JS 时输入框可见可输入，但保持在「最近 20 期」初始态、不发起检索、不空白。`robots.txt` 不 Disallow `/search`，首页导航有「检索」入口。`sitemap.xml` 不收录 `/search`，loc 数仍与归档期数同源，避免破坏零回归口径。

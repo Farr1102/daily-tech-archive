@@ -452,3 +452,78 @@ h1 {
     gap: 6px;
   }
 }
+
+/* VTY-25：主题检索页。复用现有 token，输入框与最近期入口不加新依赖。 */
+.searchHero .shell {
+  padding: 52px 0 44px;
+  max-width: 1120px;
+}
+
+.searchLabel {
+  display: block;
+  margin: 22px 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.searchInput {
+  width: 100%;
+  max-width: 640px;
+  box-sizing: border-box;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 16px;
+  font-family: inherit;
+  color: var(--ink);
+  background: var(--panel);
+}
+
+.searchInput:focus {
+  outline: 2px solid var(--teal);
+  outline-offset: 1px;
+}
+
+.searchHint {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 10px 0 0;
+}
+
+.searchHint a {
+  color: var(--blue);
+}
+
+.recentIssues {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.recentIssue {
+  display: inline-block;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  color: var(--blue);
+  background: var(--panel);
+}
+
+.recentIssue:hover {
+  border-color: var(--blue);
+}
+
+.searchEmpty {
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+  padding: 32px 20px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.searchEmpty a {
+  color: var(--blue);
+}
