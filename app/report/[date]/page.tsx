@@ -85,6 +85,14 @@ export default async function ReportPage({ params }: PageProps) {
   const report = getReport(date);
   if (!report) notFound();
 
+  // VTY-32：相邻期按归档序取（getReportDates 返回日期倒序），不按日历 ±1。
+  // 归档有 3 处缺口，日历推算会指向 404；首期无上一期、末期无下一期，不渲染空链接。
+  const reportDates = getReportDates();
+  const dateIndex = reportDates.indexOf(date);
+  const newer = dateIndex > 0 ? reportDates[dateIndex - 1] : undefined; // 更晚一期
+  const older =
+    dateIndex >= 0 && dateIndex < reportDates.length - 1 ? reportDates[dateIndex + 1] : undefined; // 更早一期
+
   // VTY-30：归档是原始记录，页面是阅读视图。builder/demand 两个可选字段来自归档 JSON；
   // demand 渲染前套共享 isNoisyDemand 过滤，锚点按过滤后顺序连续编号（与 VTY-25 索引同构）。
   const withSignals = report as typeof report & {
@@ -302,6 +310,12 @@ export default async function ReportPage({ params }: PageProps) {
           </div>
         </section>
       ) : null}
+
+      <nav className="issueNav" aria-label="期次导航">
+        {older ? <Link href={`/report/${older}`}>上一期 · {formatDate(older)}</Link> : null}
+        <Link href="/">全部日报</Link>
+        {newer ? <Link href={`/report/${newer}`}>下一期 · {formatDate(newer)}</Link> : null}
+      </nav>
     </main>
   );
 }

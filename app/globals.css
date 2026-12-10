@@ -392,6 +392,33 @@ h1 {
   font-size: 12px;
 }
 
+/* VTY-32：日报页底部的期次导航（上一期 / 全部日报 / 下一期）。 */
+.issueNav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 34px 0 0;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.issueNav a {
+  display: inline-block;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: var(--blue);
+  font-size: 14px;
+  background: var(--panel);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.issueNav a:hover {
+  border-color: var(--blue);
+}
+
 @media (max-width: 820px) {
   .heroGrid,
   .twoColumn,
