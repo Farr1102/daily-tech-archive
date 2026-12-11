@@ -1192,7 +1192,10 @@ function selectNews(input = {}, options = {}) {
   }
 
   // 门槛开启但受单源上限/去重影响仍选不满时，用未过滤列表补齐并告警。
+  // VTY-47：此处候选充足（summaryCandidateCount ≥ maxNews），说的是“选不满”，不是“候选不足”；
+  // 补齐池未按摘要门槛过滤，补入的条目未必无摘要，所以整句不提“无摘要”。
   if (gateOn && selected.length < maxNews) {
+    const selectedBeforeFill = selected.length;
     for (const item of dedupToday.concat(dedupFill)) {
       if (selected.length >= maxNews) break;
       if (pickedKeys.has(itemKey(item))) continue;
@@ -1201,7 +1204,14 @@ function selectNews(input = {}, options = {}) {
       pickedKeys.add(itemKey(item));
       perSourceCount.set(item.source, (perSourceCount.get(item.source) || 0) + 1);
     }
-    sourceWarnings.push(`带摘要候选不足（${summaryCandidateCount} 条），已用无摘要条目补齐`);
+    const filledCount = selected.length - selectedBeforeFill;
+    const prefix =
+      `带摘要候选受单源上限/去重限制未选满（候选 ${summaryCandidateCount} 条，选出 ${selectedBeforeFill} 条）`;
+    sourceWarnings.push(
+      filledCount > 0
+        ? `${prefix}，已补齐 ${filledCount} 条`
+        : `${prefix}，未补齐（补齐池无可用条目）`,
+    );
   }
 
   const usedSourceCounts = selected.reduce((acc, item) => {

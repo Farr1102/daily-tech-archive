@@ -1,11 +1,11 @@
 // VTY-32 AC-05 离线断言：日报页期次导航的图结构完整、无死链日期、首尾边界正确。
 //
 // 只读两处来源，全程不发起任何网络请求、不读源码字符串：
-//   1) daily-tech/ 的归档文件名集合（134 期）；
+//   1) daily-tech/ 的归档文件名集合（136 期）；
 //   2) .next/server/app/report/*.html 构建产物里 nav[aria-label="期次导航"] 的 <a href>。
 //
 // 用法：node scripts/tests/vty32-issue-nav.mjs
-//   全通过 -> 打印 PASS 134/134，退出码 0
+//   全通过 -> 打印 PASS 136/136，退出码 0
 //   任一期导航图错（含把某期「下一期」改错一天）-> 退出码 1
 //
 // 负面测试（S2，改构建产物 HTML、不改归档）：把某产物 HTML 里一个 href 的日期改错，
@@ -118,7 +118,7 @@ for (const date of products) {
   periodsChecked++;
 }
 
-// 图遍历 A：从最新期沿「上一期」连续走，恰好访问全部 134 个不重复日期，落在首期。
+// 图遍历 A：从最新期沿「上一期」连续走，恰好访问全部 136 个不重复日期，落在首期。
 const seen = new Set();
 let cursor = lastDate;
 let steps = 0;

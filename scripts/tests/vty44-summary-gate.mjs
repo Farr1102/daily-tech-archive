@@ -126,6 +126,77 @@ if (process.env.SUMMARY_MIN === '1000') {
   );
 }
 
+// VTY-47 AC-02(d)：1204 分支（候选充足但受单源上限/去重限制选不满）的文案三例。
+// 12 条带摘要候选只来自 2 个源 + maxPerSource=2，轮询只选出 4 条，其余被单源上限挡住，
+// 于是必然落到 1204 未过滤池补齐循环，N / M / K 由该循环前后的 selected.length 决定。
+function fixturePooled({ dedupToday = [], dedupFill = [] } = {}) {
+  const clusters = Array.from({ length: 12 }, (_, i) => makeCluster(i + 1, SOURCES[i % 2]));
+  return { clusters, dedupFill, dedupToday };
+}
+
+const blankSummary = '   ';
+
+// E：补齐池在 dedupToday，6 条纯空白摘要 → N=12、M=4、K=6，补齐后 10 条。
+const e = selectNews(
+  fixturePooled({
+    dedupToday: Array.from({ length: 6 }, (_, i) => makeItem(13 + i, 'S3', { summary: blankSummary })),
+  }),
+  baseOptions(),
+);
+assert.equal(e.stats.summaryCandidateCount, 12, 'E summaryCandidateCount 应为 12');
+assert.equal(e.selected.length, 10, 'E 补齐后应 10 条');
+const eWarning = e.sourceWarnings.find((warning) => warning.includes('未选满'));
+assert.equal(
+  eWarning,
+  '带摘要候选受单源上限/去重限制未选满（候选 12 条，选出 4 条），已补齐 6 条',
+  'E 应输出 M=4 / K=6 的 1204 文案',
+);
+assert.ok(!eWarning.includes('不足'), 'E 文案不得出现「不足」');
+assert.ok(!eWarning.includes('已用无摘要条目补齐'), 'E 文案不得出现「已用无摘要条目补齐」');
+
+// F：补齐池在 dedupFill（1 条带摘要 + 3 条纯空白）→ N=13、M=5、K=3，补齐后 8 条。
+// 那条带摘要的池条目在更早的 last-resort 路径已被选中，1204 分支实补 3 条。
+const f = selectNews(
+  fixturePooled({
+    dedupFill: [
+      makeItem(13, 'S3', { summary: summaryFor(13) }),
+      ...Array.from({ length: 3 }, (_, i) => makeItem(14 + i, 'S3', { summary: blankSummary })),
+    ],
+  }),
+  baseOptions(),
+);
+assert.equal(f.stats.summaryCandidateCount, 13, 'F summaryCandidateCount 应为 13');
+assert.equal(f.selected.length, 8, 'F 补齐后应 8 条');
+const fWarning = f.sourceWarnings.find((warning) => warning.includes('未选满'));
+assert.equal(
+  fWarning,
+  '带摘要候选受单源上限/去重限制未选满（候选 13 条，选出 5 条），已补齐 3 条',
+  'F 应输出 M=5 / K=3 的 1204 文案',
+);
+assert.ok(!fWarning.includes('不足'), 'F 文案不得出现「不足」');
+assert.ok(!fWarning.includes('已用无摘要条目补齐'), 'F 文案不得出现「已用无摘要条目补齐」');
+
+// G：两个补齐池皆空 → N=12、M=4、K=0，补齐 0 条就不得宣称补过。
+const g = selectNews(fixturePooled(), baseOptions());
+assert.equal(g.stats.summaryCandidateCount, 12, 'G summaryCandidateCount 应为 12');
+assert.equal(g.selected.length, 4, 'G 应只有 4 条');
+const gWarning = g.sourceWarnings.find((warning) => warning.includes('未选满'));
+assert.equal(
+  gWarning,
+  '带摘要候选受单源上限/去重限制未选满（候选 12 条，选出 4 条），未补齐（补齐池无可用条目）',
+  'G 应输出 K=0 的 1204 文案',
+);
+assert.ok(!gWarning.includes('已补齐'), 'G 文案不得出现「已补齐」');
+assert.ok(!gWarning.includes('已用无摘要条目补齐'), 'G 文案不得出现「已用无摘要条目补齐」');
+assert.ok(!gWarning.includes('不足'), 'G 文案不得出现「不足」');
+
+// 1096 分支（候选真不足，N < maxNews）文案逐字不变，VTY-44 的降级日判据依赖此串。
+const shortOfCandidates = selectNews(fixtureB(), baseOptions());
+assert.ok(
+  shortOfCandidates.sourceWarnings.includes('带摘要候选不足（8 条），已用无摘要条目补齐'),
+  'N < maxNews 时 1096 文案须逐字保持',
+);
+
 console.log('VTY-44 summary gate: PASS');
 console.log(`A summaryCandidateCount=${a.stats.summaryCandidateCount} relaxedPerSourceCap=${a.stats.relaxedPerSourceCap}`);
 console.log(`A source distribution=${JSON.stringify(distribution(a.selected))}`);
@@ -133,6 +204,9 @@ console.log(`B summaryCandidateCount=${b.stats.summaryCandidateCount} warnings=$
 console.log(`B source distribution=${JSON.stringify(distribution(b.selected))}`);
 console.log(`C summaryCandidateCount=${c.stats.summaryCandidateCount}`);
 console.log(`D summaryCandidateCount=${d.stats.summaryCandidateCount} warnings=${JSON.stringify(d.sourceWarnings)}`);
+console.log(`E N=${e.stats.summaryCandidateCount} selected=${e.selected.length} warnings=${JSON.stringify(e.sourceWarnings)}`);
+console.log(`F N=${f.stats.summaryCandidateCount} selected=${f.selected.length} warnings=${JSON.stringify(f.sourceWarnings)}`);
+console.log(`G N=${g.stats.summaryCandidateCount} selected=${g.selected.length} warnings=${JSON.stringify(g.sourceWarnings)}`);
 if (process.env.SUMMARY_MIN !== undefined) {
   console.log(`SUMMARY_MIN=${process.env.SUMMARY_MIN} env contract checked`);
 }

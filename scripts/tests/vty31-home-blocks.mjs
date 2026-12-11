@@ -2,14 +2,14 @@
 //
 // 不联网、不依赖页面渲染：直接读 daily-tech/*.json 归档，按与 getReportSummaries()
 // 同源的公式逐期计算 builderCount / demandCount，并对照首页构建产物里统计面板
-// 的五项数值，证明首页不是另写一份统计、demandCount 不是未过滤的 581。
+// 的五项数值，证明首页不是另写一份统计、demandCount 不是未过滤的 591。
 //
 // 用法：
-//   node scripts/tests/vty31-home-blocks.mjs                 # 正常：全通过退出 0，打印 PASS 134/134
+//   node scripts/tests/vty31-home-blocks.mjs                 # 正常：全通过退出 0，打印 PASS 136/136
 //   VTY31_NO_FILTER=1 node scripts/tests/vty31-home-blocks.mjs  # 负面测试：去掉 isNoisyDemand 过滤
-//                                                            # 必须退出 1 并报 581 ≠ 518
+//                                                            # 必须退出 1 并报 591 ≠ 528
 //
-// 负面开关把过滤关掉后 demand 合计回到原始 581，与首页面板的 518 不符，脚本判失败，
+// 负面开关把过滤关掉后 demand 合计回到原始 591，与首页面板的 528 不符，脚本判失败，
 // 用来证明断言不是空跑（还原过滤后退出 0）。
 
 import fs from 'node:fs';
@@ -23,13 +23,13 @@ const HOME_HTML = path.join(REPO, '.next', 'server', 'app', 'index.html');
 const NO_FILTER = process.env.VTY31_NO_FILTER === '1';
 
 const EXPECTED_TOTAL = {
-  builder: 600,
-  demandRaw: 581,
-  demandFiltered: 518,
-  periods: 134,
-  withKeys: 120,
-  news: 1340,
-  github: 670,
+  builder: 610,
+  demandRaw: 591,
+  demandFiltered: 528,
+  periods: 136,
+  withKeys: 122,
+  news: 1360,
+  github: 680,
 };
 
 let pass = 0;
@@ -94,7 +94,7 @@ check(totalGithub === EXPECTED_TOTAL.github, `github 合计 ${totalGithub} != ${
 check(totalDemandRaw === EXPECTED_TOTAL.demandRaw, `demand 原始合计 ${totalDemandRaw} != ${EXPECTED_TOTAL.demandRaw}`);
 check(zeroDemandPeriods.length === 0, `过滤后清零的期: ${zeroDemandPeriods.join(',') || '无'}`);
 
-// 核心判据：过滤后合计必须是 518；负面测试（关过滤）会在这里拿到 581 而失败。
+// 核心判据：过滤后合计必须是 528；负面测试（关过滤）会在这里拿到 591 而失败。
 const effectiveDemandTotal = NO_FILTER ? totalDemandRaw : totalDemandFiltered;
 check(
   effectiveDemandTotal === EXPECTED_TOTAL.demandFiltered,

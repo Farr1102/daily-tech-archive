@@ -162,25 +162,25 @@ launchd 拉起的进程没有 `~/Desktop` 的访问授权：实测读桌面目�
 
 1. **两区块字段口径**：builder 每条取 `title` / `summary` / `source` / `author` / `date` / `link`；demand 每条取 `title` / `summary` / `score` / `demandType` / `opportunity` / `source` / `date` / `link`。字段一律来自归档 JSON 现有键，不新增字段。
 2. **锚点命名规则**：每条渲染条目 `id="{kind}-{index}"`，kind 用归档全称 `news` / `githubHot` / `builderSignals` / `demandSignals`，index 从 1 起按过滤后顺序连续编号。这是检索索引（VTY-25）`link` 的 `#` 落点，两侧逐字同源。
-3. **五条噪音规则**（共享模块 `lib/demand-noise.mjs` 的 `isNoisyDemand`，命中任一即排除）：E1 标题 `/^\s*exercise\s*:/i`（49 条）、E2 `source+link+title` 含 `/skills-[a-z0-9-]+/i`（47 条，含于 E1）、E3 标题+摘要含 `Welcome to your Skills exercise`（49 条）、N1 标题 trim 恰为 `feature request`（8 条）、N2 机器人/CI 报告特征（6 条）。E 组∪N 组无交集，合计排除 **63** 条：`excluded=63 reasons={exercise:49, template:8, bot:6}`，demand 581→**518**，全站可见 3191→**3128**。规则只声明这 63 条不上站，不是通用质量模型。
+3. **五条噪音规则**（共享模块 `lib/demand-noise.mjs` 的 `isNoisyDemand`，命中任一即排除）：E1 标题 `/^\s*exercise\s*:/i`（49 条）、E2 `source+link+title` 含 `/skills-[a-z0-9-]+/i`（47 条，含于 E1）、E3 标题+摘要含 `Welcome to your Skills exercise`（49 条）、N1 标题 trim 恰为 `feature request`（8 条）、N2 机器人/CI 报告特征（6 条）。E 组∪N 组无交集，合计排除 **63** 条：`excluded=63 reasons={exercise:49, template:8, bot:6}`，demand 591→**528**，全站可见 3241→**3178**。规则只声明这 63 条不上站，不是通用质量模型。
 4. **保留 GitHub 旁路**：`|| item.source.includes('GitHub Issue')` 保留。那批「仅靠旁路入池」的条目里有 11 条是真需求或真实问题（如 `Serve a browser dashboard page at /`、`Import rewrites metadata.opf`、`Rebuild WASM wheel for PyMuPDF`、`Support custom OpenAI-compatible AI endpoints`、`[HELP] Forward Auth with Authentik`、WSL 时间同步、`Termux: TaskBridge`、`move boxy to a MINCERAFT tunnel`、失败模式重试策略、这个项目是什么技术栈、12-09 的 `Inventory: CHANGES entries 1.19–1.31`），删旁路会全部误杀。改为旁路保留、质量门槛前置：五条规则对 GitHub 与其它来源一视同仁。`isNoisyDemand` 只有一处实现，渲染页与生成脚本共用。
 5. **旧 14 期不补空块**：2026-07-23 至 2026-08-10 共 14 期归档没有 `builderSignals` / `demandSignals` 键，页面不渲染这两个区块、不出现空标题、不报错；`Array.isArray` 且过滤后非空才渲染。
-6. **与 VTY-25 索引的依赖**：检索索引须套同一 `isNoisyDemand`、kind 用全称、基线为过滤后的 **3128** 条（不是原始 3191），其 `link` 的 `#` 片段与本卡锚点逐字一致，否则 63 条被过滤的条目会点空锚点。
+6. **与 VTY-25 索引的依赖**：检索索引须套同一 `isNoisyDemand`、kind 用全称、基线为过滤后的 **3178** 条（不是原始 3241），其 `link` 的 `#` 片段与本卡锚点逐字一致，否则 63 条被过滤的条目会点空锚点。
 
-自查：`node scripts/tests/vty30-demand-noise.mjs`（对 134 期归档断言排除 63 / 剩余 518 / 每期 ≥1 / 11 条真需求不误杀）。
+自查：`node scripts/tests/vty30-demand-noise.mjs`（对 136 期归档断言排除 63 / 剩余 528 / 每期 ≥1 / 11 条真需求不误杀）。
 
 ## 首页四类入口与统计口径（VTY-31）
 
 首页 `/` 从「两块内容」改为首屏即可见四类（新闻 / GitHub 热点 / AI Builders / 需求雷达）的合计与直达入口，六项口径如下：
 
 1. **取数来源唯一**：四类合计与最新期计数全部来自 `getReportSummaries()`（`lib/reports.ts`），不是首页另写一份统计。`ReportSummary` 新增 `builderCount` / `demandCount` 两字段，由同一批归档派生；首页只做 `reduce` 求和与渲染。
-2. **需求雷达计数必须过滤**：`demandCount` 取 `demandSignals` 经共享 `isNoisyDemand` 过滤后的条数（全站 **518**），与 134 个日报页的可见条数同源；严禁用未过滤的 **581**，否则首页与日报页数字分叉。过滤函数只 import 不复制，`lib/demand-noise.mjs` 一行未改。
+2. **需求雷达计数必须过滤**：`demandCount` 取 `demandSignals` 经共享 `isNoisyDemand` 过滤后的条数（全站 **528**），与 136 个日报页的可见条数同源；严禁用未过滤的 **591**，否则首页与日报页数字分叉。过滤函数只 import 不复制，`lib/demand-noise.mjs` 一行未改。
 3. **旧 14 期渲染条件**：2026-07-23 至 2026-08-10 无 `builderSignals` / `demandSignals` 键，摘要里两字段按 0 计（面板显示 `0`，属真实数据、不算失败）。最新区四个锚点链接按「该期对应字段是非空数组且过滤后长度 > 0」才渲染，旧期因此不出现 AI Builders / 需求雷达链接，也不出现「0 条」字样。
 4. **锚点规则**：最新区四个链接 `href` 为 `/report/{date}#news-1`、`#githubHot-1`、`#builderSignals-1`、`#demandSignals-1`，与日报页 `{kind}-{n}` 条目级锚点逐字同源（VTY-30 提供，`#kind-1` 指该块第一条）。外层是区块 `<div>`，日期链接与四个锚点链接平级，**不把锚点嵌进日期 `<a>`**——`<a>` 套 `<a>` 非法，且 DOM 查询抓不到（解析器会把嵌套拆成并列），只能靠 SSR 源码标签栈扫描判。
-5. **134 行列表不加计数**：日期列表每行的作用是选日期，不是选内容；给 120 行各加两个计数会让首屏更密、旧 14 期出现 0 值噪音，收益低。四类合计放在 hero 统计面板、四类直达放在最新区，列表保持原样。
+5. **136 行列表不加计数**：日期列表每行的作用是选日期，不是选内容；给 122 行各加两个计数会让首屏更密、旧 14 期出现 0 值噪音，收益低。四类合计放在 hero 统计面板、四类直达放在最新区，列表保持原样。
 6. **与 VTY-25 的边界**：检索 / 索引 / 按主题筛选属 VTY-25，本卡不做；两卡都改 `app/page.tsx`，必须串行（本卡先、VTY-25 后），不得并行构建或部署。
 
-自查：`node scripts/tests/vty31-home-blocks.mjs`（134 期逐期断言 + 面板五项数值对照，`PASS 134/134` 退出 0）；负面测试 `VTY31_NO_FILTER=1 node scripts/tests/vty31-home-blocks.mjs` 关过滤后必须退出 1 并报 `581 ≠ 518`，证明断言非空跑。
+自查：`node scripts/tests/vty31-home-blocks.mjs`（136 期逐期断言 + 面板五项数值对照，`PASS 136/136` 退出 0）；负面测试 `VTY31_NO_FILTER=1 node scripts/tests/vty31-home-blocks.mjs` 关过滤后必须退出 1 并报 `591 ≠ 528`，证明断言非空跑。
 
 ## 日报页期次导航口径（VTY-32）
 
@@ -191,7 +191,7 @@ launchd 拉起的进程没有 `~/Desktop` 的访问授权：实测读桌面目�
 3. **用 `<nav>` 而非新增 `<h2>`**：加标题会改变页面大纲，也会让 AC 的「可见 `<h2>` 恰 4 个 / 旧期恰 2 个」判据失效，收益只是多一行字；用带 `aria-label="期次导航"` 的 `<nav>` 既不改标题结构，也保留可访问性。导航是普通 `<a>`，禁用 JS 仍可见可点。
 4. **与 VTY-25 的边界**：本卡解决「读完这一期往哪走」（相邻期导航），VTY-25 解决「知道关键词怎么跨期找」（检索 / 索引 / `/search`），不是同层需求；本卡不做检索、不建索引，也不改首页、sitemap、feed、归档 JSON。
 
-自查：`node scripts/tests/vty32-issue-nav.mjs`（纯离线读 daily-tech 文件名 + 构建产物 HTML，双向对照 + 134 期图遍历，`PASS 134/134` 退出 0）；负面测试：把某期产物 HTML 的「下一期」href 改错一天（不改归档文件），脚本必须退出 1，还原产物后退出 0。
+自查：`node scripts/tests/vty32-issue-nav.mjs`（纯离线读 daily-tech 文件名 + 构建产物 HTML，双向对照 + 136 期图遍历，`PASS 136/136` 退出 0）；负面测试：把某期产物 HTML 的「下一期」href 改错一天（不改归档文件），脚本必须退出 1，还原产物后退出 0。
 
 ## 主题检索口径（VTY-25）
 

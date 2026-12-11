@@ -39,6 +39,11 @@ const externalLinkProps = {
   rel: "noopener noreferrer",
 };
 
+// 摘要判空只按 trim 后是否有字符算：全空白的摘要等同于没有摘要，
+// 否则会渲染出一个空的 <p>，在页面上留下一条看不见的空行。
+const hasSummaryText = (value?: string | null): value is string =>
+  typeof value === "string" && value.trim().length > 0;
+
 type PageProps = {
   params: Promise<{ date: string }>;
 };
@@ -175,7 +180,7 @@ export default async function ReportPage({ params }: PageProps) {
                       item.title
                     )}
                   </h3>
-                  {item.summary ? (
+                  {hasSummaryText(item.summary) ? (
                     <p>{item.summary}</p>
                   ) : item.link ? (
                     <p>
@@ -268,7 +273,7 @@ export default async function ReportPage({ params }: PageProps) {
                       item.title
                     )}
                   </h3>
-                  <p>{item.summary || "暂无简介"}</p>
+                  <p>{hasSummaryText(item.summary) ? item.summary : "暂无简介"}</p>
                   <div className="metaLine">
                     <span>{[item.source, item.author].filter(Boolean).join(" · ") || "未知来源"}</span>
                     <span>{item.date || "日期未知"}</span>
@@ -304,7 +309,7 @@ export default async function ReportPage({ params }: PageProps) {
                       item.title
                     )}
                   </h3>
-                  {item.summary ? (
+                  {hasSummaryText(item.summary) ? (
                     <p>{item.summary}</p>
                   ) : item.link ? (
                     <p>

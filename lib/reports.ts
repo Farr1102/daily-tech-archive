@@ -202,7 +202,7 @@ export function getAllReports() {
 export function getReportSummaries(): ReportSummary[] {
   return getAllReports().map((report) => {
     // VTY-31：归档 JSON 里这两个字段是可选的旧期没有键，按无键记 0；
-    // demand 与日报页共用 isNoisyDemand 过滤，绝不返回未过滤的 581。
+    // demand 与日报页共用 isNoisyDemand 过滤，绝不返回未过滤的 591。
     const withSignals = report as typeof report & {
       builderSignals?: unknown[];
       demandSignals?: unknown[];
