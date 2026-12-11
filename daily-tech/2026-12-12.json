@@ -1,0 +1,834 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12 02:50:48",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "generatedBy": "github-actions-schedule",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 5,
+  "sourceCounts": {
+    "IT之家": 1,
+    "极客公园": 1,
+    "TechCrunch": 2,
+    "The Verge": 2,
+    "Ars Technica": 2,
+    "CNET": 1,
+    "Wired": 1
+  },
+  "sourcesUsed": 7,
+  "availableSources": 16,
+  "relaxedPerSourceCap": false,
+  "filterStats": {
+    "promo": {
+      "count": 27,
+      "bySource": {
+        "Wired": 27
+      },
+      "items": [
+        {
+          "source": "Wired",
+          "title": "Priceline Promo Codes & Coupons: 10% Off December 2026",
+          "link": "https://www.wired.com/story/priceline-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Hotels.com Coupon Codes: 50% Off for December 2026",
+          "link": "https://www.wired.com/story/hotels-com-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Lego Promo Code | 20% Off December 2026",
+          "link": "https://www.wired.com/story/lego-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Hydrow Discount Code: Save Up to $150 | December 2026",
+          "link": "https://www.wired.com/story/hydrow-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "HelloFresh Promo Codes: 55% Off for December 2026",
+          "link": "https://www.wired.com/story/hellofresh-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Birdfy Discount Codes: 15% Off Sitewide",
+          "link": "https://www.wired.com/story/birdfy-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "AirDoctor Coupon Codes: 40% Off | December 2026",
+          "link": "https://www.wired.com/story/airdoctor-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Acer Promo Codes: 40% Off",
+          "link": "https://www.wired.com/story/acer-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Logitech Promo Codes and Deals: Up to $100 Off",
+          "link": "https://www.wired.com/story/logitech-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "PlayStation Discount Code: 15% Off | December 2026",
+          "link": "https://www.wired.com/story/playstation-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "L.L.Bean Promo Codes and Coupons: 75% Off",
+          "link": "https://www.wired.com/story/ll-bean-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Western Digital Promo Code: 15% Off",
+          "link": "https://www.wired.com/story/western-digital-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Maytag Promo Codes: 15% Off Appliances",
+          "link": "https://www.wired.com/story/maytag-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Fanatics Promo Code: 10% Off",
+          "link": "https://www.wired.com/story/fanatics-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Womanizer Coupons: Save 15% in December 2026",
+          "link": "https://www.wired.com/story/womanizer-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "ExpressVPN Coupons: 80% Off",
+          "link": "https://www.wired.com/story/expressvpn-coupons/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Ring Promo Code: 50% Off",
+          "link": "https://www.wired.com/story/ring-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Sam's Club Promo Codes and Membership Deals for December 2026",
+          "link": "https://www.wired.com/story/sams-club-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Naturepedic Promo Codes: Get 20% Off Plus Free Pillows",
+          "link": "https://www.wired.com/story/naturepedic-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Ruggable Discount Code: 30% Off Rugs | December 2026",
+          "link": "https://www.wired.com/story/ruggable-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Lovehoney Coupon Offers: 70% Off",
+          "link": "https://www.wired.com/story/lovehoney-discount-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Factor Promo Code: 50% Off Off Meal Prep",
+          "link": "https://www.wired.com/story/factor-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Vivid Seats Promo Codes and Deals: Get 10% Off",
+          "link": "https://www.wired.com/story/vivid-seats-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "T-Mobile Promo Codes: 25% Off | December 2026",
+          "link": "https://www.wired.com/story/t-mobile-business-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "SelectBlinds Promo Codes & Coupons: 10% Off",
+          "link": "https://www.wired.com/story/select-blinds-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Barkbox Promo Codes and Discounts: Up to 50% Off",
+          "link": "https://www.wired.com/story/barkbox-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Visible Promo Codes and Coupons for December 2026",
+          "link": "https://www.wired.com/story/visible-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        }
+      ]
+    },
+    "boilerplate": {
+      "count": 60,
+      "bySource": {
+        "少数派": 10,
+        "InfoQ 中文": 20,
+        "GitHub Blog": 10,
+        "爱范儿": 20
+      },
+      "items": [
+        {
+          "source": "少数派",
+          "title": "本周看什么 | 最近值得一看的 11 部作品",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "AI 时代，孩子还需要培养阅读能力吗？",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：小米推出多款新品等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "15 分钟上限维持八年后，亚马逊云科技将 Lambda 超时时间翻倍至 30 分钟",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "容器普及了，虚拟机退场了吗？CNCF 调研：平均 53% 的生产应用仍跑在虚拟机上",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AlwaysPreTouch 可以删了吗？JDK 28 把 ZGC 内存准备搬到后台",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Claude 写了 800 行脚本完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "一个端点开放整段 CIDR：PrivateLink 是更方便了，还是风险更大了？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Update on the May 2026 GitHub security incident",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "GitHub availability report: November 2026",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Creative coding from algoraves to quantum computing",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "12 years of the GitHub Security Bug Bounty program",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Secure your repository in two minutes with gh secure",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Art of play in the age of AI",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "把六个座位换成六个气缸，宝马 M240i 才是「理想的家」",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "快 20 岁的 Kindle 越卖越贵，为什么买单的年轻人却越来越多？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三",
+      "link": "https://www.ithome.com/1/040/783.htm",
+      "summary": "IT之家 12 月 12 日消息，国际数据公司 IDC 于 12 月 10 日发布报告，2026 年第三季度全球服务器厂商收入达到 2,276 亿美元 （IT之家注：现汇率约合 1.52 万亿元人民币） ， 同比增长 97.3%，是该机构统计以来的最高单季数字 ，比第二季度的 1,663 亿美元 （现汇率约合 1.11 万亿元人民币） 又涨了 36.8%。...",
+      "publishedRaw": "Fri, 11 Dec 2026 16:12:10 GMT",
+      "ts": 1797005530000,
+      "date": "2026-12-12",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "爆款沉淀一年半后，小米眼镜想帮 AI 看清你",
+      "link": "http://www.geekpark.net/news/375290",
+      "summary": "去年 6 月，初代小米 AI 眼镜上市，成为了智能眼镜行业内的爆款。据小米后来公布的数据，原本按三个月准备的货，20 多天就卖完了。 按 IDC 今年 3 月发布的 2025 全年数据，在中国不带屏的音频和拍摄眼镜里，「小米依旧占据主要份额，华为、雷鸟、界环跟随其后」。 但这并不代表初代小米眼镜是一款完美产品，甚至小米自己也这么看待这款产品。彼时负责小米...",
+      "publishedRaw": "Sat, 12 Dec 2026 00:37:53 +0800",
+      "ts": 1797007073000,
+      "date": "2026-12-12",
+      "source": "极客公园",
+      "lang": "zh"
+    },
+    {
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "publishedRaw": "Fri, 11 Dec 2026 18:35:40 +0000",
+      "ts": 1797014140000,
+      "date": "2026-12-12",
+      "source": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "title": "This is Microsoft’s new Windows 11 wallpaper",
+      "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is s...",
+      "publishedRaw": "2026-12-11T13:10:38-05:00",
+      "ts": 1797012638000,
+      "date": "2026-12-12",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+      "publishedRaw": "Fri, 11 Dec 2026 18:41:06 +0000",
+      "ts": 1797014466000,
+      "date": "2026-12-12",
+      "source": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "title": "Google Now Lets You Buy Products Directly From YouTube Ads",
+      "link": "https://www.cnet.com/tech/services-and-software/google-ucp-buy-products-youtube-ads/",
+      "summary": "Shoppers can make a purchase instantly, before they have a second thought.",
+      "publishedRaw": "2026-12-11T17:07:52Z",
+      "ts": 1797008872000,
+      "date": "2026-12-12",
+      "source": "CNET",
+      "lang": "en"
+    },
+    {
+      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+      "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+      "publishedRaw": "Fri, 11 Dec 2026 17:45:13 +0000",
+      "ts": 1797011113000,
+      "date": "2026-12-12",
+      "source": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+      "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+      "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smar...",
+      "publishedRaw": "2026-12-11T13:09:24-05:00",
+      "ts": 1797012564000,
+      "date": "2026-12-12",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+      "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+      "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
+      "publishedRaw": "Fri, 11 Dec 2026 18:13:47 +0000",
+      "ts": 1797012827000,
+      "date": "2026-12-12",
+      "source": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "title": "What Counts As a Measles Death?",
+      "link": "https://www.wired.com/story/what-counts-as-a-measles-death/",
+      "summary": "After RFK Jr. claimed two measles deaths may have been “fabricated,” the CDC changed the way it counts them. Now state-level experts are pushing back.",
+      "publishedRaw": "Fri, 11 Dec 2026 17:23:37 +0000",
+      "ts": 1797009817000,
+      "date": "2026-12-12",
+      "source": "Wired",
+      "lang": "en"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Work...",
+      "language": "JavaScript",
+      "stars": "36,482",
+      "starsToday": "469",
+      "source": "GitHub Trending",
+      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、数据存储与检索。"
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": "84,889",
+      "starsToday": "453",
+      "source": "GitHub Trending",
+      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、安全与隐私。"
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号)...",
+      "language": "Python",
+      "stars": "22,892",
+      "starsToday": "1555",
+      "source": "GitHub Trending",
+      "chineseMeaning": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE..."
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and count...",
+      "language": "TypeScript",
+      "stars": "92,825",
+      "starsToday": "673",
+      "source": "GitHub Trending",
+      "chineseMeaning": "TypeScript 项目，主要方向：网页 / 前端体验、开发框架或工具库。"
+    },
+    {
+      "name": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "language": "Python",
+      "stars": "23,408",
+      "starsToday": "175",
+      "source": "GitHub Trending",
+      "chineseMeaning": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-write..."
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "@sanmikoyejo and @LesterMackey and @mark_riedl i'd be happy to put us at https://t.co/weP...",
+      "summary": "@sanmikoyejo and @LesterMackey and @mark_riedl i'd be happy to put us at https://t.co/wePnOvERaw forward to host neurips in sf",
+      "author": "",
+      "link": "https://x.com/swyx/status/2131084461878235156",
+      "publishedRaw": "2026-12-10T17:51:44.000Z",
+      "date": "2026-12-11",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "ok who do i gotta ask to host NeurIPS 2027 satellite in SF? we host good conferences http...",
+      "summary": "ok who do i gotta ask to host NeurIPS 2027 satellite in SF? we host good conferences https://t.co/t94UzxRJmP",
+      "author": "",
+      "link": "https://x.com/swyx/status/2131082118365319305",
+      "publishedRaw": "2026-12-10T17:42:25.000Z",
+      "date": "2026-12-11",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "@pangram https://t.co/YhkkFbIv6J",
+      "summary": "@pangram https://t.co/YhkkFbIv6J",
+      "author": "",
+      "link": "https://x.com/swyx/status/2131065225428529346",
+      "publishedRaw": "2026-12-10T16:35:17.000Z",
+      "date": "2026-12-11",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "https://t.co/adTKC3n5km",
+      "summary": "https://t.co/adTKC3n5km",
+      "author": "",
+      "link": "https://x.com/joshwoodward/status/2131074440427688400",
+      "publishedRaw": "2026-12-10T17:11:54.000Z",
+      "date": "2026-12-11",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge,...",
+      "summary": "Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch...",
+      "author": "",
+      "link": "https://x.com/joshwoodward/status/2131074439009947711",
+      "publishedRaw": "2026-12-10T17:11:54.000Z",
+      "date": "2026-12-11",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "求助，老公被裁后在家炒股一年",
+      "summary": "老公被裁后在家炒股一年了，劝也劝不动，自己又老想这事 背景 30 岁，北漂程序员。之前我俩都上班，他在 🐻 厂做后端，base 还可以。去年赶上公司大规模毕业，他那个部门整个被砍了，到现在刚好一年没上班。 今年年初有了娃。我本来想着，先 gap 半年也行。我坐月子的时候他能搭...",
+      "link": "https://www.v2ex.com/t/1263917",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-11T07:13:36.000Z",
+      "date": "2026-12-11",
+      "points": 0,
+      "comments": 206,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "请教一下海归入职地方国企的问题",
+      "summary": "请教这里的网友们一个回国工作的问题： 我的基本情况： 毕业后一直在澳洲工作，现在做 IT 金融相关的 senior 职位，走技术线，工作年入有个 27+W 澳元，比不了国内的人工智能年入百万，不过在澳洲也还可以，就是税相当肉疼。 实际工作量非常轻松，平均每周的专注工作时间可能也...",
+      "link": "https://www.v2ex.com/t/1263834",
+      "source": "V2EX · 职场话题",
+      "publishedRaw": "2026-12-11T03:01:33.000Z",
+      "date": "2026-12-11",
+      "points": 0,
+      "comments": 100,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "求助, 发现家里人在赌博该怎么办",
+      "summary": "我一直知道他们在玩六合彩, 但据我所知一直金额不大; 昨晚和我妈视频她偷偷告诉我, 今年我爸已经输了小几万了, 并且表示自己也输了快两万, 我才意识到这可能需要重视一下; 我不理解的是, 年初的时候, 因为庄家被抓了, 我爸已经被帽子警告过一次了(手机都被收缴, 人也差点进去了...",
+      "link": "https://www.v2ex.com/t/1263817",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2026-12-11T02:43:09.000Z",
+      "date": "2026-12-11",
+      "points": 0,
+      "comments": 96,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "Orca 很好，但它太重了，我做了轻量开源的原生 App「Cove」，无 WebView 套壳，支持原生 iOS 和 Android",
+      "summary": "Orca 用 Git Worktree 隔离多个 AI Coding Agent 的思路很好，但它是 Electron 全家桶（内置 Monaco 编辑器、Chromium 浏览器、xterm.js 终端等），长期挂在后台内存和发热都比较吃力。我平时写代码还是习惯用自己的编辑器...",
+      "link": "https://www.v2ex.com/t/1263766",
+      "source": "V2EX · 分享创造",
+      "publishedRaw": "2026-12-11T00:22:07.000Z",
+      "date": "2026-12-11",
+      "points": 0,
+      "comments": 90,
+      "demandType": "自动化需求",
+      "opportunity": "把重复流程封装成工作流、浏览器插件或轻量 SaaS。",
+      "score": 85
+    },
+    {
+      "title": "做一个 18 禁网站的核心挑战是什么？",
+      "summary": "本人想做一个 18 禁网站 （人在境外） 所以核心挑战是什么？ 前不久有个老哥做了一个 jav.hk ，然后很快就关了 是流量太大，成本太高？ 还是变现困难？ 还是他人在境内，所以不敢太高调？ 还是容易受到 ddos？ 大家能给点 insight 吗？谢谢",
+      "link": "https://www.v2ex.com/t/1263861",
+      "source": "V2EX · 程序员",
+      "publishedRaw": "2026-12-11T04:32:42.000Z",
+      "date": "2026-12-11",
+      "points": 0,
+      "comments": 90,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 85
+    }
+  ],
+  "sourceWarnings": [
+    "cnBeta -> timeout after 15000ms"
+  ],
+  "markdown": "# 科技日报 · 2026-12-12\n\n生成时间：2026-12-12 02:50:48（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三](https://www.ithome.com/1/040/783.htm)\n\n- 来源：IT之家 · 2026-12-12\n- 摘要：IT之家 12 月 12 日消息，国际数据公司 IDC 于 12 月 10 日发布报告，2026 年第三季度全球服务器厂商收入达到 2,276 亿美元 （IT之家注：现汇率约合 1.52 万亿元人民币） ， 同比增长 97.3%，是该机构统计以来的最高单季数字 ，比第二季度的 1,663 亿美元 （现汇率约合 1.11 万亿元人民币） 又涨了 36.8%。...\n\n### 2. [爆款沉淀一年半后，小米眼镜想帮 AI 看清你](http://www.geekpark.net/news/375290)\n\n- 来源：极客公园 · 2026-12-12\n- 摘要：去年 6 月，初代小米 AI 眼镜上市，成为了智能眼镜行业内的爆款。据小米后来公布的数据，原本按三个月准备的货，20 多天就卖完了。 按 IDC 今年 3 月发布的 2025 全年数据，在中国不带屏的音频和拍摄眼镜里，「小米依旧占据主要份额，华为、雷鸟、界环跟随其后」。 但这并不代表初代小米眼镜是一款完美产品，甚至小米自己也这么看待这款产品。彼时负责小米....\n\n### 3. [Anthropic co-founder Tom Brown is giving kids a piece of the AI boom](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/)\n\n- 来源：TechCrunch · 2026-12-12\n- 摘要：Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.\n\n### 4. [This is Microsoft’s new Windows 11 wallpaper](https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper)\n\n- 来源：The Verge · 2026-12-12\n- 摘要：Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is s...\n\n### 5. [myQ revises terms of service after seeking “irrevocable” rights to users’ footage](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/)\n\n- 来源：Ars Technica · 2026-12-12\n- 摘要：Previous terms forced users to allow their footage to be used for AI training.\n\n### 6. [Google Now Lets You Buy Products Directly From YouTube Ads](https://www.cnet.com/tech/services-and-software/google-ucp-buy-products-youtube-ads/)\n\n- 来源：CNET · 2026-12-12\n- 摘要：Shoppers can make a purchase instantly, before they have a second thought.\n\n### 7. [Threads gets its own version of Instagram’s ‘Close Friends’](https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/)\n\n- 来源：TechCrunch · 2026-12-12\n- 摘要：Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.\n\n### 8. [Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue](https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google)\n\n- 来源：The Verge · 2026-12-12\n- 摘要：Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smar...\n\n### 9. [Why I didn’t miss CarPlay while driving the Rivian R2](https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/)\n\n- 来源：Ars Technica · 2026-12-12\n- 摘要：Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.\n\n### 10. [What Counts As a Measles Death?](https://www.wired.com/story/what-counts-as-a-measles-death/)\n\n- 来源：Wired · 2026-12-12\n- 摘要：After RFK Jr. claimed two measles deaths may have been “fabricated,” the CDC changed the way it counts them. Now state-level experts are pushing back.\n\n## GitHub 热点（5 个）\n\n### 1. [mksglu/context-mode](https://github.com/mksglu/context-mode)\n\n- 元信息：JavaScript · Stars 36,482 · Today +469 · GitHub Trending\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、数据存储与检索。\n- 原文简介：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Work...\n\n### 2. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)\n\n- 元信息：JavaScript · Stars 84,889 · Today +453 · GitHub Trending\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、安全与隐私。\n- 原文简介：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\n\n### 3. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)\n\n- 元信息：Python · Stars 22,892 · Today +1555 · GitHub Trending\n- 中文释义：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE...\n- 原文简介：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号)...\n\n### 4. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)\n\n- 元信息：TypeScript · Stars 92,825 · Today +673 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：网页 / 前端体验、开发框架或工具库。\n- 原文简介：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and count...\n\n### 5. [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)\n\n- 元信息：Python · Stars 23,408 · Today +175 · GitHub Trending\n- 中文释义：数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-write...\n- 原文简介：数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents\n\n## AI Builders 动态（5 条）\n\n### 1. [@sanmikoyejo and @LesterMackey and @mark_riedl i'd be happy to put us at https://t.co/weP...](https://x.com/swyx/status/2131084461878235156)\n\n- 来源：follow-builders X · 2026-12-11\n- 摘要：@sanmikoyejo and @LesterMackey and @mark_riedl i'd be happy to put us at https://t.co/wePnOvERaw forward to host neurips in sf\n\n### 2. [ok who do i gotta ask to host NeurIPS 2027 satellite in SF? we host good conferences http...](https://x.com/swyx/status/2131082118365319305)\n\n- 来源：follow-builders X · 2026-12-11\n- 摘要：ok who do i gotta ask to host NeurIPS 2027 satellite in SF? we host good conferences https://t.co/t94UzxRJmP\n\n### 3. [@pangram https://t.co/YhkkFbIv6J](https://x.com/swyx/status/2131065225428529346)\n\n- 来源：follow-builders X · 2026-12-11\n- 摘要：@pangram https://t.co/YhkkFbIv6J\n\n### 4. [https://t.co/adTKC3n5km](https://x.com/joshwoodward/status/2131074440427688400)\n\n- 来源：follow-builders X · 2026-12-11\n- 摘要：https://t.co/adTKC3n5km\n\n### 5. [Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge,...](https://x.com/joshwoodward/status/2131074439009947711)\n\n- 来源：follow-builders X · 2026-12-11\n- 摘要：Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch...\n\n## 今日需求雷达（5 条）\n\n### 1. [求助，老公被裁后在家炒股一年](https://www.v2ex.com/t/1263917)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 生活 · 2026-12-11\n- 原文摘要：老公被裁后在家炒股一年了，劝也劝不动，自己又老想这事 背景 30 岁，北漂程序员。之前我俩都上班，他在 🐻 厂做后端，base 还可以。去年赶上公司大规模毕业，他那个部门整个被砍了，到现在刚好一年没上班。 今年年初有了娃。我本来想着，先 gap 半年也行。我坐月子的时候他能搭...\n\n### 2. [请教一下海归入职地方国企的问题](https://www.v2ex.com/t/1263834)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 职场话题 · 2026-12-11\n- 原文摘要：请教这里的网友们一个回国工作的问题： 我的基本情况： 毕业后一直在澳洲工作，现在做 IT 金融相关的 senior 职位，走技术线，工作年入有个 27+W 澳元，比不了国内的人工智能年入百万，不过在澳洲也还可以，就是税相当肉疼。 实际工作量非常轻松，平均每周的专注工作时间可能也...\n\n### 3. [求助, 发现家里人在赌博该怎么办](https://www.v2ex.com/t/1263817)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 问与答 · 2026-12-11\n- 原文摘要：我一直知道他们在玩六合彩, 但据我所知一直金额不大; 昨晚和我妈视频她偷偷告诉我, 今年我爸已经输了小几万了, 并且表示自己也输了快两万, 我才意识到这可能需要重视一下; 我不理解的是, 年初的时候, 因为庄家被抓了, 我爸已经被帽子警告过一次了(手机都被收缴, 人也差点进去了...\n\n### 4. [Orca 很好，但它太重了，我做了轻量开源的原生 App「Cove」，无 WebView 套壳，支持原生 iOS 和 Android](https://www.v2ex.com/t/1263766)\n\n- 需求强度：85/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：V2EX · 分享创造 · 2026-12-11\n- 原文摘要：Orca 用 Git Worktree 隔离多个 AI Coding Agent 的思路很好，但它是 Electron 全家桶（内置 Monaco 编辑器、Chromium 浏览器、xterm.js 终端等），长期挂在后台内存和发热都比较吃力。我平时写代码还是习惯用自己的编辑器...\n\n### 5. [做一个 18 禁网站的核心挑战是什么？](https://www.v2ex.com/t/1263861)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 程序员 · 2026-12-11\n- 原文摘要：本人想做一个 18 禁网站 （人在境外） 所以核心挑战是什么？ 前不久有个老哥做了一个 jav.hk ，然后很快就关了 是流量太大，成本太高？ 还是变现困难？ 还是他人在境内，所以不敢太高调？ 还是容易受到 ddos？ 大家能给点 insight 吗？谢谢\n\n## 过滤统计\n\n- 推广/优惠码条目：27 条\n- 摘要样板清洗：60 条\n\n## 数据源提示\n\n- cnBeta -> timeout after 15000ms\n",
+  "notification": {
+    "attempted": true,
+    "delivered": true
+  }
+}
