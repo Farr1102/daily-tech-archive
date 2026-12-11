@@ -1,0 +1,138 @@
+import assert from 'node:assert/strict';
+import { cleanSummary, loadFilters, selectNews, summaryMinFromEnv } from '../generate-daily-tech.mjs';
+
+// VTY-44：固定 fixture 离线跑选品门槛，不联网、不写归档。
+const SUMMARY_MIN = 20;
+const SOURCES = ['S1', 'S2', 'S3', 'S4', 'S5', 'S6'];
+
+function summaryFor(i) {
+  return `这是第 ${i} 条候选的可用摘要，长度足够二十个字符以上。`;
+}
+
+function makeItem(i, source, { summary = summaryFor(i), lang = 'zh' } = {}) {
+  return {
+    title: `测试标题 ${i}`,
+    link: `https://example.com/item/${i}`,
+    source,
+    date: '2026-12-10',
+    lang,
+    summary,
+    ts: 1,
+  };
+}
+
+function makeCluster(i, source, options = {}) {
+  return { main: makeItem(i, source, options), related: [] };
+}
+
+function baseOptions(overrides = {}) {
+  return {
+    maxNews: 10,
+    maxPerSource: 2,
+    zhQuota: 6,
+    enQuota: 4,
+    summaryMin: SUMMARY_MIN,
+    availableSources: SOURCES.length,
+    ...overrides,
+  };
+}
+
+function fixtureA() {
+  const clusters = Array.from({ length: 12 }, (_, i) => makeCluster(i + 1, SOURCES[i % SOURCES.length]));
+  return { clusters, dedupFill: [], dedupToday: [] };
+}
+
+function fixtureB() {
+  const clusters = Array.from({ length: 12 }, (_, i) => {
+    const empty = i >= 8;
+    return makeCluster(i + 1, SOURCES[i % SOURCES.length], { summary: empty ? '' : summaryFor(i + 1) });
+  });
+  return { clusters, dedupFill: [], dedupToday: [] };
+}
+
+function distribution(items) {
+  return items.reduce((acc, item) => {
+    acc[item.source] = (acc[item.source] || 0) + 1;
+    return acc;
+  }, {});
+}
+
+// A 足量：12 个带摘要候选，选 10 条且不告警。
+const a = selectNews(fixtureA(), baseOptions());
+assert.equal(a.selected.length, 10, 'A 应选 10 条');
+assert.ok(a.selected.every((item) => (item.summary || '').trim().length >= SUMMARY_MIN), 'A 选中项摘要均非空');
+assert.equal(a.stats.summaryCandidateCount, 12, 'A summaryCandidateCount 应为 12');
+assert.equal(a.stats.relaxedPerSourceCap, false, 'A 不应放宽单源上限');
+assert.ok(!a.sourceWarnings.some((warning) => warning.includes('带摘要候选不足')), 'A 不应出现候选不足告警');
+
+// B 不足：8 个带摘要 + 4 个空，仍选 10 条并告警。
+const b = selectNews(fixtureB(), baseOptions());
+assert.equal(b.selected.length, 10, 'B 应选 10 条');
+assert.equal(b.stats.summaryCandidateCount, 8, 'B summaryCandidateCount 应为 8');
+assert.ok(
+  b.sourceWarnings.some((warning) => warning.includes('带摘要候选不足（8 条）')),
+  'B 应出现「带摘要候选不足（8 条）」告警',
+);
+
+// C 只看主条：main 无摘要、related 有摘要，不计入候选。
+const c = selectNews(
+  {
+    clusters: [{
+      main: makeItem(1, 'S1', { summary: '' }),
+      related: [{ ...makeItem(2, 'S2'), summary: summaryFor(2) }],
+    }],
+    dedupFill: [],
+    dedupToday: [],
+  },
+  baseOptions(),
+);
+assert.equal(c.stats.summaryCandidateCount, 0, 'C related 摘要不应计入主条候选');
+assert.equal(c.selected.length, 1, 'C 仍应选出该簇');
+
+// D 关闭：summaryMin=0 时与 B 同一输入，不告警、按原逻辑选满。
+const d = selectNews(fixtureB(), baseOptions({ summaryMin: 0 }));
+assert.equal(d.selected.length, 10, 'D 应选 10 条');
+assert.equal(d.stats.summaryCandidateCount, 12, 'D summaryMin=0 时按 0 字符门槛计数');
+assert.ok(!d.sourceWarnings.some((warning) => warning.includes('带摘要候选不足')), 'D 不应告警');
+
+// VTY-7 的 promo/样板清洗由这条断言覆盖：InfoQ 的「点击查看原文」应清洗为空。
+const filters = await loadFilters();
+const cleaned = cleanSummary(
+  "<div align='right'><a href='https://www.infoq.cn/article/example'>点击查看原文></a></div>",
+  filters,
+);
+assert.equal(cleaned.value, '', 'cleanSummary 应把「点击查看原文」清洗为空');
+
+// SUMMARY_MIN 读取契约：默认 20、0 生效、非法值报错。
+assert.equal(summaryMinFromEnv({}), 20, '未设置 SUMMARY_MIN 时应为 20');
+assert.equal(summaryMinFromEnv({ SUMMARY_MIN: '' }), 20, '空字符串应按默认 20');
+assert.equal(summaryMinFromEnv({ SUMMARY_MIN: '0' }), 0, 'SUMMARY_MIN=0 必须生效');
+assert.equal(summaryMinFromEnv({ SUMMARY_MIN: '1000' }), 1000, 'SUMMARY_MIN=1000 应生效');
+assert.throws(() => summaryMinFromEnv({ SUMMARY_MIN: '-1' }), /SUMMARY_MIN 非法/, '负数应报错');
+assert.throws(() => summaryMinFromEnv({ SUMMARY_MIN: 'abc' }), /SUMMARY_MIN 非法/, '非数字应报错');
+
+// 环境变量驱动的两次运行（AC-05）：0 不告警，1000 走不足分支并告警。
+if (process.env.SUMMARY_MIN === '0') {
+  const envRun = selectNews(fixtureB(), baseOptions({ summaryMin: summaryMinFromEnv(process.env) }));
+  assert.equal(envRun.selected.length, 10, 'SUMMARY_MIN=0 应选满 10 条');
+  assert.ok(!envRun.sourceWarnings.some((warning) => warning.includes('带摘要候选不足')), 'SUMMARY_MIN=0 不应告警');
+}
+if (process.env.SUMMARY_MIN === '1000') {
+  const envRun = selectNews(fixtureB(), baseOptions({ summaryMin: summaryMinFromEnv(process.env) }));
+  assert.equal(envRun.selected.length, 10, 'SUMMARY_MIN=1000 仍应选满 10 条');
+  assert.ok(
+    envRun.sourceWarnings.some((warning) => warning.includes('带摘要候选不足')),
+    'SUMMARY_MIN=1000 应走不足分支并告警',
+  );
+}
+
+console.log('VTY-44 summary gate: PASS');
+console.log(`A summaryCandidateCount=${a.stats.summaryCandidateCount} relaxedPerSourceCap=${a.stats.relaxedPerSourceCap}`);
+console.log(`A source distribution=${JSON.stringify(distribution(a.selected))}`);
+console.log(`B summaryCandidateCount=${b.stats.summaryCandidateCount} warnings=${JSON.stringify(b.sourceWarnings)}`);
+console.log(`B source distribution=${JSON.stringify(distribution(b.selected))}`);
+console.log(`C summaryCandidateCount=${c.stats.summaryCandidateCount}`);
+console.log(`D summaryCandidateCount=${d.stats.summaryCandidateCount} warnings=${JSON.stringify(d.sourceWarnings)}`);
+if (process.env.SUMMARY_MIN !== undefined) {
+  console.log(`SUMMARY_MIN=${process.env.SUMMARY_MIN} env contract checked`);
+}

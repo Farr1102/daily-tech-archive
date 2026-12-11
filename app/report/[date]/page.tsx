@@ -175,7 +175,15 @@ export default async function ReportPage({ params }: PageProps) {
                       item.title
                     )}
                   </h3>
-                  <p>{item.summary || "暂无摘要"}</p>
+                  {item.summary ? (
+                    <p>{item.summary}</p>
+                  ) : item.link ? (
+                    <p>
+                      <a href={item.link} {...externalLinkProps}>
+                        阅读原文
+                      </a>
+                    </p>
+                  ) : null}
                   <div className="metaLine">
                     <span>{item.source || "未知来源"}</span>
                     <span>{item.date || "日期未知"}</span>
@@ -296,7 +304,15 @@ export default async function ReportPage({ params }: PageProps) {
                       item.title
                     )}
                   </h3>
-                  <p>{item.summary || "暂无摘要"}</p>
+                  {item.summary ? (
+                    <p>{item.summary}</p>
+                  ) : item.link ? (
+                    <p>
+                      <a href={item.link} {...externalLinkProps}>
+                        阅读原文
+                      </a>
+                    </p>
+                  ) : null}
                   <div className="metaLine">
                     <span>需求强度 {typeof item.score === "number" ? item.score : 0}/100</span>
                     {item.demandType ? <span>{item.demandType}</span> : null}

@@ -19,7 +19,9 @@ const warnings = [];
 const selectionStats = {
   availableSources: 0,
   relaxedPerSourceCap: false,
+  summaryCandidateCount: 0,
 };
+const SUMMARY_MIN_DEFAULT = 20;
 
 // 过滤与实体规则从 config/news-filters.json 读取；默认值为空，配置缺失时不会静默套用旧规则。
 const FILTERS_CONFIG_PATH = process.env.NEWS_FILTERS_CONFIG || path.join(process.cwd(), 'config', 'news-filters.json');
@@ -39,6 +41,14 @@ const filterStats = {
 function numberEnv(name, fallback) {
   const value = Number(process.env[name]);
   return Number.isFinite(value) && value > 0 ? value : fallback;
+}
+
+// VTY-44：SUMMARY_MIN 必须让 0 生效，不能复用 numberEnv（它对 <= 0 回退默认值）。
+function summaryMinFromEnv(env = process.env) {
+  const raw = env.SUMMARY_MIN;
+  const value = raw === undefined || raw === '' ? SUMMARY_MIN_DEFAULT : Number(raw);
+  if (!Number.isFinite(value) || value < 0) throw new Error(`SUMMARY_MIN 非法: ${raw}`);
+  return value;
 }
 
 function shanghaiDateParts(date = new Date()) {
@@ -1062,6 +1072,162 @@ function itemKey(item) {
   return (item.link || '').toLowerCase() || normalizeTitle(item.title);
 }
 
+// VTY-44：选品逻辑抽成纯函数，不联网、不读环境、不写归档，便于固定 fixture 离线复跑。
+// 门槛只判 cluster.main.summary；related 的摘要不参与。
+function selectNews(input = {}, options = {}) {
+  const clusters = input.clusters || [];
+  const dedupFill = input.dedupFill || [];
+  const dedupToday = input.dedupToday || [];
+  const maxNews = options.maxNews ?? 10;
+  const maxPerSource = options.maxPerSource ?? 2;
+  const zhQuota = options.zhQuota ?? 6;
+  const enQuota = options.enQuota ?? Math.max(0, maxNews - zhQuota);
+  const summaryMin = options.summaryMin ?? SUMMARY_MIN_DEFAULT;
+  const availableSources = options.availableSources ?? 0;
+
+  const hasSummary = (item) => ((item && item.summary) || '').trim().length >= summaryMin;
+  const summaryCandidateCount =
+    clusters.filter((cluster) => hasSummary(cluster.main)).length
+    + dedupFill.filter((item) => hasSummary(item)).length;
+  const gateOn = summaryMin > 0 && summaryCandidateCount >= maxNews;
+
+  const sourceWarnings = [];
+  if (summaryMin > 0 && !gateOn) {
+    sourceWarnings.push(`带摘要候选不足（${summaryCandidateCount} 条），已用无摘要条目补齐`);
+  }
+
+  // 门槛开启后，轮询、补位、旧条目补位、放宽单源上限四处都只用同一份「带摘要」集合。
+  const clusterList = gateOn ? clusters.filter((cluster) => hasSummary(cluster.main)) : clusters;
+  const fillList = gateOn ? dedupFill.filter((item) => hasSummary(item)) : dedupFill;
+  const todayList = gateOn ? dedupToday.filter((item) => hasSummary(item)) : dedupToday;
+
+  const selected = [];
+  const perSourceCount = new Map();
+  let zhCount = 0;
+  let enCount = 0;
+  let relaxedPerSourceCap = false;
+
+  const groupBySource = (list) => {
+    const map = new Map();
+    for (const cluster of list) {
+      const source = cluster.main.source;
+      if (!map.has(source)) map.set(source, []);
+      map.get(source).push(cluster);
+    }
+    // 同一来源优先取带「相关报道」的簇，让跨源同事件在当期就能展示。
+    for (const clustersOfSource of map.values()) {
+      clustersOfSource.sort((a, b) => b.related.length - a.related.length);
+    }
+    return map;
+  };
+
+  const rotatePick = (sourceGroups, quota, lang) => {
+    const sources = [...sourceGroups.keys()];
+    const nextIndex = new Map(sources.map((source) => [source, 0]));
+    let guard = 0;
+    let progress = true;
+    while (progress && guard < 1000) {
+      guard += 1;
+      progress = false;
+      for (const source of sources) {
+        if (selected.length >= maxNews) return;
+        if (lang === 'zh' && zhCount >= quota) return;
+        if (lang === 'en' && enCount >= quota) return;
+        const clustersOfSource = sourceGroups.get(source);
+        const index = nextIndex.get(source);
+        if (index >= clustersOfSource.length) continue;
+        if ((perSourceCount.get(source) || 0) >= maxPerSource) continue;
+        const cluster = clustersOfSource[index];
+        nextIndex.set(source, index + 1);
+        selected.push(cluster.main);
+        perSourceCount.set(source, (perSourceCount.get(source) || 0) + 1);
+        if (lang === 'zh') zhCount += 1;
+        else enCount += 1;
+        progress = true;
+      }
+    }
+  };
+
+  rotatePick(groupBySource(clusterList.filter((cluster) => cluster.main.lang === 'zh')), zhQuota, 'zh');
+  rotatePick(groupBySource(clusterList.filter((cluster) => cluster.main.lang === 'en')), enQuota, 'en');
+
+  const pickedKeys = new Set(selected.map(itemKey));
+  const relatedKeys = new Set(clusters.flatMap((cluster) => cluster.related.map(itemKey)));
+
+  // Fill remaining slots from unselected cluster mains, still respecting the per-source cap.
+  for (const cluster of clusterList) {
+    if (selected.length >= maxNews) break;
+    if (pickedKeys.has(itemKey(cluster.main))) continue;
+    if (relatedKeys.has(itemKey(cluster.main))) continue;
+    if ((perSourceCount.get(cluster.main.source) || 0) >= maxPerSource) continue;
+    selected.push(cluster.main);
+    pickedKeys.add(itemKey(cluster.main));
+    perSourceCount.set(cluster.main.source, (perSourceCount.get(cluster.main.source) || 0) + 1);
+  }
+
+  // Fall back to older (non-today) candidates if still short.
+  for (const item of fillList) {
+    if (selected.length >= maxNews) break;
+    if (pickedKeys.has(itemKey(item))) continue;
+    if (relatedKeys.has(itemKey(item))) continue;
+    if ((perSourceCount.get(item.source) || 0) >= maxPerSource) continue;
+    selected.push(item);
+    pickedKeys.add(itemKey(item));
+    perSourceCount.set(item.source, (perSourceCount.get(item.source) || 0) + 1);
+  }
+
+  // Last resort: relax the per-source cap if every source is already exhausted.
+  if (selected.length < maxNews) {
+    for (const item of todayList.concat(fillList)) {
+      if (selected.length >= maxNews) break;
+      if (pickedKeys.has(itemKey(item))) continue;
+      if (relatedKeys.has(itemKey(item))) continue;
+      if ((perSourceCount.get(item.source) || 0) >= maxPerSource) {
+        relaxedPerSourceCap = true;
+      }
+      selected.push(item);
+      pickedKeys.add(itemKey(item));
+      perSourceCount.set(item.source, (perSourceCount.get(item.source) || 0) + 1);
+    }
+  }
+
+  // 门槛开启但受单源上限/去重影响仍选不满时，用未过滤列表补齐并告警。
+  if (gateOn && selected.length < maxNews) {
+    for (const item of dedupToday.concat(dedupFill)) {
+      if (selected.length >= maxNews) break;
+      if (pickedKeys.has(itemKey(item))) continue;
+      if (relatedKeys.has(itemKey(item))) continue;
+      selected.push(item);
+      pickedKeys.add(itemKey(item));
+      perSourceCount.set(item.source, (perSourceCount.get(item.source) || 0) + 1);
+    }
+    sourceWarnings.push(`带摘要候选不足（${summaryCandidateCount} 条），已用无摘要条目补齐`);
+  }
+
+  const usedSourceCounts = selected.reduce((acc, item) => {
+    acc[item.source] = (acc[item.source] || 0) + 1;
+    return acc;
+  }, {});
+  const usedSources = Object.keys(usedSourceCounts);
+  if (relaxedPerSourceCap) {
+    const maxUsed = Math.max(0, ...Object.values(usedSourceCounts));
+    const reason =
+      availableSources < 4 ? '可用源不足，已放宽单源上限' : '可用条目不足，已放宽单源上限';
+    sourceWarnings.push(
+      `${reason}（可用源 ${availableSources} 个，实际使用 ${usedSources.length} 个，单源最多 ${maxUsed} 条）`,
+    );
+  }
+  if (selected.length < maxNews) {
+    sourceWarnings.push(`可用条目不足，仅产出 ${selected.length} 条`);
+  }
+
+  return {
+    selected,
+    stats: { summaryCandidateCount, relaxedPerSourceCap },
+    sourceWarnings,
+  };
+}
+
 async function collectNews(today) {
   const config = await loadNewsConfig();
   const maxPerSource = numberEnv('MAX_PER_SOURCE', config.maxPerSource || 2);
@@ -1141,112 +1307,27 @@ async function collectNews(today) {
   const dedupFill = uniqueBy(fillItems, itemKey);
   const clusters = clusterNews(dedupToday, clusterOptions);
 
-  const selected = [];
-  const perSourceCount = new Map();
-  let zhCount = 0;
-  let enCount = 0;
+  const summaryMin = summaryMinFromEnv();
+  const selection = selectNews(
+    { clusters, dedupFill, dedupToday },
+    {
+      maxNews: MAX_NEWS,
+      maxPerSource,
+      zhQuota,
+      enQuota,
+      summaryMin,
+      availableSources: selectionStats.availableSources,
+    },
+  );
+  selectionStats.relaxedPerSourceCap = selection.stats.relaxedPerSourceCap;
+  selectionStats.summaryCandidateCount = selection.stats.summaryCandidateCount;
+  warnings.push(...selection.sourceWarnings);
+  // VTY-44：门槛只记录在日志里，归档 schema 不变；候选不足仍通过 sourceWarnings 体现。
+  console.log(
+    `[daily-tech] selection summaryMin=${summaryMin} summaryCandidateCount=${selectionStats.summaryCandidateCount} relaxedPerSourceCap=${selectionStats.relaxedPerSourceCap}`,
+  );
 
-  const groupBySource = (list) => {
-    const map = new Map();
-    for (const cluster of list) {
-      const source = cluster.main.source;
-      if (!map.has(source)) map.set(source, []);
-      map.get(source).push(cluster);
-    }
-    // 同一来源优先取带「相关报道」的簇，让跨源同事件在当期就能展示。
-    for (const clusters of map.values()) {
-      clusters.sort((a, b) => b.related.length - a.related.length);
-    }
-    return map;
-  };
-
-  const rotatePick = (sourceGroups, quota, lang) => {
-    const sources = [...sourceGroups.keys()];
-    const nextIndex = new Map(sources.map((source) => [source, 0]));
-    let guard = 0;
-    let progress = true;
-    while (progress && guard < 1000) {
-      guard += 1;
-      progress = false;
-      for (const source of sources) {
-        if (selected.length >= MAX_NEWS) return;
-        if (lang === 'zh' && zhCount >= quota) return;
-        if (lang === 'en' && enCount >= quota) return;
-        const clustersOfSource = sourceGroups.get(source);
-        const index = nextIndex.get(source);
-        if (index >= clustersOfSource.length) continue;
-        if ((perSourceCount.get(source) || 0) >= maxPerSource) continue;
-        const cluster = clustersOfSource[index];
-        nextIndex.set(source, index + 1);
-        selected.push(cluster.main);
-        perSourceCount.set(source, (perSourceCount.get(source) || 0) + 1);
-        if (lang === 'zh') zhCount += 1;
-        else enCount += 1;
-        progress = true;
-      }
-    }
-  };
-
-  rotatePick(groupBySource(clusters.filter((cluster) => cluster.main.lang === 'zh')), zhQuota, 'zh');
-  rotatePick(groupBySource(clusters.filter((cluster) => cluster.main.lang === 'en')), enQuota, 'en');
-
-  const pickedKeys = new Set(selected.map(itemKey));
-  const relatedKeys = new Set(clusters.flatMap((cluster) => cluster.related.map(itemKey)));
-
-  // Fill remaining slots from unselected cluster mains, still respecting the per-source cap.
-  for (const cluster of clusters) {
-    if (selected.length >= MAX_NEWS) break;
-    if (pickedKeys.has(itemKey(cluster.main))) continue;
-    if (relatedKeys.has(itemKey(cluster.main))) continue;
-    if ((perSourceCount.get(cluster.main.source) || 0) >= maxPerSource) continue;
-    selected.push(cluster.main);
-    pickedKeys.add(itemKey(cluster.main));
-    perSourceCount.set(cluster.main.source, (perSourceCount.get(cluster.main.source) || 0) + 1);
-  }
-
-  // Fall back to older (non-today) candidates if still short.
-  for (const item of dedupFill) {
-    if (selected.length >= MAX_NEWS) break;
-    if (pickedKeys.has(itemKey(item))) continue;
-    if (relatedKeys.has(itemKey(item))) continue;
-    if ((perSourceCount.get(item.source) || 0) >= maxPerSource) continue;
-    selected.push(item);
-    pickedKeys.add(itemKey(item));
-    perSourceCount.set(item.source, (perSourceCount.get(item.source) || 0) + 1);
-  }
-
-  // Last resort: relax the per-source cap if every source is already exhausted.
-  if (selected.length < MAX_NEWS) {
-    for (const item of dedupToday.concat(dedupFill)) {
-      if (selected.length >= MAX_NEWS) break;
-      if (pickedKeys.has(itemKey(item))) continue;
-      if (relatedKeys.has(itemKey(item))) continue;
-      if ((perSourceCount.get(item.source) || 0) >= maxPerSource) {
-        selectionStats.relaxedPerSourceCap = true;
-      }
-      selected.push(item);
-      pickedKeys.add(itemKey(item));
-      perSourceCount.set(item.source, (perSourceCount.get(item.source) || 0) + 1);
-    }
-  }
-
-  const usedSourceCounts = selected.reduce((acc, item) => {
-    acc[item.source] = (acc[item.source] || 0) + 1;
-    return acc;
-  }, {});
-  const usedSources = Object.keys(usedSourceCounts);
-  if (selectionStats.relaxedPerSourceCap) {
-    const maxUsed = Math.max(0, ...Object.values(usedSourceCounts));
-    const reason =
-      selectionStats.availableSources < 4 ? '可用源不足，已放宽单源上限' : '可用条目不足，已放宽单源上限';
-    warnings.push(
-      `${reason}（可用源 ${selectionStats.availableSources} 个，实际使用 ${usedSources.length} 个，单源最多 ${maxUsed} 条）`,
-    );
-  }
-  if (selected.length < MAX_NEWS) {
-    warnings.push(`可用条目不足，仅产出 ${selected.length} 条`);
-  }
-
+  const selected = selection.selected;
   const clusterByMain = new Map(clusters.map((cluster) => [itemKey(cluster.main), cluster]));
   return selected.map((main) => {
     const cluster = clusterByMain.get(itemKey(main));
@@ -1861,5 +1942,7 @@ export {
   quantityValuesClose,
   relatedEntriesFor,
   requestText,
+  selectNews,
+  summaryMinFromEnv,
   titleSimilarity,
 };

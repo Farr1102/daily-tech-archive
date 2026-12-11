@@ -1,10 +1,10 @@
 // VTY-30 噪音规则单元测试（PRD v1.2 §10 第 1 步）。
 //
-// 对 134 期归档的 demandSignals 字段套 isNoisyDemand，断言：
-//   1. 全量 581、排除 63、过滤后 518；
+// 对 135 期归档的 demandSignals 字段套 isNoisyDemand，断言：
+//   1. 全量 586、排除 63、过滤后 523（2026-12-10 归档新增 5 条需求、1 期）；
 //   2. E1=49 / E2=47（含于 E1）/ E3=49 / N1=8 / N2=6，E∩N 无交集；
 //   3. 归因汇总 reasons={exercise:49, template:8, bot:6}；
-//   4. 120 期（含 demand 字段）过滤后每期 ≥1，无一期清零；
+//   4. 121 期（含 demand 字段）过滤后每期 ≥1，无一期清零；
 //   5. 2026-12-09 过滤后仅 1 条，正是 Inventory: CHANGES（真需求不误杀）；
 //   6. §1.5 的 11 条真需求样本全部不被命中。
 //
@@ -72,9 +72,9 @@ for (const file of files) {
 }
 
 const reasons = summarizeNoise(allItems);
-check(total === 581, 'demand 全量 581', `实际 ${total}`);
+check(total === 586, 'demand 全量 586', `实际 ${total}`);
 check(excluded === 63, '排除 63', `实际 ${excluded}`);
-check(total - excluded === 518, '过滤后 518', `实际 ${total - excluded}`);
+check(total - excluded === 523, '过滤后 523', `实际 ${total - excluded}`);
 check(e1 === 49, 'E1 exercise 49', `实际 ${e1}`);
 check(e2 === 47, 'E2 skills 47', `实际 ${e2}`);
 check(e3 === 49, 'E3 template 49', `实际 ${e3}`);
@@ -83,7 +83,7 @@ check(n2 === 6, 'N2 bot 6', `实际 ${n2}`);
 check(overlap === 0, 'E 组与 N 组无交集', `实际 ${overlap}`);
 check(reasons.exercise === 49 && reasons.template === 8 && reasons.bot === 6,
   'reasons={exercise:49,template:8,bot:6}', JSON.stringify(reasons));
-check(periodsWithDemand === 120, '含 demand 的期数 120', `实际 ${periodsWithDemand}`);
+check(periodsWithDemand === 121, '含 demand 的期数 121', `实际 ${periodsWithDemand}`);
 check(clearedPeriods === 0, '过滤后清零期数 0', `实际 ${clearedPeriods}`);
 
 // 12-09 真需求不误杀
