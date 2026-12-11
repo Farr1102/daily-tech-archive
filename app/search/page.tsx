@@ -22,7 +22,6 @@ export default function SearchPage() {
 
   return (
     <main>
-      <link rel="canonical" href={canonicalUrl("/search")} />
       <meta property="og:url" content={canonicalUrl("/search")} />
       <section className="topbar">
         <div className="shell nav">

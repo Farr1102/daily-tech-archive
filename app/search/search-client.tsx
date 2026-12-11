@@ -16,12 +16,36 @@ type Phase = "idle" | "short" | "loading" | "done";
 
 export default function SearchClient({ recent }: Props) {
   const [query, setQuery] = useState("");
+  // 挂载后才允许把关键词写回 URL（SSR 首屏初值保持空串，避免水合不一致）。
+  const [urlReady, setUrlReady] = useState(false);
   const [phase, setPhase] = useState<Phase>("idle");
   const [results, setResults] = useState<SearchEntry[]>([]);
   const [loaded, setLoaded] = useState(0);
   const [totalShards, setTotalShards] = useState(0);
   const manifestRef = useRef<SearchManifest | null>(null);
   const requestRef = useRef(0);
+
+  // 挂载后读一次 ?q=，写进同一个 query state：
+  // 下面 [query] 的既有副作用会自动跑同一套分片检索，不新增第二条检索路径（PRD §5.1）。
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    setQuery((params.get("q") || "").trim());
+    setUrlReady(true);
+  }, []);
+
+  // 输入变化时把关键词同步回 URL：链接可分享、刷新可复现（PRD §5.2）。
+  // 用 replaceState 而不是 pushState：每敲一个字压一条历史会逼着读者按十几次才退得出去。
+  useEffect(() => {
+    if (!urlReady) return;
+    const params = new URLSearchParams(window.location.search);
+    const value = query.trim();
+    if (value) params.set("q", value);
+    else params.delete("q");
+    // URLSearchParams 把空格编成 +，这里换成 %20，保证 decodeURIComponent 后与输入框逐字相同。
+    const search = params.toString().replace(/\+/g, "%20");
+    const url = `${window.location.pathname}${search ? `?${search}` : ""}${window.location.hash}`;
+    window.history.replaceState(null, "", url);
+  }, [query, urlReady]);
 
   useEffect(() => {
     const words = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
