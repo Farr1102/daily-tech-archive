@@ -13,6 +13,7 @@ import {
 import { canonicalUrl, reportCanonicalUrl, reportDescription, reportTitle } from "@/lib/site";
 // @ts-expect-error lib/demand-noise.mjs 是纯 JS 共享模块，webpack 可解析，但 allowJs=false 下无 TS 声明。
 import { isNoisyDemand } from "@/lib/demand-noise";
+import { deriveBuilderDisplay, isBuilderEmptySource } from "@/lib/builder-display";
 
 type BuilderSignal = {
   title?: string;
@@ -104,7 +105,12 @@ export default async function ReportPage({ params }: PageProps) {
     builderSignals?: BuilderSignal[];
     demandSignals?: DemandSignal[];
   };
-  const builders = Array.isArray(withSignals.builderSignals) ? withSignals.builderSignals : [];
+  // VTY-53：AI Builders 的归档 title 只是正文前 90 字，与 summary 是同一段话的两截，
+  // 渲染前用共享派生函数换成「首句标题 + 剩余正文」。A 支（summary 与 title 都空）整卡
+  // 不渲染，所以先滤掉，锚点按渲染顺序连续编号，与检索索引的 builderSignals-<n> 同构。
+  const builders = (Array.isArray(withSignals.builderSignals) ? withSignals.builderSignals : []).filter(
+    (item) => !isBuilderEmptySource(item),
+  );
   const demands = (Array.isArray(withSignals.demandSignals) ? withSignals.demandSignals : []).filter(
     (item) => !isNoisyDemand(item),
   );
@@ -257,29 +263,40 @@ export default async function ReportPage({ params }: PageProps) {
               <p>{builders.length} 条</p>
             </div>
             <div className="itemStack">
-              {builders.map((item, index) => (
-                <article
-                  className="itemCard"
-                  id={`builderSignals-${index + 1}`}
-                  key={`${item.link || item.title}-${index}`}
-                >
-                  <span className="index">{String(index + 1).padStart(2, "0")}</span>
-                  <h3>
-                    {item.link ? (
-                      <a href={item.link} {...externalLinkProps}>
-                        {item.title}
-                      </a>
+              {builders.map((item, index) => {
+                const display = deriveBuilderDisplay(item);
+                // B 支（summary 空、title 非空）不派生，标题用归档 title、摘要行「暂无简介」；
+                // C 支才用派生结果，派生 body 为空时只出标题行，不渲染空 <p>。
+                const derived = hasSummaryText(item.summary);
+                const headline = derived ? display.title : item.title;
+                return (
+                  <article
+                    className="itemCard"
+                    id={`builderSignals-${index + 1}`}
+                    key={`${item.link || item.title}-${index}`}
+                  >
+                    <span className="index">{String(index + 1).padStart(2, "0")}</span>
+                    <h3>
+                      {item.link ? (
+                        <a href={item.link} {...externalLinkProps}>
+                          {headline}
+                        </a>
+                      ) : (
+                        headline
+                      )}
+                    </h3>
+                    {derived ? (
+                      display.body ? <p>{display.body}</p> : null
                     ) : (
-                      item.title
+                      <p>暂无简介</p>
                     )}
-                  </h3>
-                  <p>{hasSummaryText(item.summary) ? item.summary : "暂无简介"}</p>
-                  <div className="metaLine">
-                    <span>{[item.source, item.author].filter(Boolean).join(" · ") || "未知来源"}</span>
-                    <span>{item.date || "日期未知"}</span>
-                  </div>
-                </article>
-              ))}
+                    <div className="metaLine">
+                      <span>{[item.source, item.author].filter(Boolean).join(" · ") || "未知来源"}</span>
+                      <span>{item.date || "日期未知"}</span>
+                    </div>
+                  </article>
+                );
+              })}
             </div>
           </div>
         </section>

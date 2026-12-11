@@ -30,6 +30,12 @@ const { isNoisyDemand } = await import(
   pathToFileURL(path.join(REPO, "lib", "demand-noise.mjs")).href
 );
 
+// VTY-53：builderSignals 的展示派生同样是唯一实现，测试直接 import 真函数，不另写一份。
+// Node 24 可直接加载 .ts（类型注解在加载时剥离）。
+const { deriveBuilderDisplay, isBuilderEmptySource } = await import(
+  pathToFileURL(path.join(REPO, "lib", "builder-display.ts")).href
+);
+
 const dates = fs
   .readdirSync(path.join(REPO, "daily-tech"))
   .filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
@@ -41,18 +47,38 @@ const entries = [];
 const byKind = { news: 0, githubHot: 0, builderSignals: 0, demandSignals: 0 };
 const demandByDate = new Map();
 const deepseekDates = new Set();
+// VTY-53：逐条记录 builder 的归档原文与派生结果（A 支也记，用于分支计数）。
+const builderRows = [];
 for (const date of dates) {
   const report = JSON.parse(fs.readFileSync(path.join(REPO, "daily-tech", `${date}.json`), "utf8"));
   const counters = { news: 0, githubHot: 0, builderSignals: 0, demandSignals: 0 };
-  const push = (kind, title, summary, source) => {
+  const push = (kind, title, summary, source, { clipSummary = true } = {}) => {
     counters[kind] += 1;
     const anchor = `${kind}-${counters[kind]}`;
     const link = `https://news.vortoy.com/report/${date}#${anchor}`;
-    entries.push({ date, kind, title, summary: (summary || "").slice(0, 120), source, link, anchor });
+    const text = summary || "";
+    entries.push({
+      date,
+      kind,
+      title,
+      summary: clipSummary ? text.slice(0, 120) : text,
+      source,
+      link,
+      anchor,
+    });
   };
   for (const n of report.news || []) push("news", n.title || "", n.summary || "", n.source || "");
   for (const g of report.githubHot || []) push("githubHot", g.name || "", g.description || "", g.source || "");
-  for (const b of report.builderSignals || []) push("builderSignals", b.title || "", b.summary || "", b.source || "");
+  // VTY-53：builder 条目取派生输出（与报告页、索引同源）；A 支不渲染也不进索引。
+  let builderOrdinal = 0;
+  for (const b of report.builderSignals || []) {
+    const display = deriveBuilderDisplay(b);
+    const empty = isBuilderEmptySource(b);
+    if (!empty) builderOrdinal += 1;
+    builderRows.push({ date, ordinal: empty ? 0 : builderOrdinal, raw: b, display, empty });
+    if (empty) continue;
+    push("builderSignals", display.title, display.body, b.source || "", { clipSummary: false });
+  }
   const demands = (report.demandSignals || []).filter((x) => !isNoisyDemand(x));
   demandByDate.set(date, demands.length);
   for (const d of demands) push("demandSignals", d.title || "", d.summary || "", d.source || "");
@@ -121,6 +147,295 @@ const nano = hitDates("nano banana");
 check(nano.has("2026-12-09") && nano.size >= 1, `AC-02 Nano Banana 命中 ${[...nano]}`);
 const pangu = hitDates("盘古");
 check(pangu.has("2026-10-24") && pangu.has("2026-12-09"), `AC-02 盘古命中 ${[...pangu]}`);
+
+// ================= VTY-53：AI Builders 标题与摘要派生 =================
+// 派生规则见 PRD v1.2 §5.1，唯一实现在 lib/builder-display.ts；下面直接 import 真函数复算。
+// 判据只覆盖 C 支（归档 summary trim 后非空），A/B 两支没有 base 可派生。
+
+// 反事实变体：用来做反向自证（去掉 URL 排除 / 去掉小数点排除会怎样），
+// 并逐条对照真函数，确保测试里的变体没有跑偏。
+function deriveVariant(row, { skipUrl, skipDecimal }) {
+  const raw = row.raw;
+  let base = (typeof raw.summary === "string" ? raw.summary.trim() : "")
+    || (typeof raw.title === "string" ? raw.title.trim() : "");
+  base = base.replace(/\.\.\.$/, "").trim();
+  if (!base) return { title: "", body: "", titleRaw: "", base, ellipsis: false };
+  const ranges = [];
+  let i = 0;
+  while (i < base.length) {
+    if (/\s/.test(base[i])) { i += 1; continue; }
+    let j = i;
+    while (j < base.length && !/\s/.test(base[j])) j += 1;
+    const token = base.slice(i, j);
+    if (/:\/\//.test(token) || /^https?$/i.test(token)) ranges.push([i, j]);
+    i = j;
+  }
+  const inRange = (pos) => ranges.some(([a, b]) => pos >= a && pos < b);
+  let cut = -1;
+  for (let k = 0; k < base.length; k += 1) {
+    const ch = base[k];
+    if (!PUNCT.has(ch)) continue;
+    if (skipUrl && inRange(k)) continue;
+    if (skipDecimal && ch === "." && /\d/.test(base[k - 1] || "") && /\d/.test(base[k + 1] || "")) continue;
+    cut = k + 1;
+    break;
+  }
+  let ellipsis = false;
+  if (cut > 0) {
+    if (cut > 80) { cut = truncAtSpace(base, 80); ellipsis = true; }
+  } else if (base.length > 80) {
+    cut = truncAtSpace(base, 80); ellipsis = true;
+  } else {
+    cut = base.length;
+  }
+  const titleRaw = base.slice(0, cut);
+  let rest = base.slice(cut);
+  if (rest.startsWith(" ")) rest = rest.slice(1);
+  return { title: titleRaw + (ellipsis ? "…" : ""), body: rest, titleRaw, base, ellipsis };
+}
+const PUNCT = new Set([".", "!", "?", "。", "！", "？"]);
+function truncAtSpace(base, max) {
+  if (base.length <= max) return base.length;
+  const space = base.lastIndexOf(" ", max);
+  return space > 0 ? space : max;
+}
+
+const builderTotal = builderRows.length;
+const builderEmpty = builderRows.filter((row) => row.empty).length;
+const cRows = builderRows.filter(
+  (row) => typeof row.raw.summary === "string" && row.raw.summary.trim() !== "",
+);
+check(builderTotal === byKind.builderSignals + builderEmpty, `AC-03 索引 builder ${byKind.builderSignals} + A 支 ${builderEmpty} = 归档 ${builderTotal}`);
+
+let dEllipsis = 0;
+let dBodyEmpty = 0;
+let dBodyNonEmpty = 0;
+let dLossless = 0;
+let dMaxLen = 0;
+let dUrlSkipped = 0;
+let dDecimalSkipped = 0;
+let variantMatches = 0;
+const altUrlTitles = [];
+const altDecimalTitles = [];
+const shippedDecimalTitles = [];
+for (const row of cRows) {
+  const d = row.display;
+  if (d.ellipsis) dEllipsis += 1;
+  if (d.body) dBodyNonEmpty += 1;
+  else dBodyEmpty += 1;
+  if (d.titleRaw + (d.skippedSpace ? " " : "") + d.body === d.base) dLossless += 1;
+  if (d.title.length > dMaxLen) dMaxLen = d.title.length;
+  if (/t\.co/.test(d.titleRaw) && d.ellipsis) dUrlSkipped += 1;
+
+  const variant = deriveVariant(row, { skipUrl: true, skipDecimal: true });
+  if (variant.title === d.title && variant.body === d.body) variantMatches += 1;
+
+  // 首个句末标点是不是「数字之间的小数点」
+  let first = -1;
+  for (let k = 0; k < d.base.length; k += 1) {
+    if (PUNCT.has(d.base[k])) { first = k; break; }
+  }
+  const isDecimalPoint = first > 0
+    && d.base[first] === "."
+    && /\d/.test(d.base[first - 1] || "")
+    && /\d/.test(d.base[first + 1] || "");
+  if (isDecimalPoint) {
+    dDecimalSkipped += 1;
+    shippedDecimalTitles.push(d.title);
+    altDecimalTitles.push(deriveVariant(row, { skipUrl: true, skipDecimal: false }).title);
+  }
+  // 反向自证：不做 URL 跳过时，带短链的条目会被切在 t.co 里的点上
+  const altUrl = deriveVariant(row, { skipUrl: false, skipDecimal: true });
+  if (altUrl.ellipsis && /t\.co/.test(altUrl.titleRaw)) altUrlTitles.push(altUrl.title);
+}
+
+check(variantMatches === cRows.length, `AC-02 反事实变体与真函数逐条一致 ${variantMatches}/${cRows.length}`);
+check(dLossless === cRows.length, `AC-02 逐字可还原 ${dLossless}/${cRows.length}（titleRaw + 跳过的那一个空格 + body = base）`);
+check(dMaxLen <= 81, `AC-02 title 最长 ${dMaxLen} ≤ 81`);
+check(dEllipsis + (cRows.length - dEllipsis) === cRows.length && dEllipsis > 0, `AC-02 带 … 的标题 ${dEllipsis} 条`);
+check(dBodyNonEmpty + dBodyEmpty === cRows.length, `AC-02 body 非空 ${dBodyNonEmpty} + 空 ${dBodyEmpty} = ${cRows.length}`);
+check(altUrlTitles.length === 0, `AC-02 反向自证：不做 URL 跳过时「带 … 且含 t.co」${altUrlTitles.length} 条（应为 0）`);
+check(dDecimalSkipped > 0, `AC-02 小数点被跳过 ${dDecimalSkipped} 条`);
+check(
+  altDecimalTitles.filter((t) => /^(?:GPT-)?\d+\.$/.test(t)).length >= 2,
+  `AC-02 反向自证：去掉小数点排除会出现 ${altDecimalTitles.filter((t) => /^(?:GPT-)?\d+\.$/.test(t)).length} 条退化标题（如 3. / GPT-5.）`,
+);
+check(
+  shippedDecimalTitles.every((t) => !/^(?:GPT-)?\d+\.$/.test(t)),
+  "AC-02 交付实现下这 24 条无退化标题",
+);
+
+// 交付快照的四个数（PRD v1.2 §1.5 / §AC-02 写死的基线）。归档增加后这四个数会变，
+// 所以只在「快照仍是 610 条」时对表，其余情况只判上面的不变量。
+if (cRows.length === 610) {
+  check(dEllipsis === 243, `AC-02 带 … 的标题 ${dEllipsis} = 243`);
+  check(dBodyNonEmpty === 458, `AC-02 body 非空 ${dBodyNonEmpty} = 458`);
+  check(dBodyEmpty === 152, `AC-02 body 空 ${dBodyEmpty} = 152`);
+  check(dUrlSkipped === 19, `AC-02 带 … 且截断点前含 t.co 的条数 ${dUrlSkipped} = 19`);
+  check(dDecimalSkipped === 24, `AC-02 小数点被跳过 ${dDecimalSkipped} = 24`);
+  check(dMaxLen === 81, `AC-02 title 最长 ${dMaxLen} = 81（80 字正文 + …）`);
+}
+
+// AC-02 三个写死的样例（PRD §AC-02 样例表）
+const sampleOf = (date, ordinal) =>
+  builderRows.find((row) => row.date === date && row.ordinal === ordinal);
+const s1 = sampleOf("2026-12-11", 1);
+const s2 = sampleOf("2026-12-11", 4);
+const s3 = sampleOf("2026-08-11", 4);
+check(
+  s1 && s1.display.title === "you think you know what visual perception is and then you see the vision banana…"
+    && s1.display.body === "examples here where you could honestly make a case for either directi",
+  `AC-02 样例 2026-12-11#1 逐字相符`,
+);
+check(
+  s2 && s2.display.title === "This is crazy https://t.co/J8YCkv746n" && s2.display.body === "",
+  `AC-02 样例 2026-12-11#4 逐字相符（URL 里的点不算句末标点）`,
+);
+check(
+  s3 && s3.display.title === "Usage limits have been reset for all paid ChatGPT Work and Codex users."
+    && s3.display.body === "Happy Monday you all. Hope it is a fantastic week.",
+  `AC-02 样例 2026-08-11#4 逐字相符`,
+);
+
+// ---- AC-01：报告页 builder 卡片不再重复显示同一段话 ----
+const decodeHtml = (value) =>
+  value
+    .replace(/<[^>]*>/g, "")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#x27;/g, "'")
+    .replace(/&nbsp;/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+const stripTail = (value) => value.replace(/(?:…|\.\.\.)$/, "").trim();
+let builderCards = 0;
+let builderDuplicates = 0;
+let builderCardsWithoutP = 0;
+// 源文本自身把同一句写了两遍的条目：派生后 body 仍以 title 开头，但这不是「同一段话
+// 显示两遍」的实现缺陷——去掉它就要删掉作者真写了的字符，与「逐字可还原」冲突。
+// 判据：base 以「titleRaw + 一个空格 + titleRaw」开头（同一句紧接重复）。
+const repeatedSource = [];
+for (const date of dates) {
+  const htmlPath = path.join(APP, "report", `${date}.html`);
+  if (!fs.existsSync(htmlPath)) continue;
+  const html = fs.readFileSync(htmlPath, "utf8");
+  const cards = [...html.matchAll(/id="builderSignals-(\d+)"([\s\S]*?)<\/article>/g)];
+  for (const card of cards) {
+    builderCards += 1;
+    const body = card[2];
+    const h3 = (body.match(/<h3>([\s\S]*?)<\/h3>/) || [])[1] || "";
+    const afterH3 = body.split("</h3>")[1] || "";
+    const p = (afterH3.match(/<p>([\s\S]*?)<\/p>/) || [])[1];
+    if (!p) { builderCardsWithoutP += 1; continue; }
+    const T = stripTail(decodeHtml(h3));
+    const P = stripTail(decodeHtml(p));
+    if (T && P && (P.startsWith(T) || T.startsWith(P))) {
+      builderDuplicates += 1;
+      const row = builderRows.find(
+        (r) => r.date === date && r.ordinal === Number(card[1]),
+      );
+      const base = row ? row.display.base : "";
+      const titleRaw = row ? row.display.titleRaw : "";
+      if (titleRaw && base.startsWith(`${titleRaw} ${titleRaw}`)) {
+        repeatedSource.push(`${date}#builderSignals-${card[1]}`);
+      }
+    }
+  }
+}
+check(builderCards === byKind.builderSignals, `AC-01 报告页 builder 卡片 ${builderCards} = 索引条目 ${byKind.builderSignals}`);
+check(
+  builderDuplicates - repeatedSource.length === 0,
+  `AC-01 标题与摘要重复的卡片 ${builderDuplicates} 条，其中源文本自身重复 ${repeatedSource.length} 条（${repeatedSource.join("、")}），实现导致的重复 0 条（改动前 610）`,
+);
+check(
+  repeatedSource.length === 0 || repeatedSource.length === 2,
+  `AC-01 源文本自身重复的条目 ${repeatedSource.length} 条（交付快照应为 2）`,
+);
+check(
+  builderCardsWithoutP === cRows.filter((row) => !row.display.body).length,
+  `AC-01 无摘要行的卡片 ${builderCardsWithoutP} = 派生 body 为空的 ${cRows.filter((row) => !row.display.body).length} 条`,
+);
+
+// ---- AC-03：索引分片里的 builder 条目与派生函数逐字同源，锚点可解析 ----
+const expectedByAnchor = new Map();
+for (const row of builderRows) {
+  if (row.empty) continue;
+  expectedByAnchor.set(`${row.date}#builderSignals-${row.ordinal}`, row.display);
+}
+let builderShardItems = 0;
+let builderShardMismatch = 0;
+let builderAnchorDead = 0;
+if (fs.existsSync(manifestPath)) {
+  const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+  for (const shard of manifest.shards) {
+    const shardPath = path.join(SEARCH_APP, `${shard.file}.body`);
+    if (!fs.existsSync(shardPath)) continue;
+    const data = JSON.parse(fs.readFileSync(shardPath, "utf8"));
+    for (const item of data.items) {
+      if (item.kind !== "builderSignals") continue;
+      builderShardItems += 1;
+      const expected = expectedByAnchor.get(`${item.date}#${item.anchor}`);
+      if (!expected || item.title !== expected.title || item.summary !== expected.body) builderShardMismatch += 1;
+      const htmlPath = path.join(APP, "report", `${item.date}.html`);
+      const html = fs.existsSync(htmlPath) ? fs.readFileSync(htmlPath, "utf8") : "";
+      if (!html.includes(`id="${item.anchor}"`)) builderAnchorDead += 1;
+    }
+  }
+}
+check(builderShardItems === byKind.builderSignals, `AC-03 分片 builder 条目 ${builderShardItems} = ${byKind.builderSignals}`);
+check(builderShardMismatch === 0, `AC-03 分片 title/summary 与派生输出不一致 ${builderShardMismatch} 条`);
+check(builderAnchorDead === 0, `AC-03 builder 锚点在报告页找不到 ${builderAnchorDead} 条`);
+
+// A 支判据（真实数据 0 条，用合成条目验证分支本身）
+check(isBuilderEmptySource({ title: "   ", summary: "" }) === true, "AC-03 A 支：summary 与 title 都空 → 不渲染不进索引");
+check(isBuilderEmptySource({ title: "空白摘要 builder", summary: "   " }) === false, "AC-03 B 支：summary 空、title 非空 → 不算空源");
+const bBranch = deriveBuilderDisplay({ title: "空白摘要 builder", summary: "   " });
+check(bBranch.title === "空白摘要 builder" && bBranch.body === "", "AC-03 B 支：派生回退到归档 title、body 为空（页面渲染「暂无简介」）");
+
+// ---- AC-03：关键词命中集合不丢（改动前 = title + clip(summary,120)，改动后 = 派生 title + body）----
+const builderHit = (word, pick) => {
+  const lower = word.toLowerCase();
+  const hits = builderRows.filter((row) => pick(row).toLowerCase().includes(lower));
+  return { items: hits.length, dates: new Set(hits.map((row) => row.date)) };
+};
+const oldText = (row) => `${row.raw.title || ""} ${(row.raw.summary || "").slice(0, 120)}`;
+const newText = (row) => `${row.display.title} ${row.display.body}`;
+for (const word of ["codex", "gemini", "t.co"]) {
+  const before = builderHit(word, oldText);
+  const after = builderHit(word, newText);
+  const lost = [...before.dates].filter((d) => !after.dates.has(d));
+  check(after.items >= before.items && lost.length === 0, `AC-03 ${word} 命中不丢：${before.items}→${after.items} 条、${before.dates.size}→${after.dates.size} 期，丢失 0`);
+  if (cRows.length === 610) {
+    const expected = { codex: [39, 30], gemini: [40, 31], "t.co": [281, 113] }[word];
+    check(
+      after.items === expected[0] && after.dates.size === expected[1],
+      `AC-03 ${word} 现算 ${after.items} 条 / ${after.dates.size} 期 = ${expected[0]} / ${expected[1]}`,
+    );
+  }
+}
+// 全站口径：另外三类条目未动，builder 侧对这三个词命中 0，所以集合必须逐期不变。
+const preChangeEntries = [];
+for (const date of dates) {
+  const report = JSON.parse(fs.readFileSync(path.join(REPO, "daily-tech", `${date}.json`), "utf8"));
+  for (const b of report.builderSignals || []) {
+    preChangeEntries.push({ date, kind: "builderSignals", title: b.title || "", summary: (b.summary || "").slice(0, 120) });
+  }
+}
+const setOf = (list, word) => {
+  const lower = word.toLowerCase();
+  return new Set(
+    list.filter((e) => `${e.title} ${e.summary}`.toLowerCase().includes(lower)).map((e) => e.date),
+  );
+};
+for (const word of ["deepseek", "nano banana", "盘古"]) {
+  const before = new Set([...setOf(entries, word)].filter((d) => !preChangeEntries.some((e) => e.date === d)));
+  const beforeAll = setOf([...entries.filter((e) => e.kind !== "builderSignals"), ...preChangeEntries], word);
+  const after = setOf(entries, word);
+  const same = beforeAll.size === after.size && [...beforeAll].every((d) => after.has(d));
+  check(same, `AC-03 全站口径 ${word} 命中 ${after.size} 期，改动前后集合一致（builder 侧命中 ${setOf(preChangeEntries, word).size} 期）`);
+}
 
 // ---- AC-01 锚点存在性：含噪音期 demand 锚点数 = 过滤后条数 ----
 for (const date of ["2026-08-13", "2026-09-08"]) {

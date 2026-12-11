@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { getAllReports, getReportArchive } from "@/lib/reports";
 // @ts-expect-error lib/demand-noise.mjs 是纯 JS 共享模块，webpack 可解析，但 allowJs=false 下无 TS 声明。
 import { isNoisyDemand } from "@/lib/demand-noise";
+import { deriveBuilderDisplay, isBuilderEmptySource } from "@/lib/builder-display";
 
 /**
  * VTY-25 构建期检索索引（唯一生成逻辑）。
@@ -98,12 +99,12 @@ function entriesOfReport(report: ReturnType<typeof getAllReports>[number]): Sear
   if (Array.isArray(withSignals.builderSignals)) {
     for (const raw of withSignals.builderSignals) {
       const item = (raw || {}) as Record<string, unknown>;
-      push(
-        "builderSignals",
-        typeof item.title === "string" ? item.title : "",
-        clip(item.summary),
-        typeof item.source === "string" ? item.source : "",
-      );
+      // VTY-53：title/summary 取自派生函数的输出（与报告页同源），不再搬归档的重复两截。
+      // A 支（summary 与 title 都空）在报告页不渲染，索引若收录会指向不存在的锚点，跳过。
+      if (isBuilderEmptySource(item)) continue;
+      const display = deriveBuilderDisplay(item);
+      // 不 clip：派生 body 已是原文剩余部分，再截 120 会破坏「逐字等于派生输出」。
+      push("builderSignals", display.title, display.body, typeof item.source === "string" ? item.source : "");
     }
   }
   if (Array.isArray(withSignals.demandSignals)) {
