@@ -23,7 +23,7 @@ export default function HomePage() {
         href={canonicalUrl("/feed.xml")}
       />
       <section className="topbar">
-        <div className="shell nav">
+        <div className="shell nav nav-wide">
           <Link className="brand" href="/">
             <Image src="/archive-mark.svg" alt="" width={38} height={38} priority />
             <span>Daily Tech Archive</span>
@@ -74,6 +74,11 @@ export default function HomePage() {
             <div>
               <span>{totalDemand}</span>
               <p>需求雷达</p>
+            </div>
+            <div>
+              {/* VTY-40：补齐第 6 格，显示最近一期生成时间，避免桌面端留空 */}
+              <span>{latest?.generatedAt ? formatDateTime(latest.generatedAt).split(" ").pop() : "—"}</span>
+              <p>最近更新{latest ? ` ${latest.date.slice(5).replace("-", "/")}` : ""}</p>
             </div>
           </div>
         </div>

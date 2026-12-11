@@ -419,6 +419,26 @@ h1 {
   border-color: var(--blue);
 }
 
+@media (max-width: 360px) {
+  /* VTY-42：首页三个入口在 320–360px 放不下一行，改为品牌一行、入口一行，避免 GitHub 被右缘裁切 */
+  .nav-wide {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 8px 10px;
+    padding: 10px 0;
+  }
+
+  .nav-wide .brand {
+    flex: 1 0 100%;
+  }
+
+  .nav-wide .navLink {
+    padding: 7px 10px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+}
+
 @media (max-width: 820px) {
   .heroGrid,
   .twoColumn,
@@ -434,11 +454,22 @@ h1 {
   }
 
   .metricPanel {
-    grid-template-columns: 1fr;
+    /* VTY-40：移动端改两列，避免 6 个 118px 格子把首屏内容推得太远 */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .metricPanel div {
-    min-height: 88px;
+    min-height: 84px;
+    padding: 16px;
+  }
+
+  .metricPanel span {
+    font-size: 32px;
+  }
+
+  .metricPanel p {
+    margin-top: 8px;
+    font-size: 13px;
   }
 
   .reportRow div:last-child {
