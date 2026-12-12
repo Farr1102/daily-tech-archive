@@ -1,0 +1,819 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13 01:30:08",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "generatedBy": "github-actions-schedule",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 1,
+  "sourceCounts": {
+    "Solidot": 1,
+    "cnBeta": 2,
+    "TechCrunch": 2,
+    "The Verge": 2,
+    "IT之家": 2,
+    "少数派": 1
+  },
+  "sourcesUsed": 6,
+  "availableSources": 16,
+  "relaxedPerSourceCap": false,
+  "filterStats": {
+    "promo": {
+      "count": 33,
+      "bySource": {
+        "Wired": 33
+      },
+      "items": [
+        {
+          "source": "Wired",
+          "title": "Uber Eats Promo Codes: $15 Off│December 2026",
+          "link": "https://www.wired.com/story/uber-eats-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
+          "link": "https://www.wired.com/story/adorama-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Staples Promo Codes 40% Off in December 2026",
+          "link": "https://www.wired.com/story/staples-promo-codes/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Sportsman's Warehouse Promo Code: Save in December 2026",
+          "link": "https://www.wired.com/story/sportsmans-warehouse-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Booking.com Promo Codes: 20% Off | December 2026",
+          "link": "https://www.wired.com/story/booking-com-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Anker Solix Discount Code: 5% Off",
+          "link": "https://www.wired.com/story/anker-solix-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Lowe’s Promo Codes and Deals: Up to $300 Off Appliances",
+          "link": "https://www.wired.com/story/lowes-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Reebok Discount Code: 15% Off: December 2026",
+          "link": "https://www.wired.com/story/reebok-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "We-Vibe Discount Codes and Deals: Up to 60% Off",
+          "link": "https://www.wired.com/story/we-vibe-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Walgreens Photo Coupons: Up to 70% Off This December 2026",
+          "link": "https://www.wired.com/story/walgreens-photo-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "50% Off Blue Apron Promo Codes | December 2026",
+          "link": "https://www.wired.com/story/blue-apron-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "iRobot Promo Code: 15% Off",
+          "link": "https://www.wired.com/story/irobot-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Castlery Promo Codes: $600 Off for December 2026",
+          "link": "https://www.wired.com/story/castlery-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Home Chef Promo Codes for December 2026",
+          "link": "https://www.wired.com/story/home-chef-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Ancestry Coupons│50% Off│December 2026",
+          "link": "https://www.wired.com/story/ancestry-coupon-codes/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Herman Miller Promo Codes: 40% Off December 2026",
+          "link": "https://www.wired.com/story/herman-miller-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "HelloFresh Promo Codes: 55% Off for December 2026",
+          "link": "https://www.wired.com/story/hellofresh-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "AirDoctor Coupon Codes: 40% Off | December 2026",
+          "link": "https://www.wired.com/story/airdoctor-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Hydrow Discount Code: Save Up to $150 | December 2026",
+          "link": "https://www.wired.com/story/hydrow-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Priceline Promo Codes & Coupons: 10% Off December 2026",
+          "link": "https://www.wired.com/story/priceline-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Hotels.com Coupon Codes: 50% Off for December 2026",
+          "link": "https://www.wired.com/story/hotels-com-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Lego Promo Code | 20% Off December 2026",
+          "link": "https://www.wired.com/story/lego-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Birdfy Discount Codes: 15% Off Sitewide",
+          "link": "https://www.wired.com/story/birdfy-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Logitech Promo Codes and Deals: Up to $100 Off",
+          "link": "https://www.wired.com/story/logitech-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Ring Promo Code: 50% Off",
+          "link": "https://www.wired.com/story/ring-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "PlayStation Discount Code: 15% Off | December 2026",
+          "link": "https://www.wired.com/story/playstation-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "L.L.Bean Promo Codes and Coupons: 75% Off",
+          "link": "https://www.wired.com/story/ll-bean-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Maytag Promo Codes: 15% Off Appliances",
+          "link": "https://www.wired.com/story/maytag-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Fanatics Promo Code: 10% Off",
+          "link": "https://www.wired.com/story/fanatics-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "ExpressVPN Coupons: 80% Off",
+          "link": "https://www.wired.com/story/expressvpn-coupons/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Western Digital Promo Code: 15% Off",
+          "link": "https://www.wired.com/story/western-digital-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Acer Promo Codes: 40% Off",
+          "link": "https://www.wired.com/story/acer-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Womanizer Coupons: Save 15% in December 2026",
+          "link": "https://www.wired.com/story/womanizer-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
+        }
+      ]
+    },
+    "boilerplate": {
+      "count": 213,
+      "bySource": {
+        "IT之家": 3,
+        "少数派": 10,
+        "InfoQ 中文": 20,
+        "GitHub Blog": 10,
+        "爱范儿": 20,
+        "cnBeta": 150
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "原道 B90 动圈平头耳机开售：14.8mm 动圈、类钢琴烤漆幻彩腔体，249 元起",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "微星 MAG OLED 272QEX24 显示器开售：26.5 英寸 2K 240Hz，2299 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "神牛推出糖果闪光灯 Rainbow Candy：重约 37g、单触点设计，168 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "如何看待可穿戴设备给出的健康建议？",
+          "removed": [
+            "本文为会员文章[\\s\\S]*$",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "2026 全球主流 AI 大模型实测盘点",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "本周看什么 | 最近值得一看的 11 部作品",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "AI 时代，孩子还需要培养阅读能力吗？",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：小米推出多款新品等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "15 分钟上限维持八年后，亚马逊云科技将 Lambda 超时时间翻倍至 30 分钟",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "容器普及了，虚拟机退场了吗？CNCF 调研：平均 53% 的生产应用仍跑在虚拟机上",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AlwaysPreTouch 可以删了吗？JDK 28 把 ZGC 内存准备搬到后台",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Update on the May 2026 GitHub security incident",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "GitHub availability report: November 2026",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Creative coding from algoraves to quantum computing",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "12 years of the GitHub Security Bug Bounty program",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Secure your repository in two minutes with gh secure",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Art of play in the age of AI",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "这颗星球，总有一些生命让人念念不忘",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "把六个座位换成六个气缸，宝马 M240i 才是「理想的家」",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "捷克政府因网络攻击关闭 IT 系统",
+      "link": "https://www.solidot.org/story?sid=86151",
+      "summary": "捷克政府因网络攻击关闭了它的 IT 系统。受影响的服务包括了 Citizen Portal、PVS 和 eDoklady。政府表示正努力恢复服务。所有涉及人口登记、身份证件、旅行文件及驾执的相关办理流程都暂时停止。捷克政府未确认攻击的类型或攻击者的身份，只是表示异常高的操作流量，入侵尝试的模式类似于 AI 工具的活动。",
+      "publishedRaw": "Sun, 13 Dec 2026 00:07:24 +0800",
+      "ts": 1797091644000,
+      "date": "2026-12-13",
+      "source": "Solidot",
+      "lang": "zh"
+    },
+    {
+      "title": "Dreamscape重现应用商店 Windows 11悄然复活Vista动态壁纸功能",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590540.htm",
+      "summary": "微软正在为 Windows 11 悄悄测试动态壁纸功能，让桌面播放循环视频，并推出可在白天和夜晚自动切换壁纸的主题。微软新推出的 Dreamscape 壁纸的动画版本已经出现在 Microsoft Store 中，分别名为 Lucent、Shine、Spark 和 Lumen；像 Bluterra 这样的昼夜主题也以 Dynamic Themes 的名义上...",
+      "publishedRaw": "Sat, 12 Dec 2026 17:03:06 GMT",
+      "ts": 1797094986000,
+      "date": "2026-12-13",
+      "source": "cnBeta",
+      "lang": "zh"
+    },
+    {
+      "title": "工程失误造就“戳不破”的气泡 可持续数天不破裂",
+      "link": "https://www.cnbeta.com.tw/articles/science/1590538.htm",
+      "summary": "大多数气泡在重力等外力作用下几秒钟内就会破裂，但一支工程团队如今找到了一种让气泡数天不破的方法，秘诀竟是一个小小的蜂鸣器。这些气泡坚固到研究人员用针直接穿透也不会破裂，而且这一切完全出于意外。",
+      "publishedRaw": "Sat, 12 Dec 2026 17:01:22 GMT",
+      "ts": 1797094882000,
+      "date": "2026-12-13",
+      "source": "cnBeta",
+      "lang": "zh"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "publishedRaw": "Sat, 12 Dec 2026 17:27:55 +0000",
+      "ts": 1797096475000,
+      "date": "2026-12-13",
+      "source": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "title": "Ledger tells Taproot users to move funds",
+      "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you us...",
+      "publishedRaw": "2026-12-12T12:20:14-05:00",
+      "ts": 1797096014000,
+      "date": "2026-12-13",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "The best apps for tracking your reading and discovering new books",
+      "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+      "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+      "publishedRaw": "Sat, 12 Dec 2026 16:35:55 +0000",
+      "ts": 1797093355000,
+      "date": "2026-12-13",
+      "source": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his s...",
+      "publishedRaw": "2026-12-12T11:00:00-05:00",
+      "ts": 1797091200000,
+      "date": "2026-12-13",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "领克预告首款量产性能 SUV，配车顶激光雷达",
+      "link": "https://www.ithome.com/1/041/054.htm",
+      "summary": "IT之家 12 月 12 日消息，领克 900L 旗舰大七座 SUV 今晚发布，本次发布会还预告了一款新车 —— 首款量产性能 SUV。 预告视频显示了车身侧面设计，可以看到新车采用较为低趴的造型设计，车顶搭载激光雷达，预计支持高阶辅助驾驶功能。此外，该车前脸预计采用家族式设计语言。 目前，官方暂未公布新车的命名以及上市时间，IT之家也会持续关注并带来跟进...",
+      "publishedRaw": "Sat, 12 Dec 2026 15:23:23 GMT",
+      "ts": 1797089003000,
+      "date": "2026-12-12",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录",
+      "link": "https://www.ithome.com/1/041/053.htm",
+      "summary": "IT之家 12 月 12 日消息，12 月 12 日，2026 FIA 国际汽联年度颁奖盛典（FIA Awards）在上海西岸国际会展中心举行，这是该盛典首次落地中国。 据比亚迪官方透露，活动现场，FIA 主席穆罕默德 · 本 · 苏拉耶姆（ H.E . Mohammed Ben Sulayem）向比亚迪集团品牌及公关处总经理李云飞、仰望汽车总经理胡晓庆颁...",
+      "publishedRaw": "Sat, 12 Dec 2026 15:06:26 GMT",
+      "ts": 1797087986000,
+      "date": "2026-12-12",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "如何看待可穿戴设备给出的健康建议？",
+      "link": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+      "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩",
+      "publishedRaw": "Sat, 12 Dec 2026 15:53:54 +0800",
+      "ts": 1797062034000,
+      "date": "2026-12-12",
+      "source": "少数派",
+      "lang": "zh"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Work...",
+      "language": "JavaScript",
+      "stars": "37,635",
+      "starsToday": "1273",
+      "source": "GitHub Trending",
+      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型、数据存储与检索。"
+    },
+    {
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": "5,829",
+      "starsToday": "648",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Rust 项目，主要方向：网页 / 前端体验、开发框架或工具库。"
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号)...",
+      "language": "Python",
+      "stars": "23,740",
+      "starsToday": "926",
+      "source": "GitHub Trending",
+      "chineseMeaning": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE..."
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AG...",
+      "language": "Go",
+      "stars": "38,834",
+      "starsToday": "1068",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Go 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "stars": "2,166",
+      "starsToday": "108",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Lua 项目，用途需要打开仓库进一步查看。"
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "@pangram few more takes, mostly slop - https://t.co/idzmetKLfO - https://t.co/gr5TYflTbp...",
+      "summary": "@pangram few more takes, mostly slop - https://t.co/idzmetKLfO - https://t.co/gr5TYflTbp - https://t.co/Ce8d1Iz8Lk slop has always existed, the game...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2131621015105294557",
+      "publishedRaw": "2026-12-12T05:23:48.000Z",
+      "date": "2026-12-12",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "review drive https://t.co/a3BibEE9iL",
+      "summary": "review drive https://t.co/a3BibEE9iL",
+      "author": "",
+      "link": "https://x.com/swyx/status/2131536328760393744",
+      "publishedRaw": "2026-12-11T23:47:17.000Z",
+      "date": "2026-12-12",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "our ai tracker is here https://t.co/HTU80myqR0",
+      "summary": "our ai tracker is here https://t.co/HTU80myqR0",
+      "author": "",
+      "link": "https://x.com/swyx/status/2131522834652692482",
+      "publishedRaw": "2026-12-11T22:53:40.000Z",
+      "date": "2026-12-12",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "GPT-6.3 Astra answers well to time-based constraints. Try telling it \"Quick, I need this...",
+      "summary": "GPT-6.3 Astra answers well to time-based constraints. Try telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's...",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2131634402371518654",
+      "publishedRaw": "2026-12-12T06:17:00.000Z",
+      "date": "2026-12-12",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+      "summary": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2131602423676641488",
+      "publishedRaw": "2026-12-12T04:09:55.000Z",
+      "date": "2026-12-12",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的",
+      "summary": "想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的，平时跑的任务也不多，负载不大。 我目前大致了解了一下，感觉 NEC Express5800(迷你的)、HPE DL20Gen10、HPE DL380Gen10、HPE DL360Gen10 等，或者其他推荐的型号。 求朋...",
+      "link": "https://www.v2ex.com/t/1264068",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2026-12-12T02:34:10.000Z",
+      "date": "2026-12-12",
+      "points": 0,
+      "comments": 21,
+      "demandType": "工具选型",
+      "opportunity": "做细分场景榜单、决策助手或模板库。",
+      "score": 84
+    }
+  ],
+  "sourceWarnings": [
+    "Hacker News -> network error UND_ERR_CONNECT_TIMEOUT"
+  ],
+  "markdown": "# 科技日报 · 2026-12-13\n\n生成时间：2026-12-13 01:30:08（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [捷克政府因网络攻击关闭 IT 系统](https://www.solidot.org/story?sid=86151)\n\n- 来源：Solidot · 2026-12-13\n- 摘要：捷克政府因网络攻击关闭了它的 IT 系统。受影响的服务包括了 Citizen Portal、PVS 和 eDoklady。政府表示正努力恢复服务。所有涉及人口登记、身份证件、旅行文件及驾执的相关办理流程都暂时停止。捷克政府未确认攻击的类型或攻击者的身份，只是表示异常高的操作流量，入侵尝试的模式类似于 AI 工具的活动。\n\n### 2. [Dreamscape重现应用商店 Windows 11悄然复活Vista动态壁纸功能](https://www.cnbeta.com.tw/articles/tech/1590540.htm)\n\n- 来源：cnBeta · 2026-12-13\n- 摘要：微软正在为 Windows 11 悄悄测试动态壁纸功能，让桌面播放循环视频，并推出可在白天和夜晚自动切换壁纸的主题。微软新推出的 Dreamscape 壁纸的动画版本已经出现在 Microsoft Store 中，分别名为 Lucent、Shine、Spark 和 Lumen；像 Bluterra 这样的昼夜主题也以 Dynamic Themes 的名义上...\n\n### 3. [工程失误造就“戳不破”的气泡 可持续数天不破裂](https://www.cnbeta.com.tw/articles/science/1590538.htm)\n\n- 来源：cnBeta · 2026-12-13\n- 摘要：大多数气泡在重力等外力作用下几秒钟内就会破裂，但一支工程团队如今找到了一种让气泡数天不破的方法，秘诀竟是一个小小的蜂鸣器。这些气泡坚固到研究人员用针直接穿透也不会破裂，而且这一切完全出于意外。\n\n### 4. [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)\n\n- 来源：TechCrunch · 2026-12-13\n- 摘要：OpenAI reportedly missed most of its revenue targets in November.\n\n### 5. [Ledger tells Taproot users to move funds](https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds)\n\n- 来源：The Verge · 2026-12-13\n- 摘要：Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you us...\n\n### 6. [The best apps for tracking your reading and discovering new books](https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/)\n\n- 来源：TechCrunch · 2026-12-13\n- 摘要：There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.\n\n### 7. [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire)\n\n- 来源：The Verge · 2026-12-13\n- 摘要：Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his s...\n\n### 8. [领克预告首款量产性能 SUV，配车顶激光雷达](https://www.ithome.com/1/041/054.htm)\n\n- 来源：IT之家 · 2026-12-12\n- 摘要：IT之家 12 月 12 日消息，领克 900L 旗舰大七座 SUV 今晚发布，本次发布会还预告了一款新车 —— 首款量产性能 SUV。 预告视频显示了车身侧面设计，可以看到新车采用较为低趴的造型设计，车顶搭载激光雷达，预计支持高阶辅助驾驶功能。此外，该车前脸预计采用家族式设计语言。 目前，官方暂未公布新车的命名以及上市时间，IT之家也会持续关注并带来跟进...\n\n### 9. [FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录](https://www.ithome.com/1/041/053.htm)\n\n- 来源：IT之家 · 2026-12-12\n- 摘要：IT之家 12 月 12 日消息，12 月 12 日，2026 FIA 国际汽联年度颁奖盛典（FIA Awards）在上海西岸国际会展中心举行，这是该盛典首次落地中国。 据比亚迪官方透露，活动现场，FIA 主席穆罕默德 · 本 · 苏拉耶姆（ H.E . Mohammed Ben Sulayem）向比亚迪集团品牌及公关处总经理李云飞、仰望汽车总经理胡晓庆颁...\n\n### 10. [如何看待可穿戴设备给出的健康建议？](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)\n\n- 来源：少数派 · 2026-12-12\n- 摘要：自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩\n\n## GitHub 热点（5 个）\n\n### 1. [mksglu/context-mode](https://github.com/mksglu/context-mode)\n\n- 元信息：JavaScript · Stars 37,635 · Today +1273 · GitHub Trending\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型、数据存储与检索。\n- 原文简介：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Work...\n\n### 2. [zed-industries/gpui](https://github.com/zed-industries/gpui)\n\n- 元信息：Rust · Stars 5,829 · Today +648 · GitHub Trending\n- 中文释义：Rust 项目，主要方向：网页 / 前端体验、开发框架或工具库。\n- 原文简介：A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀\n\n### 3. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)\n\n- 元信息：Python · Stars 23,740 · Today +926 · GitHub Trending\n- 中文释义：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE...\n- 原文简介：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号)...\n\n### 4. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)\n\n- 元信息：Go · Stars 38,834 · Today +1068 · GitHub Trending\n- 中文释义：Go 项目，主要方向：AI / 大模型。\n- 原文简介：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AG...\n\n### 5. [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)\n\n- 元信息：Lua · Stars 2,166 · Today +108 · GitHub Trending\n- 中文释义：Lua 项目，用途需要打开仓库进一步查看。\n\n## AI Builders 动态（5 条）\n\n### 1. [@pangram few more takes, mostly slop - https://t.co/idzmetKLfO - https://t.co/gr5TYflTbp...](https://x.com/swyx/status/2131621015105294557)\n\n- 来源：follow-builders X · 2026-12-12\n- 摘要：@pangram few more takes, mostly slop - https://t.co/idzmetKLfO - https://t.co/gr5TYflTbp - https://t.co/Ce8d1Iz8Lk slop has always existed, the game...\n\n### 2. [review drive https://t.co/a3BibEE9iL](https://x.com/swyx/status/2131536328760393744)\n\n- 来源：follow-builders X · 2026-12-12\n- 摘要：review drive https://t.co/a3BibEE9iL\n\n### 3. [our ai tracker is here https://t.co/HTU80myqR0](https://x.com/swyx/status/2131522834652692482)\n\n- 来源：follow-builders X · 2026-12-12\n- 摘要：our ai tracker is here https://t.co/HTU80myqR0\n\n### 4. [GPT-6.3 Astra answers well to time-based constraints. Try telling it \"Quick, I need this...](https://x.com/thsottiaux/status/2131634402371518654)\n\n- 来源：follow-builders X · 2026-12-12\n- 摘要：GPT-6.3 Astra answers well to time-based constraints. Try telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's...\n\n### 5. [Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj](https://x.com/thsottiaux/status/2131602423676641488)\n\n- 来源：follow-builders X · 2026-12-12\n- 摘要：Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj\n\n## 今日需求雷达（1 条）\n\n### 1. [想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的](https://www.v2ex.com/t/1264068)\n\n- 需求强度：84/100\n- 痛点类型：工具选型\n- 产品机会：做细分场景榜单、决策助手或模板库。\n- 来源：V2EX · 问与答 · 2026-12-12\n- 原文摘要：想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的，平时跑的任务也不多，负载不大。 我目前大致了解了一下，感觉 NEC Express5800(迷你的)、HPE DL20Gen10、HPE DL380Gen10、HPE DL360Gen10 等，或者其他推荐的型号。 求朋...\n\n## 过滤统计\n\n- 推广/优惠码条目：33 条\n- 摘要样板清洗：213 条\n\n## 数据源提示\n\n- Hacker News -> network error UND_ERR_CONNECT_TIMEOUT\n",
+  "notification": {
+    "attempted": true,
+    "delivered": true
+  }
+}
