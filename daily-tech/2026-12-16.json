@@ -1,0 +1,863 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16 06:23:03",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "generatedBy": "github-actions-schedule",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 5,
+  "sourceCounts": {
+    "IT之家": 2,
+    "Solidot": 2,
+    "cnBeta": 2,
+    "TechCrunch": 1,
+    "The Verge": 1,
+    "Ars Technica": 1,
+    "CNET": 1
+  },
+  "sourcesUsed": 7,
+  "availableSources": 17,
+  "relaxedPerSourceCap": false,
+  "filterStats": {
+    "promo": {
+      "count": 17,
+      "bySource": {
+        "The Verge": 1,
+        "Wired": 15,
+        "cnBeta": 1
+      },
+      "items": [
+        {
+          "source": "The Verge",
+          "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+          "link": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+          "reason": "title matched \\bblack\\s+friday\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "TurboTax Full Service Coupons This December 2026",
+          "link": "https://www.wired.com/story/turbotax-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "20% Off Sephora Promo Code | December 2026",
+          "link": "https://www.wired.com/story/sephora-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Valvoline Coupons and Promo Codes for December 2026",
+          "link": "https://www.wired.com/story/valvoline-coupons/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Google Workspace Promo Codes: 14% Off for December 2026",
+          "link": "https://www.wired.com/story/google-workspace-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Disney Plus Discount Codes: 52% Off December 2026",
+          "link": "https://www.wired.com/story/disney-plus-discounts/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "30% Off Canon Promo Codes | December 2026",
+          "link": "https://www.wired.com/story/canon-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "B&H Photo Promo Codes and Deals This December 2026",
+          "link": "https://www.wired.com/story/bh-photo-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Columbia Promo Codes: 15% Off | December 2026",
+          "link": "https://www.wired.com/story/columbia-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
+          "link": "https://www.wired.com/story/hr-block-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Litter-Robot Promo Codes: Up to $150 Off",
+          "link": "https://www.wired.com/story/litter-robot-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Altra Running Promo Codes: 10% Off December 2026",
+          "link": "https://www.wired.com/story/altra-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "20% Off Samsung Promo Code | December 2026",
+          "link": "https://www.wired.com/story/samsung-promo-codes/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Design Within Reach Promo Codes: 30% Off | December 2026",
+          "link": "https://www.wired.com/story/design-within-reach-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
+          "link": "https://www.wired.com/story/legalzoom-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
+          "link": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
+          "reason": "summary matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "cnBeta",
+          "title": "名创优品被曝员工“倒贴上班”：自费冲业绩，部分全职员工无社保",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1590842.htm",
+          "reason": "summary matched 优惠券"
+        }
+      ]
+    },
+    "boilerplate": {
+      "count": 214,
+      "bySource": {
+        "IT之家": 4,
+        "少数派": 10,
+        "GitHub Blog": 10,
+        "InfoQ 中文": 20,
+        "爱范儿": 20,
+        "cnBeta": 150
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "九州风神推出 CH170 PLUS UES 机箱：双侧板快拆设计，349 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "泰坦军团推出“27Q22”27 英寸显示器：2K 210Hz / 720P 420Hz 双模，810 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "“没有 Flyme 的魅族手机”魅蓝 30 今日开售：Helio G99 处理器，首发 899 元起",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "长城推出海王星 H1 机箱：无立柱双面玻璃结构、兼容 360mm 水冷，159 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "这个跨年夜，来贵阳和科技一起过节",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：vivo 发布 vivo S70 系列新机等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派评 | 近期值得关注的 App",
+          "removed": [
+            "下载少数派客户端[\\s\\S]*$"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Update on the May 2026 GitHub security incident",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "GitHub availability report: November 2026",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Creative coding from algoraves to quantum computing",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "12 years of the GitHub Security Bug Bounty program",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Secure your repository in two minutes with gh secure",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "把 AI 塞进原有的研发流程，就能提效吗？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "淘天 SRE Agent：长程任务后训练实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "成为 Snowflake Data Superhero 的三年，我收获了什么",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "ToolCall 不是授权：工具型 Agent 执行边界的工程化落地｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从一次越界实验，看亚马逊云科技如何重做 AI 安全",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI Agent 如何进入实时交易系统：货拉拉的三个实践与一套工程方法论",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "谷歌发布 A2UI 1.0，支持面向智能体界面的双向函数调用",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "“黄仁勋、扎克伯格不懂AI”，Amodei把硅谷仇恨值拉满了，但他不在乎",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "50多年编程神作遭 AI 疯狂纠错，88岁图灵奖得主被迫“闭门谢客”：“我永远也追不上了”",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AWS 重新推出 Amplify：集成 Postgres、支持智能体部署的全栈平台",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "PgBouncer、HAProxy、Envoy 各管一段，Datadog 决定自己造一个 PostgreSQL 代理",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "Apple Watch，苹果第一个被抵制的 AI 硬件",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "苹果 visionOS 27.4 开发者预览版 Beta 发布",
+      "link": "https://www.ithome.com/1/042/521.htm",
+      "summary": "IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），本次更新距离上次发布 Beta/RC 间隔 8 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布...",
+      "publishedRaw": "Tue, 15 Dec 2026 18:15:39 GMT",
+      "ts": 1797358539000,
+      "date": "2026-12-16",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "死亡星系周围仍然有大量气体",
+      "link": "https://www.solidot.org/story?sid=86177",
+      "summary": "天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体。这个名为 RUBIES-UDS-QG-z7 的星系，在宇宙诞生仅约 7 亿年时，就已造出大量恒星，迅速成长为一个大质量星系，却又早早停了下来。天文学家把这类星系称为静止星系，也常形容它们已经死亡。然而阿塔卡玛大型毫米及次毫米波阵列（ALMA）的观测显示，这个星系附近仍有充足的造...",
+      "publishedRaw": "Wed, 16 Dec 2026 00:50:22 +0800",
+      "ts": 1797353422000,
+      "date": "2026-12-16",
+      "source": "Solidot",
+      "lang": "zh"
+    },
+    {
+      "title": "Google发布Lyria 4音乐生成模型 可生成五分钟曲目",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590942.htm",
+      "summary": "Google DeepMind今年一直在持续改进其Lyria系列音乐生成模型。今年2月，Google推出Lyria 3，可生成30秒的曲目，并能借助Nano Banana制作自定义封面图。3月，Google发布Lyria 3 Pro，将曲目时长提升至三分钟，为用户提供更多创作控制与定制选项。",
+      "publishedRaw": "Tue, 15 Dec 2026 18:03:39 GMT",
+      "ts": 1797357819000,
+      "date": "2026-12-16",
+      "source": "cnBeta",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+          "source": "The Verge",
+          "date": "2026-12-16",
+          "score": 0.133,
+          "bigram": 0.267,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": [
+            "launch"
+          ]
+        },
+        {
+          "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+          "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+          "source": "Ars Technica",
+          "date": "2026-12-16",
+          "score": 0.137,
+          "bigram": 0.274,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": [
+            "launch"
+          ]
+        },
+        {
+          "title": "Google’s Latest AI Music Model Gives You More Control",
+          "link": "https://www.cnet.com/tech/services-and-software/googles-latest-ai-music-model-lyria-4/",
+          "source": "CNET",
+          "date": "2026-12-16",
+          "score": 0.226,
+          "bigram": 0.152,
+          "keyword": 0.167,
+          "entity": 0.5,
+          "reason": "none",
+          "topics": [
+            "launch"
+          ]
+        },
+        {
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "source": "Hacker News",
+          "date": "2026-12-16",
+          "score": 0.076,
+          "bigram": 0.152,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "different-topic",
+          "topics": [
+            "launch",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "苹果 macOS 27.4 开发者预览版 Beta 发布",
+      "link": "https://www.ithome.com/1/042/520.htm",
+      "summary": "IT之家 12 月 16 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.4 开发者预览版 Beta 更新（内部版本号：26D5036g），本次更新距离上次发布 Beta/RC 间隔 8 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划...",
+      "publishedRaw": "Tue, 15 Dec 2026 18:15:39 GMT",
+      "ts": 1797358539000,
+      "date": "2026-12-16",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "超强厄尔尼诺对中国 2027 年的气候意味着什么",
+      "link": "https://www.solidot.org/story?sid=86176",
+      "summary": "正在发生的超强厄尔尼诺事件对中国 2027 年的气候意味着什么？厄尔尼诺发生时，赤道中东太平洋海表温度异常升高，海洋向大气释放更多热量，会对全球变暖起到“火上浇油”的作用。厄尔尼诺释放热量需要一定时间，全球平均气温对厄尔尼诺的响应通常存在3-6个月的滞后，因此当厄尔尼诺事件在年底达到峰值时，全球平均温度异常的峰值会在次年出现。对于中国而言，需要关注 202...",
+      "publishedRaw": "Wed, 16 Dec 2026 00:45:14 +0800",
+      "ts": 1797353114000,
+      "date": "2026-12-16",
+      "source": "Solidot",
+      "lang": "zh"
+    },
+    {
+      "title": "Meta旗下Muse人工智能助手推出Windows桌面版",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1590948.htm",
+      "summary": "Meta旗下备受关注的AI智能体Muse现已正式登陆Windows平台。用户可以直接从微软应用商店下载这款桌面应用，与Meta的Muse助手进行对话。Meta最早在10月就预告了Windows版Muse的到来，而此次正式上线距离该公司9月推出Mac版应用已过去数月。值得一提的是，Mac版是在Muse本体发布仅一周多后问世的。",
+      "publishedRaw": "Tue, 15 Dec 2026 19:30:35 GMT",
+      "ts": 1797363035000,
+      "date": "2026-12-16",
+      "source": "cnBeta",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "Muse AI now has a Windows app",
+          "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+          "source": "The Verge",
+          "date": "2026-12-16",
+          "score": 0.496,
+          "bigram": 0.391,
+          "keyword": 0.667,
+          "entity": 0.5,
+          "reason": "keyword+entity",
+          "topics": [
+            "launch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+      "link": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+      "publishedRaw": "Tue, 15 Dec 2026 17:25:56 +0000",
+      "ts": 1797355556000,
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "lang": "en",
+      "related": [
+        {
+          "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+          "link": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+          "source": "Wired",
+          "date": "2026-12-16",
+          "score": 0.588,
+          "bigram": 0.55,
+          "keyword": 0.375,
+          "entity": 1,
+          "reason": "keyword+entity",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NY...",
+      "publishedRaw": "2026-12-15T16:09:49-05:00",
+      "ts": 1797368989000,
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+      "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+      "summary": "Cases of the parasitic flies have tripled since the start of November.",
+      "publishedRaw": "Tue, 15 Dec 2026 19:44:38 +0000",
+      "ts": 1797363878000,
+      "date": "2026-12-16",
+      "source": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 16, #814",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-16-puzzle-814/",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #814 on Wednesday, Dec. 16, then all four answers.",
+      "publishedRaw": "2026-12-15T22:00:00Z",
+      "ts": 1797372000000,
+      "date": "2026-12-16",
+      "source": "CNET",
+      "lang": "en"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": "15,837",
+      "starsToday": "1689",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render...",
+      "language": "TypeScript",
+      "stars": "106,571",
+      "starsToday": "3188",
+      "source": "GitHub Trending",
+      "chineseMeaning": "TypeScript 项目，主要方向：AI / 大模型、多媒体生成与处理、网页 / 前端体验。"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": "272,967",
+      "starsToday": "671",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": "13,906",
+      "starsToday": "1215",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Rust 项目，可理解为：围绕“Minecraft 26.3 rewritten in Rust.”的开源项目。"
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resource...",
+      "language": "TypeScript",
+      "stars": "17,249",
+      "starsToday": "2655",
+      "source": "GitHub Trending",
+      "chineseMeaning": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images..."
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was need...",
+      "summary": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed https://t.co/WAfPhKiK1c https://t.co/IjpZa1kh8N",
+      "author": "",
+      "link": "https://x.com/swyx/status/2132643502832169199",
+      "publishedRaw": "2026-12-15T01:06:48.000Z",
+      "date": "2026-12-15",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "@pangram https://t.co/ZaaWNNZSXx",
+      "summary": "@pangram https://t.co/ZaaWNNZSXx",
+      "author": "",
+      "link": "https://x.com/swyx/status/2132584322570076506",
+      "publishedRaw": "2026-12-14T21:11:38.000Z",
+      "date": "2026-12-15",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "@trq212 @thsottiaux @xQc oh it was more complicated than a simple switch it looks like. d...",
+      "summary": "@trq212 @thsottiaux @xQc oh it was more complicated than a simple switch it looks like. different strengths https://t.co/yeMBVGOaQr",
+      "author": "",
+      "link": "https://x.com/swyx/status/2132549247279218938",
+      "publishedRaw": "2026-12-14T18:52:16.000Z",
+      "date": "2026-12-15",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assis...",
+      "summary": "🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE a...",
+      "author": "",
+      "link": "https://x.com/joshwoodward/status/2132521071551402326",
+      "publishedRaw": "2026-12-14T17:00:18.000Z",
+      "date": "2026-12-15",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "48 days later Narrator: It turns out, they indeed had locked in. https://t.co/0oFXZ7LY5T",
+      "summary": "48 days later Narrator: It turns out, they indeed had locked in. https://t.co/0oFXZ7LY5T",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2132579380165849579",
+      "publishedRaw": "2026-12-14T20:52:00.000Z",
+      "date": "2026-12-15",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "How to Disable Liquid Glass?",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=50908268",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-15T17:59:06Z",
+      "date": "2026-12-16",
+      "points": 2,
+      "comments": 1,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 71
+    },
+    {
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=50903238",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-15T10:40:41Z",
+      "date": "2026-12-15",
+      "points": 35,
+      "comments": 30,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "家主要购买烘干机，钱不多但是很让人生气啊",
+      "summary": "大家有见过那种衣服烘干机么，不是那种像洗衣机的，是一个无纺布的临时衣柜，里面放一个类似小太阳的设备吹暖气，这个衣柜也不大，一次放不了几件衣服烘干，真不明白直接放空调间不就好了么，一举两得，何必费那钱买设备又另外用电，京东上看了一下，评价购买的人还真不少，本人关注纯属无奈，东西不...",
+      "link": "https://www.v2ex.com/t/1264726",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-15T01:08:54.000Z",
+      "date": "2026-12-15",
+      "points": 0,
+      "comments": 156,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "AI 时代，人人都觉得自己行了感想",
+      "summary": "昨天下午组长和我面试了一个华东理工毕业 1 年多的后端开发，聊下来技术不咋地。但是始终 ai 词汇贯穿整个交谈过程。最后组长实在忍不了了，对着旁边拖地路过的阿姨问： 阿姨，你上次说你用 ai 给孙子做的网站咋样了？ 阿姨说： 挺好的，一下午就做好，孙子玩的可带劲。 然后组长回头...",
+      "link": "https://www.v2ex.com/t/1264729",
+      "source": "V2EX · 职场话题",
+      "publishedRaw": "2026-12-15T01:20:55.000Z",
+      "date": "2026-12-15",
+      "points": 0,
+      "comments": 115,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 85
+    },
+    {
+      "title": "我在杭州吃过的 32 家最好吃的店",
+      "summary": "来杭州差不多 11 年了，一直喜欢做的一个事情就是周末去找各种好吃的，踩了不少坑，虽说是美食荒漠，但也发现了不少好吃的，刚好这几天好几个小伙伴让我分享一下杭州好吃的汇总，那我来整理一下，欢迎收藏，等你下次来杭州的时候可以来吃，当然也非常推荐你告诉我好吃的！ 江浙菜 乔村二十八道...",
+      "link": "https://www.v2ex.com/t/1264752",
+      "source": "V2EX · 分享发现",
+      "publishedRaw": "2026-12-15T02:11:27.000Z",
+      "date": "2026-12-15",
+      "points": 0,
+      "comments": 88,
+      "demandType": "工具选型",
+      "opportunity": "做细分场景榜单、决策助手或模板库。",
+      "score": 85
+    }
+  ],
+  "sourceWarnings": [],
+  "markdown": "# 科技日报 · 2026-12-16\n\n生成时间：2026-12-16 06:23:03（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [苹果 visionOS 27.4 开发者预览版 Beta 发布](https://www.ithome.com/1/042/521.htm)\n\n- 来源：IT之家 · 2026-12-16\n- 摘要：IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），本次更新距离上次发布 Beta/RC 间隔 8 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布...\n\n### 2. [死亡星系周围仍然有大量气体](https://www.solidot.org/story?sid=86177)\n\n- 来源：Solidot · 2026-12-16\n- 摘要：天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体。这个名为 RUBIES-UDS-QG-z7 的星系，在宇宙诞生仅约 7 亿年时，就已造出大量恒星，迅速成长为一个大质量星系，却又早早停了下来。天文学家把这类星系称为静止星系，也常形容它们已经死亡。然而阿塔卡玛大型毫米及次毫米波阵列（ALMA）的观测显示，这个星系附近仍有充足的造...\n\n### 3. [Google发布Lyria 4音乐生成模型 可生成五分钟曲目](https://www.cnbeta.com.tw/articles/tech/1590942.htm)\n\n- 来源：cnBeta · 2026-12-16\n- 摘要：Google DeepMind今年一直在持续改进其Lyria系列音乐生成模型。今年2月，Google推出Lyria 3，可生成30秒的曲目，并能借助Nano Banana制作自定义封面图。3月，Google发布Lyria 3 Pro，将曲目时长提升至三分钟，为用户提供更多创作控制与定制选项。\n- 相关报道：[Google’s Lyria 4 lays out a song’s structure before generating it](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)、[Google announces Lyria 4 music AI with more \"creative control\"](https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/)、[Google’s Latest AI Music Model Gives You More Control](https://www.cnet.com/tech/services-and-software/googles-latest-ai-music-model-lyria-4/)、[Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)\n\n### 4. [苹果 macOS 27.4 开发者预览版 Beta 发布](https://www.ithome.com/1/042/520.htm)\n\n- 来源：IT之家 · 2026-12-16\n- 摘要：IT之家 12 月 16 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.4 开发者预览版 Beta 更新（内部版本号：26D5036g），本次更新距离上次发布 Beta/RC 间隔 8 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划....\n\n### 5. [超强厄尔尼诺对中国 2027 年的气候意味着什么](https://www.solidot.org/story?sid=86176)\n\n- 来源：Solidot · 2026-12-16\n- 摘要：正在发生的超强厄尔尼诺事件对中国 2027 年的气候意味着什么？厄尔尼诺发生时，赤道中东太平洋海表温度异常升高，海洋向大气释放更多热量，会对全球变暖起到“火上浇油”的作用。厄尔尼诺释放热量需要一定时间，全球平均气温对厄尔尼诺的响应通常存在3-6个月的滞后，因此当厄尔尼诺事件在年底达到峰值时，全球平均温度异常的峰值会在次年出现。对于中国而言，需要关注 202...\n\n### 6. [Meta旗下Muse人工智能助手推出Windows桌面版](https://www.cnbeta.com.tw/articles/tech/1590948.htm)\n\n- 来源：cnBeta · 2026-12-16\n- 摘要：Meta旗下备受关注的AI智能体Muse现已正式登陆Windows平台。用户可以直接从微软应用商店下载这款桌面应用，与Meta的Muse助手进行对话。Meta最早在10月就预告了Windows版Muse的到来，而此次正式上线距离该公司9月推出Mac版应用已过去数月。值得一提的是，Mac版是在Muse本体发布仅一周多后问世的。\n- 相关报道：[Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app)\n\n### 7. [Tesla gets green light to sell its assisted-driving software across the EU](https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/)\n\n- 来源：TechCrunch · 2026-12-16\n- 摘要：The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.\n- 相关报道：[Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name](https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/)\n\n### 8. [The New York Times reaches AI licensing deal with Google](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)\n\n- 来源：The Verge · 2026-12-16\n- 摘要：The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NY...\n\n### 9. [Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge](https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/)\n\n- 来源：Ars Technica · 2026-12-16\n- 摘要：Cases of the parasitic flies have tripled since the start of November.\n\n### 10. [Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 16, #814](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-16-puzzle-814/)\n\n- 来源：CNET · 2026-12-16\n- 摘要：Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #814 on Wednesday, Dec. 16, then all four answers.\n\n## GitHub 热点（5 个）\n\n### 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)\n\n- 元信息：Python · Stars 15,837 · Today +1689 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Autonomous Hacking Agent for Red Team\n\n### 2. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)\n\n- 元信息：TypeScript · Stars 106,571 · Today +3188 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型、多媒体生成与处理、网页 / 前端体验。\n- 原文简介：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render...\n\n### 3. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)\n\n- 元信息：Python · Stars 272,967 · Today +671 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：The agent that grows with you\n\n### 4. [horizon-rust/horizon](https://github.com/horizon-rust/horizon)\n\n- 元信息：Rust · Stars 13,906 · Today +1215 · GitHub Trending\n- 中文释义：Rust 项目，可理解为：围绕“Minecraft 26.3 rewritten in Rust.”的开源项目。\n- 原文简介：Minecraft 26.3 rewritten in Rust.\n\n### 5. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)\n\n- 元信息：TypeScript · Stars 17,249 · Today +2655 · GitHub Trending\n- 中文释义：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images...\n- 原文简介：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resource...\n\n## AI Builders 动态（5 条）\n\n### 1. [6 months ago computer use was regarded as \"so slow\" that a new training paradigm was need...](https://x.com/swyx/status/2132643502832169199)\n\n- 来源：follow-builders X · 2026-12-15\n- 摘要：6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed https://t.co/WAfPhKiK1c https://t.co/IjpZa1kh8N\n\n### 2. [@pangram https://t.co/ZaaWNNZSXx](https://x.com/swyx/status/2132584322570076506)\n\n- 来源：follow-builders X · 2026-12-15\n- 摘要：@pangram https://t.co/ZaaWNNZSXx\n\n### 3. [@trq212 @thsottiaux @xQc oh it was more complicated than a simple switch it looks like. d...](https://x.com/swyx/status/2132549247279218938)\n\n- 来源：follow-builders X · 2026-12-15\n- 摘要：@trq212 @thsottiaux @xQc oh it was more complicated than a simple switch it looks like. different strengths https://t.co/yeMBVGOaQr\n\n### 4. [🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assis...](https://x.com/joshwoodward/status/2132521071551402326)\n\n- 来源：follow-builders X · 2026-12-15\n- 摘要：🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE a...\n\n### 5. [48 days later Narrator: It turns out, they indeed had locked in. https://t.co/0oFXZ7LY5T](https://x.com/thsottiaux/status/2132579380165849579)\n\n- 来源：follow-builders X · 2026-12-15\n- 摘要：48 days later Narrator: It turns out, they indeed had locked in. https://t.co/0oFXZ7LY5T\n\n## 今日需求雷达（5 条）\n\n### 1. [How to Disable Liquid Glass?](https://news.ycombinator.com/item?id=50908268)\n\n- 需求强度：71/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-16\n\n### 2. [Ask HN: How to interview a new Software Developer candidate in the AI age?](https://news.ycombinator.com/item?id=50903238)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-15\n\n### 3. [家主要购买烘干机，钱不多但是很让人生气啊](https://www.v2ex.com/t/1264726)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 生活 · 2026-12-15\n- 原文摘要：大家有见过那种衣服烘干机么，不是那种像洗衣机的，是一个无纺布的临时衣柜，里面放一个类似小太阳的设备吹暖气，这个衣柜也不大，一次放不了几件衣服烘干，真不明白直接放空调间不就好了么，一举两得，何必费那钱买设备又另外用电，京东上看了一下，评价购买的人还真不少，本人关注纯属无奈，东西不...\n\n### 4. [AI 时代，人人都觉得自己行了感想](https://www.v2ex.com/t/1264729)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 职场话题 · 2026-12-15\n- 原文摘要：昨天下午组长和我面试了一个华东理工毕业 1 年多的后端开发，聊下来技术不咋地。但是始终 ai 词汇贯穿整个交谈过程。最后组长实在忍不了了，对着旁边拖地路过的阿姨问： 阿姨，你上次说你用 ai 给孙子做的网站咋样了？ 阿姨说： 挺好的，一下午就做好，孙子玩的可带劲。 然后组长回头...\n\n### 5. [我在杭州吃过的 32 家最好吃的店](https://www.v2ex.com/t/1264752)\n\n- 需求强度：85/100\n- 痛点类型：工具选型\n- 产品机会：做细分场景榜单、决策助手或模板库。\n- 来源：V2EX · 分享发现 · 2026-12-15\n- 原文摘要：来杭州差不多 11 年了，一直喜欢做的一个事情就是周末去找各种好吃的，踩了不少坑，虽说是美食荒漠，但也发现了不少好吃的，刚好这几天好几个小伙伴让我分享一下杭州好吃的汇总，那我来整理一下，欢迎收藏，等你下次来杭州的时候可以来吃，当然也非常推荐你告诉我好吃的！ 江浙菜 乔村二十八道...\n\n## 过滤统计\n\n- 推广/优惠码条目：17 条\n- 摘要样板清洗：214 条\n",
+  "notification": {
+    "attempted": true,
+    "delivered": true
+  }
+}
