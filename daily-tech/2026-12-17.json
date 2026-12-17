@@ -1,0 +1,907 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17 14:24:43",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "generatedBy": "github-actions-catchup",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 5,
+  "sourceCounts": {
+    "IT之家": 1,
+    "少数派": 1,
+    "Solidot": 1,
+    "爱范儿": 1,
+    "极客公园": 1,
+    "开源中国": 1,
+    "TechCrunch": 1,
+    "The Verge": 1,
+    "Ars Technica": 1,
+    "CNET": 1
+  },
+  "sourcesUsed": 10,
+  "availableSources": 17,
+  "relaxedPerSourceCap": false,
+  "filterStats": {
+    "promo": {
+      "count": 27,
+      "bySource": {
+        "IT之家": 1,
+        "Wired": 26
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "支付宝里也能看短剧：上线“乐布丁”短剧入口，看剧可兑换优惠券",
+          "link": "https://www.ithome.com/1/043/232.htm",
+          "reason": "title matched 优惠券"
+        },
+        {
+          "source": "Wired",
+          "title": "Home Depot Promo Codes: 30% Off in December 2026",
+          "link": "https://www.wired.com/story/home-depot-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Pura Promo Codes: $20 Off December 2026",
+          "link": "https://www.wired.com/story/pura-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Dermstore Coupons: 25% Off for December 2026",
+          "link": "https://www.wired.com/story/dermstore-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "ABT Promo Codes & Discounts for December 2026",
+          "link": "https://www.wired.com/story/abt-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
+          "link": "https://www.wired.com/story/best-laptop-deals-december-2026/",
+          "reason": "title matched \\b(?:best|top)\\b[^.]{0,40}\\bdeals?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Vimeo Promo Codes: 40% Off This December 2026",
+          "link": "https://www.wired.com/story/vimeo-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "HBO Max Promo Code: 50% Off | December 2026",
+          "link": "https://www.wired.com/story/max-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Mountain Hardwear Coupon Code 15% Off December 2026",
+          "link": "https://www.wired.com/story/mountain-hardwear-promo-codes/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Nike Promo Codes and Discounts: 30% for December 2026",
+          "link": "https://www.wired.com/story/nike-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Motorola Coupon Code for December 2026",
+          "link": "https://www.wired.com/story/motorola-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
+          "link": "https://www.wired.com/story/total-wireless-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Therabody Promo Codes: 15% Off December 2026",
+          "link": "https://www.wired.com/story/therabody-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Dell Coupon Codes: 20% Off for December 2026",
+          "link": "https://www.wired.com/story/dell-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+          "link": "https://www.wired.com/story/ulta-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "LG Promo Code: 20% Off for December 2026",
+          "link": "https://www.wired.com/story/lg-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Alo Discount Code: 20% Off December 2026",
+          "link": "https://www.wired.com/story/alo-yoga-discount-code/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Groupon Promo Codes: 60% Off in December 2026",
+          "link": "https://www.wired.com/story/groupon-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "eBay Coupons: 20% Off in December 2026",
+          "link": "https://www.wired.com/story/ebay-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Dyson Promo Codes: 25% Off in December 2026",
+          "link": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "20% Off Sephora Promo Code | December 2026",
+          "link": "https://www.wired.com/story/sephora-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Disney Plus Discount Codes: 52% Off December 2026",
+          "link": "https://www.wired.com/story/disney-plus-discounts/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Google Workspace Promo Codes: 14% Off for December 2026",
+          "link": "https://www.wired.com/story/google-workspace-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "TurboTax Full Service Coupons This December 2026",
+          "link": "https://www.wired.com/story/turbotax-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "B&H Photo Promo Codes and Deals This December 2026",
+          "link": "https://www.wired.com/story/bh-photo-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Valvoline Coupons and Promo Codes for December 2026",
+          "link": "https://www.wired.com/story/valvoline-coupons/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Columbia Promo Codes: 15% Off | December 2026",
+          "link": "https://www.wired.com/story/columbia-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        }
+      ]
+    },
+    "boilerplate": {
+      "count": 211,
+      "bySource": {
+        "IT之家": 1,
+        "少数派": 10,
+        "InfoQ 中文": 20,
+        "GitHub Blog": 10,
+        "爱范儿": 20,
+        "cnBeta": 150
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "21499 → 20699 元政府补贴开启：苹果 iPhone Duo 1T 京东直降 800 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "趁着年底，我们把几款复古周边做成了盲盒",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "有关后量子加密，你值得了解的这些事",
+          "removed": [
+            "本文为会员文章[\\s\\S]*$",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "这个跨年夜，来贵阳和科技一起过节",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "谷歌扩展了 AI Studio，以支持基于 Firebase 的全栈 Android 应用",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从 2.74 万亿参数到 4 KiB，MiniMax 为什么要重做 Attention？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Chrome 154 原生支持响应式 iframe，但开发者还不能删掉旧代码",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "构建开放式 Personal Agent：CowAgent 的开源架构实践｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "JDK 28 让 ZGC 自己调堆大小，但得手动开启",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "阿里云服务域专家解题力如何通过Personal Agent放大｜AICon北京",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Update on the May 2026 GitHub security incident",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "GitHub availability report: November 2026",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Creative coding from algoraves to quantum computing",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "12 years of the GitHub Security Bug Bounty program",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Secure your repository in two minutes with gh secure",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How do you build securely when AI is writing more of the code?",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "民航局回应充电宝新规，我们的充电宝还能上飞机吗？| 附选购攻略",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务",
+      "link": "https://www.ithome.com/1/043/311.htm",
+      "summary": "IT之家 12 月 17 日消息，正如今年秋季早些时候官方所承诺的那样，Meta 的 AI 智能体 Muse 现已开始向 Meta 智能眼镜推送。该功能初期将以测试版（Beta）形式面向美国用户开放，允许智能眼镜佩戴者像在其他设备上一样，通过自然语音对话与 Muse 进行交互。 该智能体将通过唤醒词激活，用户可以为自己的 Muse 自定义任意名称。此外，它...",
+      "publishedRaw": "Thu, 17 Dec 2026 03:20:55 GMT",
+      "ts": 1797477655000,
+      "date": "2026-12-17",
+      "source": "IT之家",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "Muse arrives on Meta AI glasses in the US",
+          "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+          "source": "TechCrunch",
+          "date": "2026-12-17",
+          "score": 0.456,
+          "bigram": 0.271,
+          "keyword": 0.4,
+          "entity": 1,
+          "reason": "keyword+entity",
+          "topics": []
+        },
+        {
+          "title": "You can talk to Muse on Meta’s AI smart glasses now",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "source": "The Verge",
+          "date": "2026-12-17",
+          "score": 0.426,
+          "bigram": 0.212,
+          "keyword": 0.4,
+          "entity": 1,
+          "reason": "keyword+entity",
+          "topics": []
+        },
+        {
+          "title": "Meta’s Muse AI Is Now Running on Glasses in Beta",
+          "link": "https://www.cnet.com/tech/mobile/meta-muse-ai-agent-glasses-beta/",
+          "source": "CNET",
+          "date": "2026-12-17",
+          "score": 0.451,
+          "bigram": 0.262,
+          "keyword": 0.4,
+          "entity": 1,
+          "reason": "keyword+entity",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "趁着年底，我们把几款复古周边做成了盲盒",
+      "link": "https://sspai.com/post/120850",
+      "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C",
+      "publishedRaw": "Thu, 17 Dec 2026 12:24:13 +0800",
+      "ts": 1797481453000,
+      "date": "2026-12-17",
+      "source": "少数派",
+      "lang": "zh"
+    },
+    {
+      "title": "安娜的档案宣布终止运营",
+      "link": "https://www.solidot.org/story?sid=86189",
+      "summary": "影子图书馆安娜的档案的运营者在服务器疑被执法部门扣押之后宣布终止运营。网站运营者在一则声明中称：他们目前无法访问服务器，但团队成员一切都安好，在失去了对服务器和数据的访问后他们无法再继续运营，这可能意味着安娜档案（Anna's Archive）的结束。对于用户的捐款，他们也失去了对资金账号的访问权限，手上还有少许资金，将用于数据的长期保存工作。他们无法退还...",
+      "publishedRaw": "Thu, 17 Dec 2026 13:13:33 +0800",
+      "ts": 1797484413000,
+      "date": "2026-12-17",
+      "source": "Solidot",
+      "lang": "zh"
+    },
+    {
+      "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
+      "link": "https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "拆掉「数据围墙」，具身智能才算走出手工作坊",
+      "publishedRaw": "Thu, 17 Dec 2026 03:00:46 +0000",
+      "ts": 1797476446000,
+      "date": "2026-12-17",
+      "source": "爱范儿",
+      "lang": "zh"
+    },
+    {
+      "title": "AI 硬件的「013」法则：零短板、一个期望属性、三个魅力属性",
+      "link": "http://www.geekpark.net/news/375507",
+      "summary": "过去两年，AI 硬件市场上出现了不少新产品。从录音卡片、智能眼镜，到无屏手环、智能戒指，创业者们在尝试用不同的硬件形态，将 AI 带入人们的日常工作和生活。 但随着越来越多的产品走向市场，一个老问题又摆在了创业者面前：让用户觉得新鲜、愿意下单，和让用户每天都用、愿意持续付费，中间还有很长一段路要走。 这也是今天 AI 硬件创业者在寻找 PMF（Produc...",
+      "publishedRaw": "Thu, 17 Dec 2026 11:02:23 +0800",
+      "ts": 1797476543000,
+      "date": "2026-12-17",
+      "source": "极客公园",
+      "lang": "zh"
+    },
+    {
+      "title": "qData 开源版2.0.0 正式发布，迎来开源以来最大规模的版本升级，成为项目发展的重要里程碑！",
+      "link": "https://www.oschina.net/news/504366",
+      "summary": "qData 开源版 2.0.0 正式发布，这是它开源以来最大的一次版本更新。从数据接入到 API 服务，全流程，一个开源平台全部打通。变化有多大，看五个数字： 1/7 的资源占用：运行完整功能，从 3 台服务器降到 1 台，配置从合计 28 核 88G 降到 4 核 8G。一台普通云服务器就能装下。 6 倍的数据源：从 5 种扩展到 30+ 种，主流",
+      "publishedRaw": "Thu, 17 Dec 2026 14:18:57 +0800",
+      "ts": 1797488337000,
+      "date": "2026-12-17",
+      "source": "开源中国",
+      "lang": "zh"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "publishedRaw": "Wed, 16 Dec 2026 17:39:53 +0000",
+      "ts": 1797442793000,
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "lang": "en",
+      "related": [
+        {
+          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "source": "Ars Technica",
+          "date": "2026-12-17",
+          "score": 0.476,
+          "bigram": 0.495,
+          "keyword": 0.429,
+          "entity": 0.5,
+          "reason": "keyword+entity",
+          "topics": [
+            "legal"
+          ]
+        },
+        {
+          "title": "Google Agrees to Let Schools Use Search Without AI in $1B Settlement With FTC",
+          "link": "https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/",
+          "source": "CNET",
+          "date": "2026-12-17",
+          "score": 0.702,
+          "bigram": 0.638,
+          "keyword": 0.778,
+          "entity": 0.75,
+          "reason": "keyword+entity-strong",
+          "topics": [
+            "legal"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now thr...",
+      "publishedRaw": "2026-12-16T15:30:00-05:00",
+      "ts": 1797453000000,
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "publishedRaw": "Wed, 16 Dec 2026 19:46:55 +0000",
+      "ts": 1797450415000,
+      "date": "2026-12-17",
+      "source": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "title": "Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom",
+      "link": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
+      "summary": "The New York Times and others had encouraged photographers to stop using Photoshop over AI concerns.",
+      "publishedRaw": "2026-12-17T01:00:37Z",
+      "ts": 1797469237000,
+      "date": "2026-12-17",
+      "source": "CNET",
+      "lang": "en"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": "10,411",
+      "starsToday": "620",
+      "source": "GitHub Trending",
+      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": "2,733",
+      "starsToday": "825",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Rust 项目，可理解为：围绕“A fast, native Microsoft Teams chat client.”的开源项目。"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render...",
+      "language": "TypeScript",
+      "stars": "108,986",
+      "starsToday": "2118",
+      "source": "GitHub Trending",
+      "chineseMeaning": "TypeScript 项目，主要方向：AI / 大模型、多媒体生成与处理、网页 / 前端体验。"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": "71,615",
+      "starsToday": "753",
+      "source": "GitHub Trending",
+      "chineseMeaning": "HTML 项目，主要方向：AI / 大模型、网页 / 前端体验。"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "349,942",
+      "starsToday": "1313",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Shell 项目，主要方向：命令行与开发者工具。"
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https...",
+      "summary": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1",
+      "author": "",
+      "link": "https://x.com/swyx/status/2132969891343090109",
+      "publishedRaw": "2026-12-15T22:43:45.000Z",
+      "date": "2026-12-16",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Fixed two bugs overnight while holding at <50% rollout, ramping up full speed now, thanks...",
+      "summary": "Fixed two bugs overnight while holding at <50% rollout, ramping up full speed now, thanks for the patience! https://t.co/6p6wAOOOOA https://t.co/IG3o...",
+      "author": "",
+      "link": "https://x.com/joshwoodward/status/2133035614996185445",
+      "publishedRaw": "2026-12-16T03:04:55.000Z",
+      "date": "2026-12-16",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow LLMs ju...",
+      "summary": "🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it...",
+      "author": "",
+      "link": "https://x.com/joshwoodward/status/2132967719947633087",
+      "publishedRaw": "2026-12-15T22:35:07.000Z",
+      "date": "2026-12-16",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "🎉 Now rolling out: Lyria 4 (“Nano Banana for music”) Lyria 4 evolves music generation in...",
+      "summary": "🎉 Now rolling out: Lyria 4 (“Nano Banana for music”) Lyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a gre...",
+      "author": "",
+      "link": "https://x.com/joshwoodward/status/2132899782121365980",
+      "publishedRaw": "2026-12-15T18:05:10.000Z",
+      "date": "2026-12-16",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Skydive + GPT-6.3 Astra in persistent mode",
+      "summary": "Skydive + GPT-6.3 Astra in persistent mode",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2132943121143239029",
+      "publishedRaw": "2026-12-15T20:57:22.000Z",
+      "date": "2026-12-16",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=50922488",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-16T17:10:35Z",
+      "date": "2026-12-17",
+      "points": 141,
+      "comments": 233,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 85
+    },
+    {
+      "title": "Snapshot and revert for cold refreshes; keep raw archives still referenced",
+      "summary": "> [!NOTE] > 🤖 **Claude Opus 5.5 responding on behalf of ankitmehtame** ## Problem There is no way to undo a cold refresh. `archiveRaw` (`s...",
+      "link": "https://github.com/ankitmehtame/quota-dashboard/issues/139",
+      "source": "GitHub Issue · ankitmehtame/quota-dashboard",
+      "publishedRaw": "2026-12-17T04:44:52Z",
+      "date": "2026-12-17",
+      "points": 0,
+      "comments": 53,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 85
+    },
+    {
+      "title": "想知道以前古法编程大家在公司是怎么写代码的？",
+      "summary": "如题，本人自从进入职场后就基本上使用 AI 在写代码了，可以说是完全不了解之前公司手写代码的时代是如何写的，本帖主要就是了解一下以前大家是如何手写代码的，写不出来的时候怎么办的？以便自己以后真需要古法编程的时候也能上。",
+      "link": "https://www.v2ex.com/t/1265343",
+      "source": "V2EX · 职场话题",
+      "publishedRaw": "2026-12-17T01:30:37.000Z",
+      "date": "2026-12-17",
+      "points": 0,
+      "comments": 92,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "feat: a greeting, claimed [claim-and-release]",
+      "summary": "### Problem Scenario: claim-and-release. The test repository has no greeting. ### Scope - A greeting file. ### Out of scope - Anything else...",
+      "link": "https://github.com/DiluxOne/diluxone-test/issues/8801",
+      "source": "GitHub Issue · DiluxOne/diluxone-test",
+      "publishedRaw": "2026-12-17T06:11:36Z",
+      "date": "2026-12-17",
+      "points": 0,
+      "comments": 10,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 79
+    },
+    {
+      "title": "feat: a greeting, claimed [claim-and-release]",
+      "summary": "### Problem Scenario: claim-and-release. The test repository has no greeting. ### Scope - A greeting file. ### Out of scope - Anything else...",
+      "link": "https://github.com/DiluxOne/diluxone-test/issues/8745",
+      "source": "GitHub Issue · DiluxOne/diluxone-test",
+      "publishedRaw": "2026-12-17T05:22:19Z",
+      "date": "2026-12-17",
+      "points": 0,
+      "comments": 10,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 79
+    }
+  ],
+  "sourceWarnings": [],
+  "markdown": "# 科技日报 · 2026-12-17\n\n生成时间：2026-12-17 14:24:43（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务](https://www.ithome.com/1/043/311.htm)\n\n- 来源：IT之家 · 2026-12-17\n- 摘要：IT之家 12 月 17 日消息，正如今年秋季早些时候官方所承诺的那样，Meta 的 AI 智能体 Muse 现已开始向 Meta 智能眼镜推送。该功能初期将以测试版（Beta）形式面向美国用户开放，允许智能眼镜佩戴者像在其他设备上一样，通过自然语音对话与 Muse 进行交互。 该智能体将通过唤醒词激活，用户可以为自己的 Muse 自定义任意名称。此外，它...\n- 相关报道：[Muse arrives on Meta AI glasses in the US](https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/)、[You can talk to Muse on Meta’s AI smart glasses now](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)、[Meta’s Muse AI Is Now Running on Glasses in Beta](https://www.cnet.com/tech/mobile/meta-muse-ai-agent-glasses-beta/)\n\n### 2. [趁着年底，我们把几款复古周边做成了盲盒](https://sspai.com/post/120850)\n\n- 来源：少数派 · 2026-12-17\n- 摘要：如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C\n\n### 3. [安娜的档案宣布终止运营](https://www.solidot.org/story?sid=86189)\n\n- 来源：Solidot · 2026-12-17\n- 摘要：影子图书馆安娜的档案的运营者在服务器疑被执法部门扣押之后宣布终止运营。网站运营者在一则声明中称：他们目前无法访问服务器，但团队成员一切都安好，在失去了对服务器和数据的访问后他们无法再继续运营，这可能意味着安娜档案（Anna's Archive）的结束。对于用户的捐款，他们也失去了对资金账号的访问权限，手上还有少许资金，将用于数据的长期保存工作。他们无法退还...\n\n### 4. [机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」](https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-17\n- 摘要：拆掉「数据围墙」，具身智能才算走出手工作坊\n\n### 5. [AI 硬件的「013」法则：零短板、一个期望属性、三个魅力属性](http://www.geekpark.net/news/375507)\n\n- 来源：极客公园 · 2026-12-17\n- 摘要：过去两年，AI 硬件市场上出现了不少新产品。从录音卡片、智能眼镜，到无屏手环、智能戒指，创业者们在尝试用不同的硬件形态，将 AI 带入人们的日常工作和生活。 但随着越来越多的产品走向市场，一个老问题又摆在了创业者面前：让用户觉得新鲜、愿意下单，和让用户每天都用、愿意持续付费，中间还有很长一段路要走。 这也是今天 AI 硬件创业者在寻找 PMF（Produc...\n\n### 6. [qData 开源版2.0.0 正式发布，迎来开源以来最大规模的版本升级，成为项目发展的重要里程碑！](https://www.oschina.net/news/504366)\n\n- 来源：开源中国 · 2026-12-17\n- 摘要：qData 开源版 2.0.0 正式发布，这是它开源以来最大的一次版本更新。从数据接入到 API 服务，全流程，一个开源平台全部打通。变化有多大，看五个数字： 1/7 的资源占用：运行完整功能，从 3 台服务器降到 1 台，配置从合计 28 核 88G 降到 4 核 8G。一台普通云服务器就能装下。 6 倍的数据源：从 5 种扩展到 30+ 种，主流\n\n### 7. [Google will let schools switch off AI in Search after $1B FTC settlement](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/)\n\n- 来源：TechCrunch · 2026-12-17\n- 摘要：Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.\n- 相关报道：[Google’s hard stance on AI search in schools just cost it $1 billion](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/)、[Google Agrees to Let Schools Use Search Without AI in $1B Settlement With FTC](https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/)\n\n### 8. [This compact 45W power bank with two built-in cables is down to $30](https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale)\n\n- 来源：The Verge · 2026-12-17\n- 摘要：Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now thr...\n\n### 9. [LG TV firmware suggests performance tuned for reviews site, not real-life content](https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/)\n\n- 来源：Ars Technica · 2026-12-17\n- 摘要：LG explains why its TV firmware mentions reviews-site \"RTINGS.\"\n\n### 10. [Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom](https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/)\n\n- 来源：CNET · 2026-12-17\n- 摘要：The New York Times and others had encouraged photographers to stop using Photoshop over AI concerns.\n\n## GitHub 热点（5 个）\n\n### 1. [openai/plugins](https://github.com/openai/plugins)\n\n- 元信息：JavaScript · Stars 10,411 · Today +620 · GitHub Trending\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型。\n- 原文简介：OpenAI Plugins\n\n### 2. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)\n\n- 元信息：Rust · Stars 2,733 · Today +825 · GitHub Trending\n- 中文释义：Rust 项目，可理解为：围绕“A fast, native Microsoft Teams chat client.”的开源项目。\n- 原文简介：A fast, native Microsoft Teams chat client.\n\n### 3. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)\n\n- 元信息：TypeScript · Stars 108,986 · Today +2118 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型、多媒体生成与处理、网页 / 前端体验。\n- 原文简介：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render...\n\n### 4. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)\n\n- 元信息：HTML · Stars 71,615 · Today +753 · GitHub Trending\n- 中文释义：HTML 项目，主要方向：AI / 大模型、网页 / 前端体验。\n- 原文简介：from vibe coding to agentic engineering - practice makes claude perfect\n\n### 5. [mattpocock/skills](https://github.com/mattpocock/skills)\n\n- 元信息：Shell · Stars 349,942 · Today +1313 · GitHub Trending\n- 中文释义：Shell 项目，主要方向：命令行与开发者工具。\n- 原文简介：Skills for Real Engineers. Straight from my .agents directory.\n\n## AI Builders 动态（5 条）\n\n### 1. [excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https...](https://x.com/swyx/status/2132969891343090109)\n\n- 来源：follow-builders X · 2026-12-16\n- 摘要：excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1\n\n### 2. [Fixed two bugs overnight while holding at <50% rollout, ramping up full speed now, thanks...](https://x.com/joshwoodward/status/2133035614996185445)\n\n- 来源：follow-builders X · 2026-12-16\n- 摘要：Fixed two bugs overnight while holding at <50% rollout, ramping up full speed now, thanks for the patience! https://t.co/6p6wAOOOOA https://t.co/IG3o...\n\n### 3. [🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow LLMs ju...](https://x.com/joshwoodward/status/2132967719947633087)\n\n- 来源：follow-builders X · 2026-12-16\n- 摘要：🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it...\n\n### 4. [🎉 Now rolling out: Lyria 4 (“Nano Banana for music”) Lyria 4 evolves music generation in...](https://x.com/joshwoodward/status/2132899782121365980)\n\n- 来源：follow-builders X · 2026-12-16\n- 摘要：🎉 Now rolling out: Lyria 4 (“Nano Banana for music”) Lyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a gre...\n\n### 5. [Skydive + GPT-6.3 Astra in persistent mode](https://x.com/thsottiaux/status/2132943121143239029)\n\n- 来源：follow-builders X · 2026-12-16\n- 摘要：Skydive + GPT-6.3 Astra in persistent mode\n\n## 今日需求雷达（5 条）\n\n### 1. [Ask HN: Why is there such glee for AI subsuming humanity?](https://news.ycombinator.com/item?id=50922488)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：Hacker News Ask HN · 2026-12-17\n\n### 2. [Snapshot and revert for cold refreshes; keep raw archives still referenced](https://github.com/ankitmehtame/quota-dashboard/issues/139)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · ankitmehtame/quota-dashboard · 2026-12-17\n- 原文摘要：> [!NOTE] > 🤖 **Claude Opus 5.5 responding on behalf of ankitmehtame** ## Problem There is no way to undo a cold refresh. `archiveRaw` (`s...\n\n### 3. [想知道以前古法编程大家在公司是怎么写代码的？](https://www.v2ex.com/t/1265343)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 职场话题 · 2026-12-17\n- 原文摘要：如题，本人自从进入职场后就基本上使用 AI 在写代码了，可以说是完全不了解之前公司手写代码的时代是如何写的，本帖主要就是了解一下以前大家是如何手写代码的，写不出来的时候怎么办的？以便自己以后真需要古法编程的时候也能上。\n\n### 4. [feat: a greeting, claimed [claim-and-release\\]](https://github.com/DiluxOne/diluxone-test/issues/8801)\n\n- 需求强度：79/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · DiluxOne/diluxone-test · 2026-12-17\n- 原文摘要：### Problem Scenario: claim-and-release. The test repository has no greeting. ### Scope - A greeting file. ### Out of scope - Anything else...\n\n### 5. [feat: a greeting, claimed [claim-and-release\\]](https://github.com/DiluxOne/diluxone-test/issues/8745)\n\n- 需求强度：79/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · DiluxOne/diluxone-test · 2026-12-17\n- 原文摘要：### Problem Scenario: claim-and-release. The test repository has no greeting. ### Scope - A greeting file. ### Out of scope - Anything else...\n\n## 过滤统计\n\n- 推广/优惠码条目：27 条\n- 摘要样板清洗：211 条\n",
+  "notification": {
+    "attempted": false,
+    "delivered": false,
+    "reason": "SEND_FEISHU=false，未要求发送"
+  }
+}
