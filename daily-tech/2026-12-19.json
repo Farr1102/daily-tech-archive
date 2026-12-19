@@ -1,16 +1,17 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19 14:51:42",
+  "generatedAt": "2026-12-19 16:46:22",
   "timezone": "Asia/Shanghai",
   "timezoneLabel": "北京时间 UTC+8",
-  "generatedBy": "github-actions-catchup",
+  "generatedBy": "github-actions-schedule",
   "newsCount": 10,
   "githubCount": 5,
   "builderSignalCount": 5,
   "demandSignalCount": 5,
   "sourceCounts": {
     "IT之家": 2,
-    "爱范儿": 2,
+    "少数派": 1,
+    "爱范儿": 1,
     "极客公园": 1,
     "cnBeta": 1,
     "TechCrunch": 1,
@@ -18,7 +19,7 @@
     "Ars Technica": 1,
     "CNET": 1
   },
-  "sourcesUsed": 8,
+  "sourcesUsed": 9,
   "availableSources": 17,
   "relaxedPerSourceCap": false,
   "filterStats": {
@@ -84,27 +85,27 @@
         },
         {
           "source": "Wired",
-          "title": "Vimeo Promo Codes: 40% Off This December 2026",
-          "link": "https://www.wired.com/story/vimeo-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
           "title": "Mountain Hardwear Coupon Code 15% Off December 2026",
           "link": "https://www.wired.com/story/mountain-hardwear-promo-codes/",
           "reason": "title matched \\bcoupons?\\b"
         },
         {
           "source": "Wired",
-          "title": "Therabody Promo Codes: 15% Off December 2026",
-          "link": "https://www.wired.com/story/therabody-promo-code/",
+          "title": "Vimeo Promo Codes: 40% Off This December 2026",
+          "link": "https://www.wired.com/story/vimeo-promo-code/",
           "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
           "source": "Wired",
-          "title": "Dell Coupon Codes: 20% Off for December 2026",
-          "link": "https://www.wired.com/story/dell-coupon-code/",
-          "reason": "title matched \\bcoupons?\\b"
+          "title": "HBO Max Promo Code: 50% Off | December 2026",
+          "link": "https://www.wired.com/story/max-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Therabody Promo Codes: 15% Off December 2026",
+          "link": "https://www.wired.com/story/therabody-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
         }
       ]
     },
@@ -113,12 +114,19 @@
       "bySource": {
         "IT之家": 5,
         "少数派": 10,
+        "爱范儿": 20,
         "InfoQ 中文": 20,
         "GitHub Blog": 10,
-        "爱范儿": 20,
         "cnBeta": 150
       },
       "items": [
+        {
+          "source": "IT之家",
+          "title": "全系立减 1200+ 元：iPhone 18 Pro / Pro Max / Duo 京东 8758 元起",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
         {
           "source": "IT之家",
           "title": "小米 REDMI 5 Pro 投影仪广色域版上架预约：首搭 2LCD 显示技术，到手 2599 元",
@@ -148,10 +156,10 @@
           ]
         },
         {
-          "source": "IT之家",
-          "title": "极端情况可能造成制动踏板功能失效：江淮召回 25321 辆尊界汽车，涉 S800、V800、V680",
+          "source": "少数派",
+          "title": "中国古代寺庙认神指南",
           "removed": [
-            "(?:欢迎)?关注(?:我们的)?(?:微信)?公众号[^。]*。?"
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
           ]
         },
         {
@@ -220,10 +228,157 @@
           ]
         },
         {
-          "source": "少数派",
-          "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+          "source": "爱范儿",
+          "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
           "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "给汽车智驾开会员，为什么让人这么别扭？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "博主教我学 AI，ChatGPT 却说这是在毁掉我？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "为什么模型总在「大智」与「大傻」之间反复横跳？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "当一首 AI 神曲有了「真人版」…",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "民航局回应充电宝新规，我们的充电宝还能上飞机吗？| 附选购攻略",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "股票跌了氛围灯自动变绿！赛豆 AIVA ME7 首秀，豆包把整个生态塞进了座舱",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
+          "removed": [
+            "点击查看原文[>》]?"
           ]
         },
         {
@@ -316,188 +471,60 @@
           "removed": [
             "点击查看原文[>》]?"
           ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "多技术产品、百万量级配置如何自动化对比？工行软开研发测试环境一致性“三层架构”对比拆解",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "像调试代码一样调试发音：用讯飞语音评测构建英语录音质检工具",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "Adding custom CodeQL queries to Code Scanning",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "How to use evals to make GitHub Copilot more effective",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "Update on the May 2026 GitHub security incident",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "GitHub availability report: November 2026",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "Creative coding from algoraves to quantum computing",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "12 years of the GitHub Security Bug Bounty program",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "Secure your repository in two minutes with gh secure",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
         }
       ]
     }
   },
   "news": [
     {
-      "title": "等了 4 年多：微软 Outlook 下月将登陆苹果 iPhone 锁屏",
-      "link": "https://www.ithome.com/1/044/493.htm",
-      "summary": "IT之家 12 月 19 日消息，根据 Microsoft 365 消息中心公告（MC1596385）， 微软宣布将于下月（2027 年 1 月）为 iOS 和 iPadOS 版 Outlook 推出全新的日历小组件，并支持放置在锁屏界面。 根据公告描述，用户无需解锁设备，也无需打开 Outlook，就能在锁屏上一眼看到下一场会议的名称、开始时间和地点。...",
-      "publishedRaw": "Sat, 19 Dec 2026 06:07:18 GMT",
-      "ts": 1797660438000,
+      "title": "Meta 最强本地 AI 模型：Muse Glimmer 1.5 发布，32GB 显存装下 100 万词元上下文",
+      "link": "https://www.ithome.com/1/044/486.htm",
+      "summary": "IT之家 12 月 19 日消息， Meta 昨日（12 月 18 日）推出开源多模态模型 Muse Glimmer 1.5，为 30B 参数的稠密 AI 模型，可以在消费级显卡设备上部署运行。 IT之家附上相关演示视频如下： Muse Glimmer 1.5 模型沿用 1.0 版本的高效架构，原生支持图像和视频输入，可在本地离线使用。 它采用 Apach...",
+      "publishedRaw": "Sat, 19 Dec 2026 05:39:23 GMT",
+      "ts": 1797658763000,
       "date": "2026-12-19",
       "source": "IT之家",
       "lang": "zh",
       "related": [
         {
-          "title": "微软将Outlook日历小组件带到iPhone锁屏界面",
-          "link": "https://www.cnbeta.com.tw/articles/tech/1591458.htm",
+          "title": "Meta开源Muse Glimmer 1.5：30B参数 32GB内存可离线跑百万Token上下文",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1591532.htm",
           "source": "cnBeta",
           "date": "2026-12-19",
-          "score": 0.493,
-          "bigram": 0.519,
-          "keyword": 0.333,
-          "entity": 0.667,
-          "reason": "keyword+entity",
-          "topics": []
+          "score": 0.226,
+          "bigram": 0.452,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": [
+            "launch"
+          ]
+        },
+        {
+          "title": "Muse Glimmer 1.5",
+          "link": "https://dev.meta.ai/models/muse-glimmer",
+          "source": "Hacker News",
+          "date": "2026-12-19",
+          "score": 0.222,
+          "bigram": 0.444,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": [
+            "launch"
+          ]
         }
       ]
+    },
+    {
+      "title": "中国古代寺庙认神指南",
+      "link": "https://sspai.com/post/119975",
+      "summary": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关",
+      "publishedRaw": "Sat, 19 Dec 2026 15:45:30 +0800",
+      "ts": 1797666330000,
+      "date": "2026-12-19",
+      "source": "少数派",
+      "lang": "zh"
     },
     {
       "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
@@ -536,66 +563,52 @@
       ]
     },
     {
-      "title": "Google发布Gemini Helium模型 瞄准高频编程任务并大幅降低成本",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1591474.htm",
-      "summary": "Google于周五正式发布人工智能模型Gemini Helium。公司称，该模型可将部分编程任务的成本降低20%至30%，这是Google在年底密集推出的一系列新产品之一，旨在与OpenAI和Anthropic争夺开发者市场。",
-      "publishedRaw": "Fri, 18 Dec 2026 16:26:31 GMT",
-      "ts": 1797611191000,
+      "title": "OpenAI将ChatGPT的Skydive功能推向Windows用户 节日期间向Plus套餐免费开放",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591552.htm",
+      "summary": "OpenAI 本周早些时候推出了 ChatGPT 的新功能 Skydive。用户可以通过自然语言来操控自己的电脑。语音控制电脑的方式已经存在了几十年，但 Skydive 的体验明显更快、更自然。该功能在 macOS 上首发仅几天后，OpenAI 就已将它扩展到 Windows 电脑。",
+      "publishedRaw": "Sat, 19 Dec 2026 08:32:39 GMT",
+      "ts": 1797669159000,
       "date": "2026-12-19",
       "source": "cnBeta",
       "lang": "zh",
       "related": [
         {
-          "title": "Gemini Helium",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-          "source": "Hacker News",
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "source": "The Verge",
           "date": "2026-12-19",
-          "score": 0.634,
-          "bigram": 0.468,
-          "keyword": 1,
-          "entity": 0.5,
-          "reason": "keyword+entity",
-          "topics": [
-            "launch"
-          ]
+          "score": 0.52,
+          "bigram": 0.414,
+          "keyword": 0.6,
+          "entity": 0.667,
+          "reason": "keyword+entity-strong",
+          "topics": []
         }
       ]
     },
     {
-      "title": "Meta 最强本地 AI 模型：Muse Glimmer 1.5 发布，32GB 显存装下 100 万词元上下文",
-      "link": "https://www.ithome.com/1/044/486.htm",
-      "summary": "IT之家 12 月 19 日消息， Meta 昨日（12 月 18 日）推出开源多模态模型 Muse Glimmer 1.5，为 30B 参数的稠密 AI 模型，可以在消费级显卡设备上部署运行。 IT之家附上相关演示视频如下： Muse Glimmer 1.5 模型沿用 1.0 版本的高效架构，原生支持图像和视频输入，可在本地离线使用。 它采用 Apach...",
-      "publishedRaw": "Sat, 19 Dec 2026 05:39:23 GMT",
-      "ts": 1797658763000,
+      "title": "等了 4 年多：微软 Outlook 下月将登陆苹果 iPhone 锁屏",
+      "link": "https://www.ithome.com/1/044/493.htm",
+      "summary": "IT之家 12 月 19 日消息，根据 Microsoft 365 消息中心公告（MC1596385）， 微软宣布将于下月（2027 年 1 月）为 iOS 和 iPadOS 版 Outlook 推出全新的日历小组件，并支持放置在锁屏界面。 根据公告描述，用户无需解锁设备，也无需打开 Outlook，就能在锁屏上一眼看到下一场会议的名称、开始时间和地点。...",
+      "publishedRaw": "Sat, 19 Dec 2026 06:07:18 GMT",
+      "ts": 1797660438000,
       "date": "2026-12-19",
       "source": "IT之家",
       "lang": "zh",
       "related": [
         {
-          "title": "Muse Glimmer 1.5",
-          "link": "https://dev.meta.ai/models/muse-glimmer",
-          "source": "Hacker News",
+          "title": "微软将Outlook日历小组件带到iPhone锁屏界面",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1591458.htm",
+          "source": "cnBeta",
           "date": "2026-12-19",
-          "score": 0.222,
-          "bigram": 0.444,
-          "keyword": 0,
-          "entity": 0,
-          "reason": "model-anchor",
-          "topics": [
-            "launch"
-          ]
+          "score": 0.493,
+          "bigram": 0.519,
+          "keyword": 0.333,
+          "entity": 0.667,
+          "reason": "keyword+entity",
+          "topics": []
         }
       ]
-    },
-    {
-      "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-      "link": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。",
-      "publishedRaw": "Sat, 19 Dec 2026 00:50:02 +0000",
-      "ts": 1797641402000,
-      "date": "2026-12-19",
-      "source": "爱范儿",
-      "lang": "zh"
     },
     {
       "title": "Cybersecurity leaders are not alright",
@@ -660,7 +673,7 @@
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": "352,293",
+      "stars": "352,403",
       "starsToday": "1243",
       "source": "GitHub Trending",
       "chineseMeaning": "Shell 项目，主要方向：命令行与开发者工具。"
@@ -670,7 +683,7 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": "4,309",
+      "stars": "4,414",
       "starsToday": "677",
       "source": "GitHub Trending",
       "chineseMeaning": "TypeScript 项目，主要方向：AI / 大模型。"
@@ -680,7 +693,7 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": "12,102",
+      "stars": "12,140",
       "starsToday": "1136",
       "source": "GitHub Trending",
       "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型。"
@@ -690,7 +703,7 @@
       "url": "https://github.com/php/php-src",
       "description": "The PHP Interpreter",
       "language": "C",
-      "stars": "42,007",
+      "stars": "42,011",
       "starsToday": "24",
       "source": "GitHub Trending",
       "chineseMeaning": "C 项目，可理解为：围绕“The PHP Interpreter”的开源项目。"
@@ -700,7 +713,7 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": "6,686",
+      "stars": "6,724",
       "starsToday": "718",
       "source": "GitHub Trending",
       "chineseMeaning": "Python 项目，主要方向：AI / 大模型、开发框架或工具库。"
@@ -755,6 +768,19 @@
   ],
   "demandSignals": [
     {
+      "title": "[求助] 先接受保底 Offer，还是继续等机会",
+      "summary": "被裁三个多月了，最近拿到一个 Offer，反复纠结了好几天，想听听大家的意见~ 个人情况： 30 岁不到，硕士，4 年不到的开发经验。 有国内互联网和外企工作经历，上一份年包 35 万左右。 经济上暂时没有太大压力，还能支撑几个月。 目前的 Offer： 上海某上市公司，年包略...",
+      "link": "https://www.v2ex.com/t/1265894",
+      "source": "V2EX · 职场话题",
+      "publishedRaw": "2026-12-19T05:46:57.000Z",
+      "date": "2026-12-19",
+      "points": 0,
+      "comments": 38,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
       "title": "NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端",
       "summary": "NativeWarden 是一个开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 和 SSH Agent。 那么我们是怎么做到既要跨平台，又要真原生的呢？ 答案当然是用每个平台的原生技术栈分...",
       "link": "https://www.v2ex.com/t/1265858",
@@ -762,36 +788,10 @@
       "publishedRaw": "2026-12-19T02:25:17.000Z",
       "date": "2026-12-19",
       "points": 0,
-      "comments": 18,
+      "comments": 24,
       "demandType": "操作难题",
       "opportunity": "做一键化工具、教程产品或自动化脚本。",
-      "score": 83
-    },
-    {
-      "title": "feat: a greeting, claimed [claim-and-release]",
-      "summary": "### Problem Scenario: claim-and-release. The test repository has no greeting. ### Scope - A greeting file. ### Out of scope - Anything else...",
-      "link": "https://github.com/DiluxOne/diluxone-test/issues/9642",
-      "source": "GitHub Issue · DiluxOne/diluxone-test",
-      "publishedRaw": "2026-12-19T04:52:09Z",
-      "date": "2026-12-19",
-      "points": 0,
-      "comments": 10,
-      "demandType": "潜在需求",
-      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
-      "score": 79
-    },
-    {
-      "title": "feat: a greeting, claimed [claim-and-release]",
-      "summary": "### Problem Scenario: claim-and-release. The test repository has no greeting. ### Scope - A greeting file. ### Out of scope - Anything else...",
-      "link": "https://github.com/DiluxOne/diluxone-test/issues/9590",
-      "source": "GitHub Issue · DiluxOne/diluxone-test",
-      "publishedRaw": "2026-12-19T04:09:48Z",
-      "date": "2026-12-19",
-      "points": 0,
-      "comments": 10,
-      "demandType": "潜在需求",
-      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
-      "score": 79
+      "score": 85
     },
     {
       "title": "Identify Concurrency Issues",
@@ -801,30 +801,42 @@
       "publishedRaw": "2026-12-19T05:17:05Z",
       "date": "2026-12-19",
       "points": 0,
-      "comments": 35,
+      "comments": 40,
       "demandType": "产品缺陷",
       "opportunity": "针对高频缺陷做修复型小工具或兼容层。",
       "score": 60
     },
     {
-      "title": "[FR]Стабильная версия 1.0.8 Отдельная тема для PS1 игр",
-      "summary": "### Checks - [x] I have checked existing [__OPL feature requests__](https://github.com/ps2homebrew/Open-PS2-Loader/issues?q=is%3Aissue+is%3...",
-      "link": "https://github.com/NathanNeurotic/RiptOPL/issues/839",
-      "source": "GitHub Issue · NathanNeurotic/RiptOPL",
-      "publishedRaw": "2026-12-19T00:34:36Z",
+      "title": "CI: investigate Actions runs pending with zero jobs across active PRs",
+      "summary": "## Summary Multiple open pull requests have GitHub Actions workflow runs that remain in `pending` with **zero jobs created**. This prevents...",
+      "link": "https://github.com/helloinnovators1/odeistudio/issues/269",
+      "source": "GitHub Issue · helloinnovators1/odeistudio",
+      "publishedRaw": "2026-12-19T04:30:29Z",
       "date": "2026-12-19",
-      "points": 1,
-      "comments": 17,
+      "points": 0,
+      "comments": 26,
+      "demandType": "自动化需求",
+      "opportunity": "把重复流程封装成工作流、浏览器插件或轻量 SaaS。",
+      "score": 60
+    },
+    {
+      "title": "[Windows] Skydive fails to open with “Unexpected Skydive process” when the Store package is on a secondary drive",
+      "summary": "### What issue are you seeing? Clicking **Skydive** in the ChatGPT desktop sidebar repeatedly shows **`Unexpected Skydive process.`** befor...",
+      "link": "https://github.com/openai/codex/issues/69290",
+      "source": "GitHub Issue · openai/codex",
+      "publishedRaw": "2026-12-19T01:48:17Z",
+      "date": "2026-12-19",
+      "points": 8,
+      "comments": 20,
       "demandType": "产品缺陷",
       "opportunity": "针对高频缺陷做修复型小工具或兼容层。",
-      "score": 58
+      "score": 60
     }
   ],
   "sourceWarnings": [],
-  "markdown": "# 科技日报 · 2026-12-19\n\n生成时间：2026-12-19 14:51:42（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [等了 4 年多：微软 Outlook 下月将登陆苹果 iPhone 锁屏](https://www.ithome.com/1/044/493.htm)\n\n- 来源：IT之家 · 2026-12-19\n- 摘要：IT之家 12 月 19 日消息，根据 Microsoft 365 消息中心公告（MC1596385）， 微软宣布将于下月（2027 年 1 月）为 iOS 和 iPadOS 版 Outlook 推出全新的日历小组件，并支持放置在锁屏界面。 根据公告描述，用户无需解锁设备，也无需打开 Outlook，就能在锁屏上一眼看到下一场会议的名称、开始时间和地点。....\n- 相关报道：[微软将Outlook日历小组件带到iPhone锁屏界面](https://www.cnbeta.com.tw/articles/tech/1591458.htm)\n\n### 2. [刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件](https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-19\n- 摘要：当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。\n\n### 3. [德勤数据泄漏波及 39 万名员工；追觅突发退出 CES，主办方紧急调整展位；特朗普吐槽 AI 造富：盖一辈子楼不如鼓捣破芯片 | 极客早知道](http://www.geekpark.net/news/375656)\n\n- 来源：极客公园 · 2026-12-19\n- 摘要：谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 Gemini Helium 拥有 100 万 Tokens 的上下文窗口。与上一代 Gemin...\n- 相关报道：[德勤数据泄露事件波及近39万名员工](https://www.cnbeta.com.tw/articles/tech/1591464.htm)\n\n### 4. [Google发布Gemini Helium模型 瞄准高频编程任务并大幅降低成本](https://www.cnbeta.com.tw/articles/tech/1591474.htm)\n\n- 来源：cnBeta · 2026-12-19\n- 摘要：Google于周五正式发布人工智能模型Gemini Helium。公司称，该模型可将部分编程任务的成本降低20%至30%，这是Google在年底密集推出的一系列新产品之一，旨在与OpenAI和Anthropic争夺开发者市场。\n- 相关报道：[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)\n\n### 5. [Meta 最强本地 AI 模型：Muse Glimmer 1.5 发布，32GB 显存装下 100 万词元上下文](https://www.ithome.com/1/044/486.htm)\n\n- 来源：IT之家 · 2026-12-19\n- 摘要：IT之家 12 月 19 日消息， Meta 昨日（12 月 18 日）推出开源多模态模型 Muse Glimmer 1.5，为 30B 参数的稠密 AI 模型，可以在消费级显卡设备上部署运行。 IT之家附上相关演示视频如下： Muse Glimmer 1.5 模型沿用 1.0 版本的高效架构，原生支持图像和视频输入，可在本地离线使用。 它采用 Apach...\n- 相关报道：[Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)\n\n### 6. [Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线](https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-19\n- 摘要：把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。\n\n### 7. [Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)\n\n- 来源：TechCrunch · 2026-12-19\n- 摘要：A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe...\n\n### 8. [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)\n\n- 来源：The Verge · 2026-12-19\n- 摘要：Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were l...\n\n### 9. [Chemists turn carbon dioxide from the air into recyclable plastic](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/)\n\n- 来源：Ars Technica · 2026-12-19\n- 摘要：During recycling, the carbon dioxide gets captured into a mineral.\n\n### 10. [OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week](https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/)\n\n- 来源：CNET · 2026-12-19\n- 摘要：The big AI brands are pulling out all the stops before the end of the year.\n- 相关报道：[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)\n\n## GitHub 热点（5 个）\n\n### 1. [mattpocock/skills](https://github.com/mattpocock/skills)\n\n- 元信息：Shell · Stars 352,293 · Today +1243 · GitHub Trending\n- 中文释义：Shell 项目，主要方向：命令行与开发者工具。\n- 原文简介：Skills for Real Engineers. Straight from my .agents directory.\n\n### 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)\n\n- 元信息：TypeScript · Stars 4,309 · Today +677 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型。\n- 原文简介：Cinematic launch films and motion design from code, directed by your coding agent.\n\n### 3. [openai/plugins](https://github.com/openai/plugins)\n\n- 元信息：JavaScript · Stars 12,102 · Today +1136 · GitHub Trending\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型。\n- 原文简介：OpenAI Plugins\n\n### 4. [php/php-src](https://github.com/php/php-src)\n\n- 元信息：C · Stars 42,007 · Today +24 · GitHub Trending\n- 中文释义：C 项目，可理解为：围绕“The PHP Interpreter”的开源项目。\n- 原文简介：The PHP Interpreter\n\n### 5. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)\n\n- 元信息：Python · Stars 6,686 · Today +718 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、开发框架或工具库。\n- 原文简介：Skills for the Gemini API, SDK and model/agent interactions\n\n## AI Builders 动态（5 条）\n\n### 1. [still my #1 KPI of all time https://t.co/t2zwZe0Xvz](https://x.com/swyx/status/2134158944625111167)\n\n- 来源：follow-builders X · 2026-12-19\n- 摘要：still my #1 KPI of all time https://t.co/t2zwZe0Xvz\n\n### 2. [another departure https://t.co/ndci44vo7T](https://x.com/swyx/status/2134034142061011122)\n\n- 来源：follow-builders X · 2026-12-19\n- 摘要：another departure https://t.co/ndci44vo7T\n\n### 3. [My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my then big...](https://x.com/swyx/status/2133952036786110841)\n\n- 来源：follow-builders X · 2026-12-18\n- 摘要：My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my then biggest-ever bull case thesis for why $TEAM was one of the most...\n\n### 4. [Agree https://t.co/6V16XPwoWY](https://x.com/joshwoodward/status/2134088383207256338)\n\n- 来源：follow-builders X · 2026-12-19\n- 摘要：Agree https://t.co/6V16XPwoWY\n\n### 5. [✅ Papercut fixed: adjust how fast Gemini talks You can now set the speaking speed between...](https://x.com/joshwoodward/status/2133975780048937262)\n\n- 来源：follow-builders X · 2026-12-19\n- 摘要：✅ Papercut fixed: adjust how fast Gemini talks You can now set the speaking speed between 0.75x and 2x in Settings > Voice on Android and iOS. The sp...\n\n## 今日需求雷达（5 条）\n\n### 1. [NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端](https://www.v2ex.com/t/1265858)\n\n- 需求强度：83/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 分享创造 · 2026-12-19\n- 原文摘要：NativeWarden 是一个开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 和 SSH Agent。 那么我们是怎么做到既要跨平台，又要真原生的呢？ 答案当然是用每个平台的原生技术栈分...\n\n### 2. [feat: a greeting, claimed [claim-and-release\\]](https://github.com/DiluxOne/diluxone-test/issues/9642)\n\n- 需求强度：79/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · DiluxOne/diluxone-test · 2026-12-19\n- 原文摘要：### Problem Scenario: claim-and-release. The test repository has no greeting. ### Scope - A greeting file. ### Out of scope - Anything else...\n\n### 3. [feat: a greeting, claimed [claim-and-release\\]](https://github.com/DiluxOne/diluxone-test/issues/9590)\n\n- 需求强度：79/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · DiluxOne/diluxone-test · 2026-12-19\n- 原文摘要：### Problem Scenario: claim-and-release. The test repository has no greeting. ### Scope - A greeting file. ### Out of scope - Anything else...\n\n### 4. [Identify Concurrency Issues](https://github.com/8monkey-ai/gato/issues/72)\n\n- 需求强度：60/100\n- 痛点类型：产品缺陷\n- 产品机会：针对高频缺陷做修复型小工具或兼容层。\n- 来源：GitHub Issue · 8monkey-ai/gato · 2026-12-19\n- 原文摘要：Common Case: During deployments, two versions of Gato run in parallel, serving different users. However, the previous version may still be...\n\n### 5. [[FR\\]Стабильная версия 1.0.8 Отдельная тема для PS1 игр](https://github.com/NathanNeurotic/RiptOPL/issues/839)\n\n- 需求强度：58/100\n- 痛点类型：产品缺陷\n- 产品机会：针对高频缺陷做修复型小工具或兼容层。\n- 来源：GitHub Issue · NathanNeurotic/RiptOPL · 2026-12-19\n- 原文摘要：### Checks - [x] I have checked existing [__OPL feature requests__](https://github.com/ps2homebrew/Open-PS2-Loader/issues?q=is%3Aissue+is%3...\n\n## 过滤统计\n\n- 推广/优惠码条目：13 条\n- 摘要样板清洗：215 条\n",
+  "markdown": "# 科技日报 · 2026-12-19\n\n生成时间：2026-12-19 16:46:22（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [Meta 最强本地 AI 模型：Muse Glimmer 1.5 发布，32GB 显存装下 100 万词元上下文](https://www.ithome.com/1/044/486.htm)\n\n- 来源：IT之家 · 2026-12-19\n- 摘要：IT之家 12 月 19 日消息， Meta 昨日（12 月 18 日）推出开源多模态模型 Muse Glimmer 1.5，为 30B 参数的稠密 AI 模型，可以在消费级显卡设备上部署运行。 IT之家附上相关演示视频如下： Muse Glimmer 1.5 模型沿用 1.0 版本的高效架构，原生支持图像和视频输入，可在本地离线使用。 它采用 Apach...\n- 相关报道：[Meta开源Muse Glimmer 1.5：30B参数 32GB内存可离线跑百万Token上下文](https://www.cnbeta.com.tw/articles/tech/1591532.htm)、[Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)\n\n### 2. [中国古代寺庙认神指南](https://sspai.com/post/119975)\n\n- 来源：少数派 · 2026-12-19\n- 摘要：说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关\n\n### 3. [刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件](https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-19\n- 摘要：当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。\n\n### 4. [德勤数据泄漏波及 39 万名员工；追觅突发退出 CES，主办方紧急调整展位；特朗普吐槽 AI 造富：盖一辈子楼不如鼓捣破芯片 | 极客早知道](http://www.geekpark.net/news/375656)\n\n- 来源：极客公园 · 2026-12-19\n- 摘要：谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 Gemini Helium 拥有 100 万 Tokens 的上下文窗口。与上一代 Gemin...\n- 相关报道：[德勤数据泄露事件波及近39万名员工](https://www.cnbeta.com.tw/articles/tech/1591464.htm)\n\n### 5. [OpenAI将ChatGPT的Skydive功能推向Windows用户 节日期间向Plus套餐免费开放](https://www.cnbeta.com.tw/articles/tech/1591552.htm)\n\n- 来源：cnBeta · 2026-12-19\n- 摘要：OpenAI 本周早些时候推出了 ChatGPT 的新功能 Skydive。用户可以通过自然语言来操控自己的电脑。语音控制电脑的方式已经存在了几十年，但 Skydive 的体验明显更快、更自然。该功能在 macOS 上首发仅几天后，OpenAI 就已将它扩展到 Windows 电脑。\n- 相关报道：[ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)\n\n### 6. [等了 4 年多：微软 Outlook 下月将登陆苹果 iPhone 锁屏](https://www.ithome.com/1/044/493.htm)\n\n- 来源：IT之家 · 2026-12-19\n- 摘要：IT之家 12 月 19 日消息，根据 Microsoft 365 消息中心公告（MC1596385）， 微软宣布将于下月（2027 年 1 月）为 iOS 和 iPadOS 版 Outlook 推出全新的日历小组件，并支持放置在锁屏界面。 根据公告描述，用户无需解锁设备，也无需打开 Outlook，就能在锁屏上一眼看到下一场会议的名称、开始时间和地点。....\n- 相关报道：[微软将Outlook日历小组件带到iPhone锁屏界面](https://www.cnbeta.com.tw/articles/tech/1591458.htm)\n\n### 7. [Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)\n\n- 来源：TechCrunch · 2026-12-19\n- 摘要：A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe...\n\n### 8. [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)\n\n- 来源：The Verge · 2026-12-19\n- 摘要：Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were l...\n\n### 9. [Chemists turn carbon dioxide from the air into recyclable plastic](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/)\n\n- 来源：Ars Technica · 2026-12-19\n- 摘要：During recycling, the carbon dioxide gets captured into a mineral.\n\n### 10. [OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week](https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/)\n\n- 来源：CNET · 2026-12-19\n- 摘要：The big AI brands are pulling out all the stops before the end of the year.\n- 相关报道：[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)\n\n## GitHub 热点（5 个）\n\n### 1. [mattpocock/skills](https://github.com/mattpocock/skills)\n\n- 元信息：Shell · Stars 352,403 · Today +1243 · GitHub Trending\n- 中文释义：Shell 项目，主要方向：命令行与开发者工具。\n- 原文简介：Skills for Real Engineers. Straight from my .agents directory.\n\n### 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)\n\n- 元信息：TypeScript · Stars 4,414 · Today +677 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型。\n- 原文简介：Cinematic launch films and motion design from code, directed by your coding agent.\n\n### 3. [openai/plugins](https://github.com/openai/plugins)\n\n- 元信息：JavaScript · Stars 12,140 · Today +1136 · GitHub Trending\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型。\n- 原文简介：OpenAI Plugins\n\n### 4. [php/php-src](https://github.com/php/php-src)\n\n- 元信息：C · Stars 42,011 · Today +24 · GitHub Trending\n- 中文释义：C 项目，可理解为：围绕“The PHP Interpreter”的开源项目。\n- 原文简介：The PHP Interpreter\n\n### 5. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)\n\n- 元信息：Python · Stars 6,724 · Today +718 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、开发框架或工具库。\n- 原文简介：Skills for the Gemini API, SDK and model/agent interactions\n\n## AI Builders 动态（5 条）\n\n### 1. [still my #1 KPI of all time https://t.co/t2zwZe0Xvz](https://x.com/swyx/status/2134158944625111167)\n\n- 来源：follow-builders X · 2026-12-19\n- 摘要：still my #1 KPI of all time https://t.co/t2zwZe0Xvz\n\n### 2. [another departure https://t.co/ndci44vo7T](https://x.com/swyx/status/2134034142061011122)\n\n- 来源：follow-builders X · 2026-12-19\n- 摘要：another departure https://t.co/ndci44vo7T\n\n### 3. [My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my then big...](https://x.com/swyx/status/2133952036786110841)\n\n- 来源：follow-builders X · 2026-12-18\n- 摘要：My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my then biggest-ever bull case thesis for why $TEAM was one of the most...\n\n### 4. [Agree https://t.co/6V16XPwoWY](https://x.com/joshwoodward/status/2134088383207256338)\n\n- 来源：follow-builders X · 2026-12-19\n- 摘要：Agree https://t.co/6V16XPwoWY\n\n### 5. [✅ Papercut fixed: adjust how fast Gemini talks You can now set the speaking speed between...](https://x.com/joshwoodward/status/2133975780048937262)\n\n- 来源：follow-builders X · 2026-12-19\n- 摘要：✅ Papercut fixed: adjust how fast Gemini talks You can now set the speaking speed between 0.75x and 2x in Settings > Voice on Android and iOS. The sp...\n\n## 今日需求雷达（5 条）\n\n### 1. [[求助\\] 先接受保底 Offer，还是继续等机会](https://www.v2ex.com/t/1265894)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 职场话题 · 2026-12-19\n- 原文摘要：被裁三个多月了，最近拿到一个 Offer，反复纠结了好几天，想听听大家的意见~ 个人情况： 30 岁不到，硕士，4 年不到的开发经验。 有国内互联网和外企工作经历，上一份年包 35 万左右。 经济上暂时没有太大压力，还能支撑几个月。 目前的 Offer： 上海某上市公司，年包略...\n\n### 2. [NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端](https://www.v2ex.com/t/1265858)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 分享创造 · 2026-12-19\n- 原文摘要：NativeWarden 是一个开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 和 SSH Agent。 那么我们是怎么做到既要跨平台，又要真原生的呢？ 答案当然是用每个平台的原生技术栈分...\n\n### 3. [Identify Concurrency Issues](https://github.com/8monkey-ai/gato/issues/72)\n\n- 需求强度：60/100\n- 痛点类型：产品缺陷\n- 产品机会：针对高频缺陷做修复型小工具或兼容层。\n- 来源：GitHub Issue · 8monkey-ai/gato · 2026-12-19\n- 原文摘要：Common Case: During deployments, two versions of Gato run in parallel, serving different users. However, the previous version may still be...\n\n### 4. [CI: investigate Actions runs pending with zero jobs across active PRs](https://github.com/helloinnovators1/odeistudio/issues/269)\n\n- 需求强度：60/100\n- 痛点类型：自动化需求\n- 产品机会：把重复流程封装成工作流、浏览器插件或轻量 SaaS。\n- 来源：GitHub Issue · helloinnovators1/odeistudio · 2026-12-19\n- 原文摘要：## Summary Multiple open pull requests have GitHub Actions workflow runs that remain in `pending` with **zero jobs created**. This prevents...\n\n### 5. [[Windows\\] Skydive fails to open with “Unexpected Skydive process” when the Store package is on a secondary drive](https://github.com/openai/codex/issues/69290)\n\n- 需求强度：60/100\n- 痛点类型：产品缺陷\n- 产品机会：针对高频缺陷做修复型小工具或兼容层。\n- 来源：GitHub Issue · openai/codex · 2026-12-19\n- 原文摘要：### What issue are you seeing? Clicking **Skydive** in the ChatGPT desktop sidebar repeatedly shows **`Unexpected Skydive process.`** befor...\n\n## 过滤统计\n\n- 推广/优惠码条目：13 条\n- 摘要样板清洗：215 条\n",
   "notification": {
-    "attempted": false,
-    "delivered": false,
-    "reason": "SEND_FEISHU=false，未要求发送"
+    "attempted": true,
+    "delivered": true
   }
 }
