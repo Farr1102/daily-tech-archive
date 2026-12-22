@@ -1,0 +1,757 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23 01:19:07",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "generatedBy": "github-actions-schedule",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 5,
+  "sourceCounts": {
+    "IT之家": 1,
+    "Solidot": 2,
+    "cnBeta": 2,
+    "TechCrunch": 2,
+    "The Verge": 1,
+    "CNET": 1,
+    "GitHub Blog": 1
+  },
+  "sourcesUsed": 7,
+  "availableSources": 17,
+  "relaxedPerSourceCap": false,
+  "filterStats": {
+    "promo": {
+      "count": 14,
+      "bySource": {
+        "IT之家": 4,
+        "Solidot": 1,
+        "Wired": 8,
+        "cnBeta": 1
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "索尼 PSN 商店开启“假日优惠”游戏促销，《羊蹄山之魂》首次打折到手价 403.28 港币",
+          "link": "https://www.ithome.com/1/045/952.htm",
+          "reason": "title matched 促销"
+        },
+        {
+          "source": "IT之家",
+          "title": "国补后到手价 1274.15 元起：小米 REDMI Note 18 标准版发布，8888mAh 大电池、7 英寸大屏",
+          "link": "https://www.ithome.com/1/045/920.htm",
+          "reason": "title matched 到手价"
+        },
+        {
+          "source": "IT之家",
+          "title": "华为星芒年末促销：OSTA O1 Pro 新老用户均可获赠 66W 冰糖充电器，2027 年 2 月底截止",
+          "link": "https://www.ithome.com/1/045/919.htm",
+          "reason": "title matched 促销"
+        },
+        {
+          "source": "IT之家",
+          "title": "国补到手价 1529.15 元起：小米 REDMI Note 18 Pro 手机发布，天玑 7300e-Ultra 芯片",
+          "link": "https://www.ithome.com/1/045/915.htm",
+          "reason": "title matched 到手价"
+        },
+        {
+          "source": "Solidot",
+          "title": "日本智能手机竞争法生效一年之后佣金下降",
+          "link": "https://www.solidot.org/story?sid=86225",
+          "reason": "title matched 佣金"
+        },
+        {
+          "source": "Wired",
+          "title": "How to Get the Best AT&T Trade-In Deal",
+          "link": "https://www.wired.com/story/best-att-trade-in-deals/",
+          "reason": "title matched \\b(?:best|top)\\b[^.]{0,40}\\bdeals?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+          "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
+          "reason": "title matched \\b(?:best|top)\\b[^.]{0,40}\\bdeals?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+          "link": "https://www.wired.com/story/best-aer-deals-december-2026/",
+          "reason": "title matched \\b\\d{1,2}\\s*%\\s*off\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+          "link": "https://www.wired.com/story/best-sonos-deals-december-2026/",
+          "reason": "title matched \\b\\d{1,2}\\s*%\\s*off\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
+          "link": "https://www.wired.com/story/dazn-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Vevor Coupon Codes & Discounts for January 2027",
+          "link": "https://www.wired.com/story/vevor-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+          "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
+          "reason": "link matched (?:coupon|promo[-_]?code|promo|discount[-_]?code|voucher)"
+        },
+        {
+          "source": "Wired",
+          "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
+          "link": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
+          "reason": "title matched \\b\\d{1,2}\\s*%\\s*off\\b"
+        },
+        {
+          "source": "cnBeta",
+          "title": "宝马5系降价促销22.98万元起售？官方称建议零售价没有调整 以经销商实际说明为准",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1591832.htm",
+          "reason": "title matched 促销"
+        }
+      ]
+    },
+    "boilerplate": {
+      "count": 212,
+      "bySource": {
+        "IT之家": 2,
+        "InfoQ 中文": 20,
+        "GitHub Blog": 10,
+        "爱范儿": 20,
+        "少数派": 10,
+        "cnBeta": 150
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "磐镭 WO7 7525U 迷你主机上市，16GB + 512GB 低至 2209.15 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "小米 REDMI 电视 A Pro 43 2027 发售：43 英寸 4K 165Hz，1499 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "精彩预告｜对话上海海思：从服务大客户到走进开发者",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "当 Demo 不再稀缺：FDE 论坛谈 AI 走进业务的真实门槛",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Cloudflare 采用无头共识算法 QuePaxa",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Firefox 159 支持基于滚动的 CSS 动画，至此主流浏览器均已提供基线支持",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "微软在 Azure Local 上正式发布 Foundry Local 和 GitHub Enterprise Local",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Snowflake 实时分析架构解析：数据摄取、流式转换与高并发查询 ｜ 技术趋势",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Anthropic，吃完了开源的饭，开始掀桌子",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Codex开始拆掉“拐杖”：一句“干一周”，模型真能自己跑到底?",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Highlights from Git 2.98",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Update on the May 2026 GitHub security incident",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "GitHub availability report: November 2026",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Creative coding from algoraves to quantum computing",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "使用 Claude 的最好方法就是卸载 Claude",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "5000 万新手机将装上「二手内存」，但你先别慌",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
+      "link": "https://www.ithome.com/1/045/998.htm",
+      "summary": "IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 12 月 24 日公布。 领取链接：《 抓抓地牢 》 IT之家附《抓抓地牢》游戏简介： 《抓抓地牢》是一款结合了娃娃机玩法的 Roguelike 卡牌构筑游戏。构建...",
+      "publishedRaw": "Tue, 22 Dec 2026 16:05:18 GMT",
+      "ts": 1797955518000,
+      "date": "2026-12-23",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "化学家将空气中的二氧化碳转变为可回收塑料",
+      "link": "https://www.solidot.org/story?sid=86234",
+      "summary": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项...",
+      "publishedRaw": "Wed, 23 Dec 2026 00:47:46 +0800",
+      "ts": 1797958066000,
+      "date": "2026-12-23",
+      "source": "Solidot",
+      "lang": "zh"
+    },
+    {
+      "title": "美国爱达荷国家实验室新型微型反应堆首次实现临界 面向产业开放测试",
+      "link": "https://www.cnbeta.com.tw/articles/science/1592110.htm",
+      "summary": "美国能源部在爱达荷国家实验室建设的微型反应堆项目“MARVEL”上周首次实现持续链式反应。该反应堆旨在为研究人员和企业提供核技术测试平台。MARVEL的发电功率仅约10千瓦，但其主要产出是关于微型反应堆如何运行、可支持哪些应用的数据。",
+      "publishedRaw": "Tue, 22 Dec 2026 16:43:57 GMT",
+      "ts": 1797957837000,
+      "date": "2026-12-23",
+      "source": "cnBeta",
+      "lang": "zh"
+    },
+    {
+      "title": "研究人员开发出最节能的大模型",
+      "link": "https://www.solidot.org/story?sid=86233",
+      "summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 to...",
+      "publishedRaw": "Wed, 23 Dec 2026 00:26:47 +0800",
+      "ts": 1797956807000,
+      "date": "2026-12-23",
+      "source": "Solidot",
+      "lang": "zh"
+    },
+    {
+      "title": "Aurora Silicon公测版发布 Linux现在可在M1至M6全系苹果芯片Mac上运行",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592108.htm",
+      "summary": "致力于让 Linux 原生支持苹果芯片 Mac 的开源项目 Aurora Silicon 于周二发布了公开测试版。这是该项目的一大进展。项目称，测试版可在包括搭载 M5 和 M6 芯片的 Mac 上运行。",
+      "publishedRaw": "Tue, 22 Dec 2026 16:30:12 GMT",
+      "ts": 1797957012000,
+      "date": "2026-12-23",
+      "source": "cnBeta",
+      "lang": "zh"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "publishedRaw": "Tue, 22 Dec 2026 16:41:50 +0000",
+      "ts": 1797957710000,
+      "date": "2026-12-23",
+      "source": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now thr...",
+      "publishedRaw": "2026-12-22T11:00:00-05:00",
+      "ts": 1797955200000,
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "Follow These Tips to Host a Holiday Party Without Dreading the Cleanup",
+      "link": "https://www.cnet.com/home/kitchen-and-household/how-to-host-house-party-cleanup/",
+      "summary": "Hosting a holiday party for friends and family is fun, but cleaning up afterward isn’t. Follow these tips to save time and energy on cleanup.",
+      "publishedRaw": "2026-12-22T16:29:43Z",
+      "ts": 1797956983000,
+      "date": "2026-12-23",
+      "source": "CNET",
+      "lang": "en"
+    },
+    {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "summary": "This is a first step toward a self-improving analytics agent.",
+      "publishedRaw": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "ts": 1797955200000,
+      "date": "2026-12-23",
+      "source": "GitHub Blog",
+      "lang": "en"
+    },
+    {
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predato...",
+      "publishedRaw": "Tue, 22 Dec 2026 16:36:21 +0000",
+      "ts": 1797957381000,
+      "date": "2026-12-23",
+      "source": "TechCrunch",
+      "lang": "en"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": "7,974",
+      "starsToday": "2494",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型、网页 / 前端体验、命令行与开发者工具。"
+    },
+    {
+      "name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": "7,999",
+      "starsToday": "2300",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，可理解为：围绕“An open ecosystem of parametric human models and perc...”的开源项目。"
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": "12,023",
+      "starsToday": "568",
+      "source": "GitHub Trending",
+      "chineseMeaning": "C++ 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": "7,356",
+      "starsToday": "457",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型、开发框架或工具库。"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars": "26,614",
+      "starsToday": "109",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "christmas come early! opus 5.6 was previously codenamed model 6, and its notable that mod...",
+      "summary": "christmas come early! opus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat str...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2135134970553528709",
+      "publishedRaw": "2026-12-21T22:07:00.000Z",
+      "date": "2026-12-22",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://...",
+      "summary": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At",
+      "author": "",
+      "link": "https://x.com/swyx/status/2135089834607911418",
+      "publishedRaw": "2026-12-21T19:07:39.000Z",
+      "date": "2026-12-22",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "not quite leader but open source https://t.co/gcjEQtG0Up",
+      "summary": "not quite leader but open source https://t.co/gcjEQtG0Up",
+      "author": "",
+      "link": "https://x.com/swyx/status/2135089256511217704",
+      "publishedRaw": "2026-12-21T19:05:21.000Z",
+      "date": "2026-12-22",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Source for the first chart: https://t.co/drSM4ZbVp7 https://t.co/9SvpgeBwJL",
+      "summary": "Source for the first chart: https://t.co/drSM4ZbVp7 https://t.co/9SvpgeBwJL",
+      "author": "",
+      "link": "https://x.com/bcherny/status/2135160429538423287",
+      "publishedRaw": "2026-12-21T23:48:10.000Z",
+      "date": "2026-12-22",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Over the past few months, I have been thinking more than ever about the era of software t...",
+      "summary": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time sc...",
+      "author": "",
+      "link": "https://x.com/bcherny/status/2135160262756123032",
+      "publishedRaw": "2026-12-21T23:47:30.000Z",
+      "date": "2026-12-22",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "I created a Markdown tool and HN flagged it",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=51009480",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-22T16:52:24Z",
+      "date": "2026-12-23",
+      "points": 1,
+      "comments": 0,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 65
+    },
+    {
+      "title": "年底最让人感动的 prompt",
+      "summary": "发给你的 ai，你会回来感谢我的[爱心] 「2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你...",
+      "link": "https://www.v2ex.com/t/1266501",
+      "source": "V2EX · 分享发现",
+      "publishedRaw": "2026-12-22T01:14:06.000Z",
+      "date": "2026-12-22",
+      "points": 0,
+      "comments": 309,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "告别 surge/clash 等，做了个 AI 时代的更好看好用的智能代理软件",
+      "summary": "开源的代理客户端我用过不少，内核一个比一个强，但说实话，很多界面和交互还停在上个世纪：出了问题只能翻日志猜，想让某个 App 换条线路得去手改配置，改完也不知道到底生效没有。 所以做了 Linker。我对它的要求就几条：界面和交互要自然，从用户要做的事出发，而不是把配置项堆到页...",
+      "link": "https://www.v2ex.com/t/1266522",
+      "source": "V2EX · 分享创造",
+      "publishedRaw": "2026-12-22T01:56:50.000Z",
+      "date": "2026-12-22",
+      "points": 0,
+      "comments": 144,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "你更喜欢哪种馅儿的饺子？有没有哪种馅儿惊艳过你？",
+      "summary": "几年前，吃了个莲菜馅儿的饺子，十分惊喜，一跃成了我的最爱，至到今天还是。",
+      "link": "https://www.v2ex.com/t/1266507",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-22T01:22:27.000Z",
+      "date": "2026-12-22",
+      "points": 0,
+      "comments": 108,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 85
+    },
+    {
+      "title": "Ask HN: How to review code before merge?",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=51004879",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-22T11:07:46Z",
+      "date": "2026-12-22",
+      "points": 1,
+      "comments": 0,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 65
+    }
+  ],
+  "sourceWarnings": [],
+  "markdown": "# 科技日报 · 2026-12-23\n\n生成时间：2026-12-23 01:19:07（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [Epic 喜加一：《抓抓地牢》游戏免费领取](https://www.ithome.com/1/045/998.htm)\n\n- 来源：IT之家 · 2026-12-23\n- 摘要：IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 12 月 24 日公布。 领取链接：《 抓抓地牢 》 IT之家附《抓抓地牢》游戏简介： 《抓抓地牢》是一款结合了娃娃机玩法的 Roguelike 卡牌构筑游戏。构建...\n\n### 2. [化学家将空气中的二氧化碳转变为可回收塑料](https://www.solidot.org/story?sid=86234)\n\n- 来源：Solidot · 2026-12-23\n- 摘要：塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项...\n\n### 3. [美国爱达荷国家实验室新型微型反应堆首次实现临界 面向产业开放测试](https://www.cnbeta.com.tw/articles/science/1592110.htm)\n\n- 来源：cnBeta · 2026-12-23\n- 摘要：美国能源部在爱达荷国家实验室建设的微型反应堆项目“MARVEL”上周首次实现持续链式反应。该反应堆旨在为研究人员和企业提供核技术测试平台。MARVEL的发电功率仅约10千瓦，但其主要产出是关于微型反应堆如何运行、可支持哪些应用的数据。\n\n### 4. [研究人员开发出最节能的大模型](https://www.solidot.org/story?sid=86233)\n\n- 来源：Solidot · 2026-12-23\n- 摘要：加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 to...\n\n### 5. [Aurora Silicon公测版发布 Linux现在可在M1至M6全系苹果芯片Mac上运行](https://www.cnbeta.com.tw/articles/tech/1592108.htm)\n\n- 来源：cnBeta · 2026-12-23\n- 摘要：致力于让 Linux 原生支持苹果芯片 Mac 的开源项目 Aurora Silicon 于周二发布了公开测试版。这是该项目的一大进展。项目称，测试版可在包括搭载 M5 和 M6 芯片的 Mac 上运行。\n\n### 6. [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)\n\n- 来源：TechCrunch · 2026-12-23\n- 摘要：Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.\n\n### 7. [Amazon is now knocking more than 80 percent off select streaming services](https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale)\n\n- 来源：The Verge · 2026-12-23\n- 摘要：Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now thr...\n\n### 8. [Follow These Tips to Host a Holiday Party Without Dreading the Cleanup](https://www.cnet.com/home/kitchen-and-household/how-to-host-house-party-cleanup/)\n\n- 来源：CNET · 2026-12-23\n- 摘要：Hosting a holiday party for friends and family is fun, but cleaning up afterward isn’t. Follow these tips to save time and energy on cleanup.\n\n### 9. [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)\n\n- 来源：GitHub Blog · 2026-12-23\n- 摘要：This is a first step toward a self-improving analytics agent.\n\n### 10. [FTC sues Roblox for allegedly deceiving parents about child safety](https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/)\n\n- 来源：TechCrunch · 2026-12-23\n- 摘要：The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predato...\n\n## GitHub 热点（5 个）\n\n### 1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)\n\n- 元信息：Python · Stars 7,974 · Today +2494 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、网页 / 前端体验、命令行与开发者工具。\n- 原文简介：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.\n\n### 2. [google/GNM](https://github.com/google/GNM)\n\n- 元信息：Python · Stars 7,999 · Today +2300 · GitHub Trending\n- 中文释义：Python 项目，可理解为：围绕“An open ecosystem of parametric human models and perc...”的开源项目。\n- 原文简介：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\n\n### 3. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)\n\n- 元信息：C++ · Stars 12,023 · Today +568 · GitHub Trending\n- 中文释义：C++ 项目，主要方向：AI / 大模型。\n- 原文简介：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.\n\n### 4. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)\n\n- 元信息：Python · Stars 7,356 · Today +457 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、开发框架或工具库。\n- 原文简介：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\n\n### 5. [google/skills](https://github.com/google/skills)\n\n- 元信息：Python · Stars 26,614 · Today +109 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Agent Skills for Google products and technologies\n\n## AI Builders 动态（5 条）\n\n### 1. [christmas come early! opus 5.6 was previously codenamed model 6, and its notable that mod...](https://x.com/swyx/status/2135134970553528709)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：christmas come early! opus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat str...\n\n### 2. [this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://...](https://x.com/swyx/status/2135089834607911418)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At\n\n### 3. [not quite leader but open source https://t.co/gcjEQtG0Up](https://x.com/swyx/status/2135089256511217704)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：not quite leader but open source https://t.co/gcjEQtG0Up\n\n### 4. [Source for the first chart: https://t.co/drSM4ZbVp7 https://t.co/9SvpgeBwJL](https://x.com/bcherny/status/2135160429538423287)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：Source for the first chart: https://t.co/drSM4ZbVp7 https://t.co/9SvpgeBwJL\n\n### 5. [Over the past few months, I have been thinking more than ever about the era of software t...](https://x.com/bcherny/status/2135160262756123032)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time sc...\n\n## 今日需求雷达（5 条）\n\n### 1. [I created a Markdown tool and HN flagged it](https://news.ycombinator.com/item?id=51009480)\n\n- 需求强度：65/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：Hacker News Ask HN · 2026-12-23\n\n### 2. [年底最让人感动的 prompt](https://www.v2ex.com/t/1266501)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 分享发现 · 2026-12-22\n- 原文摘要：发给你的 ai，你会回来感谢我的[爱心] 「2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你...\n\n### 3. [告别 surge/clash 等，做了个 AI 时代的更好看好用的智能代理软件](https://www.v2ex.com/t/1266522)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 分享创造 · 2026-12-22\n- 原文摘要：开源的代理客户端我用过不少，内核一个比一个强，但说实话，很多界面和交互还停在上个世纪：出了问题只能翻日志猜，想让某个 App 换条线路得去手改配置，改完也不知道到底生效没有。 所以做了 Linker。我对它的要求就几条：界面和交互要自然，从用户要做的事出发，而不是把配置项堆到页...\n\n### 4. [你更喜欢哪种馅儿的饺子？有没有哪种馅儿惊艳过你？](https://www.v2ex.com/t/1266507)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 生活 · 2026-12-22\n- 原文摘要：几年前，吃了个莲菜馅儿的饺子，十分惊喜，一跃成了我的最爱，至到今天还是。\n\n### 5. [Ask HN: How to review code before merge?](https://news.ycombinator.com/item?id=51004879)\n\n- 需求强度：65/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-22\n\n## 过滤统计\n\n- 推广/优惠码条目：14 条\n- 摘要样板清洗：212 条\n",
+  "notification": {
+    "attempted": true,
+    "delivered": true
+  }
+}
