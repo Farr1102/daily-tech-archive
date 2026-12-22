@@ -1,23 +1,26 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22 03:36:54",
+  "generatedAt": "2026-12-22 17:40:31",
   "timezone": "Asia/Shanghai",
   "timezoneLabel": "北京时间 UTC+8",
   "generatedBy": "github-actions-schedule",
   "newsCount": 10,
   "githubCount": 5,
   "builderSignalCount": 5,
-  "demandSignalCount": 4,
+  "demandSignalCount": 5,
   "sourceCounts": {
-    "IT之家": 2,
+    "IT之家": 1,
+    "少数派": 1,
     "Solidot": 1,
-    "cnBeta": 2,
-    "TechCrunch": 2,
+    "量子位": 1,
+    "爱范儿": 1,
+    "极客公园": 1,
+    "TechCrunch": 1,
     "The Verge": 1,
     "Ars Technica": 1,
     "CNET": 1
   },
-  "sourcesUsed": 7,
+  "sourcesUsed": 10,
   "availableSources": 17,
   "relaxedPerSourceCap": false,
   "filterStats": {
@@ -61,15 +64,15 @@
         },
         {
           "source": "Wired",
-          "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-          "link": "https://www.wired.com/story/dazn-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
           "title": "Vevor Coupon Codes & Discounts for January 2027",
           "link": "https://www.wired.com/story/vevor-promo-code/",
           "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
+          "link": "https://www.wired.com/story/dazn-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
           "source": "Wired",
@@ -92,9 +95,9 @@
       ]
     },
     "boilerplate": {
-      "count": 212,
+      "count": 217,
       "bySource": {
-        "IT之家": 2,
+        "IT之家": 7,
         "少数派": 10,
         "InfoQ 中文": 20,
         "GitHub Blog": 10,
@@ -104,16 +107,72 @@
       "items": [
         {
           "source": "IT之家",
-          "title": "EPOMAKER Alice40 三模机械键盘上市：列交错 Alice 配列，中置旋钮，419 元",
+          "title": "449 → 188 元：苹果 iPhone 斜挎挂绳京东自营新低，出游旅拍小神器",
           "removed": [
             "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
           ]
         },
         {
           "source": "IT之家",
-          "title": "PAW3955 有线鼠标 Endgame EL1 国行上市：人体工学造型，699 元",
+          "title": "华硕 a 豆智能豆叮 AI 玩偶上架：内置雷达感知系统，接入两款大模型，499 元",
           "removed": [
             "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "飞傲推出翡声巨人 GIGAS2 便携耳机功率放大器：采用 21700 规格可更换电池设计、双 3.5mm 输入接口，399 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "小米 REDMI 5 Pro 投影仪广色域版发售：首搭 2LCD 显示技术，2651 元（国补后低至 2242 元）",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "飞利浦推出“27M4N5500VT”27 英寸显示器：2K 360Hz / FHD 480Hz / HD 710Hz 三模，1599 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "79 元七彩虹推出 iGame 灵印 S101 单 USB-C 100W 充电头：支持小米百瓦 MiPPS / PD 3.2 AVS 协议",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "雷克沙推出 USB3.2 读卡器 WF710：支持 TF / SD 二合一双卡同读，399.9 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
           ]
         },
         {
@@ -168,25 +227,94 @@
           ]
         },
         {
-          "source": "少数派",
-          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "source": "InfoQ 中文",
+          "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
           "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "点击查看原文[>》]?"
           ]
         },
         {
-          "source": "少数派",
-          "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+          "source": "InfoQ 中文",
+          "title": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
           "removed": [
-            "本文为会员文章[\\s\\S]*$",
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "点击查看原文[>》]?"
           ]
         },
         {
-          "source": "少数派",
-          "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+          "source": "InfoQ 中文",
+          "title": "精彩预告｜对话上海海思：从服务大客户到走进开发者",
           "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "当 Demo 不再稀缺：FDE 论坛谈 AI 走进业务的真实门槛",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Cloudflare 采用无头共识算法 QuePaxa",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Firefox 159 支持基于滚动的 CSS 动画，至此主流浏览器均已提供基线支持",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "微软在 Azure Local 上正式发布 Foundry Local 和 GitHub Enterprise Local",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Snowflake 实时分析架构解析：数据摄取、流式转换与高并发查询 ｜ 技术趋势",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Anthropic，吃完了开源的饭，开始掀桌子",
+          "removed": [
+            "点击查看原文[>》]?"
           ]
         },
         {
@@ -234,97 +362,6 @@
         {
           "source": "InfoQ 中文",
           "title": "零下20℃的机器人如何稳定运行？京东物流冷链仓的自动化实践",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "Agent 重塑操作系统调度范式，中兴新支点 AIOS 实践融入龙蜥生态",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "11 个 Teams 会话、1.1 万条消息！微软全球云故障暴露工程协作危机，紧急启动 Code Red",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "智能体时代的企业安全：安全生态如何进一步演进 ｜ 技术趋势",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "DuckDB 走出单机舒适区，Trino 和 Spark 迎来新对手？",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "GTA VI 下载峰值达 122 Tbps，按云厂商标价算一小时要 270 万美元？",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "让应用离数据更近：Snowflake App Runtime 开发指南 ｜ 技术趋势",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "C++26 因 Contracts 争议重新进入审查，现已再次完成定稿",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "Canva 为队列 Worker 引入自适应反压机制，缓解下游依赖过载",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "DHH 开扒微信、支付宝为什么“太糟糕”！力挺开源模型并质问Dario、Altman：你们在怕什么？",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "Uber 通过模块化架构和隔离式集群重构广告市场",
           "removed": [
             "点击查看原文[>》]?"
           ]
@@ -401,56 +438,21 @@
         },
         {
           "source": "爱范儿",
-          "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+          "title": "使用 Claude 的最好方法就是卸载 Claude",
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
           "source": "爱范儿",
-          "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+          "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
           "source": "爱范儿",
-          "title": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "5000 万新手机将装上「二手内存」，但你先别慌",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+          "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
@@ -460,114 +462,232 @@
   },
   "news": [
     {
-      "title": "苹果 macOS 27.3.1 正式版发布",
-      "link": "https://www.ithome.com/1/045/424.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 macO...",
-      "publishedRaw": "Mon, 21 Dec 2026 19:08:34 GMT",
-      "ts": 1797880114000,
+      "title": "谷歌改版 YouTube 界面引用户强烈不满：侧边栏无法折叠、常用功能难找",
+      "link": "https://www.ithome.com/1/045/813.htm",
+      "summary": "IT之家 12 月 22 日消息，据科技媒体 neowin 今天报道，谷歌时不时会对 YouTube 的界面进行更新和改版，这些改进的用户反馈通常比较负面。 如今谷歌再度对 YouTube 进行界面调整，将侧边栏改为不能折叠，占用原本用于展示视频缩略图的宝贵空间。导航选项也经过重新编排，一些原本能直接点到的功能如今被放在二级菜单，部分用户还发现侧边栏按钮新...",
+      "publishedRaw": "Tue, 22 Dec 2026 09:16:06 GMT",
+      "ts": 1797930966000,
       "date": "2026-12-22",
       "source": "IT之家",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "新版YouTube界面侧边栏无法收起引发大批用户不满",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1592040.htm",
+          "source": "cnBeta",
+          "date": "2026-12-22",
+          "score": 0.487,
+          "bigram": 0.526,
+          "keyword": 0.412,
+          "entity": 0.5,
+          "reason": "keyword+entity",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+      "link": "https://sspai.com/post/120416",
+      "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。",
+      "publishedRaw": "Tue, 22 Dec 2026 14:31:23 +0800",
+      "ts": 1797921083000,
+      "date": "2026-12-22",
+      "source": "少数派",
       "lang": "zh"
     },
     {
-      "title": "darktable 5.8.0 释出",
-      "link": "https://www.solidot.org/story?sid=86226",
-      "summary": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；W...",
-      "publishedRaw": "Tue, 22 Dec 2026 00:27:57 +0800",
-      "ts": 1797870477000,
+      "title": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
+      "link": "https://www.solidot.org/story?sid=86230",
+      "summary": "根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知规模最大的、未经授权的受版权保护作品文件共享行为，持续时间长达 21 个月（2022 年 10 月至 2024 年 6...",
+      "publishedRaw": "Tue, 22 Dec 2026 15:47:32 +0800",
+      "ts": 1797925652000,
       "date": "2026-12-22",
       "source": "Solidot",
       "lang": "zh"
     },
     {
-      "title": "Anthropic修订《Claude 宪章》 加强对自主AI智能体的约束",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1591914.htm",
-      "summary": "Anthropic周一为旗下AI助手Claude推出新的安全防护措施，旨在随着日益自主的AI系统承担更复杂任务之际，防止其未经授权的行动和有害行为。此次修订凸显出外界日益增长的担忧：越来越独立的AI系统可能与其他机器相互协同并逃避人类控制，研究人员警告称，此类进展可能带来生存性风险。",
-      "publishedRaw": "Mon, 21 Dec 2026 19:25:31 GMT",
-      "ts": 1797881131000,
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "link": "https://www.qbitai.com/2026/12/518786.html",
+      "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+      "publishedRaw": "Tue, 22 Dec 2026 06:31:15 +0000",
+      "ts": 1797921075000,
       "date": "2026-12-22",
-      "source": "cnBeta",
+      "source": "量子位",
       "lang": "zh"
     },
     {
-      "title": "苹果 iOS/iPadOS 27.3.1 正式版发布",
-      "link": "https://www.ithome.com/1/045/423.htm",
-      "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来...",
-      "publishedRaw": "Mon, 21 Dec 2026 19:08:33 GMT",
-      "ts": 1797880113000,
+      "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+      "link": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。",
+      "publishedRaw": "Tue, 22 Dec 2026 00:20:46 +0000",
+      "ts": 1797898846000,
       "date": "2026-12-22",
-      "source": "IT之家",
+      "source": "爱范儿",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "Claude Opus 5.6 和 Sonnet 5.6 发布，强化编程和复杂任务处理能力",
+          "link": "https://www.oschina.net/news/504449/anthropic-claude-opus-5-6-and-sonnet-5-6",
+          "source": "开源中国",
+          "date": "2026-12-22",
+          "score": 0.143,
+          "bigram": 0.286,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": [
+            "launch"
+          ]
+        },
+        {
+          "title": "Anthropic发布Claude 5.6系列：自称追平GPT-6.3 Astra 成本仅三分之一",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1591936.htm",
+          "source": "cnBeta",
+          "date": "2026-12-22",
+          "score": 0.19,
+          "bigram": 0.381,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": [
+            "launch"
+          ]
+        },
+        {
+          "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6 新增3D建模功能",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1591922.htm",
+          "source": "cnBeta",
+          "date": "2026-12-22",
+          "score": 0.138,
+          "bigram": 0.275,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "different-product",
+          "topics": [
+            "launch"
+          ]
+        },
+        {
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "source": "TechCrunch",
+          "date": "2026-12-22",
+          "score": 0.053,
+          "bigram": 0.106,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "different-product",
+          "topics": [
+            "launch"
+          ]
+        },
+        {
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "link": "https://news.ycombinator.com/item?id=51000903",
+          "source": "Hacker News",
+          "date": "2026-12-22",
+          "score": 0.061,
+          "bigram": 0.122,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": []
+        },
+        {
+          "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+          "link": "https://twitter.com/littmath/status/2135122318204526837",
+          "source": "Hacker News",
+          "date": "2026-12-22",
+          "score": 0.095,
+          "bigram": 0.189,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": []
+        },
+        {
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Hacker News",
+          "date": "2026-12-22",
+          "score": 0.086,
+          "bigram": 0.172,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "余凯：2026 很糟心，但地平线没有「灰头土脸」",
+      "link": "http://www.geekpark.net/news/375780",
+      "summary": "12 月 18 日的深圳前海，空气里带着一些暖意，但地平线创始人兼 CEO 余凯却先聊了聊「寒冬」。 在 2026 地平线技术生态大会的开场，余凯非常坦诚：「实话实说，2026 年是一个挺糟心的一年。大家来到会场之前，心里可能在想，台上这个余凯是不是灰头土脸的？」 这句话有些自嘲，但背后也是整个汽车产业链在 2026 年的煎熬。这一年，中国乘用车零售销量同...",
+      "publishedRaw": "Tue, 22 Dec 2026 16:20:15 +0800",
+      "ts": 1797927615000,
+      "date": "2026-12-22",
+      "source": "极客公园",
       "lang": "zh"
     },
     {
-      "title": "三星移动业务主管要求下一代Galaxy手机要“让老用户迫不及待想换机”",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1591912.htm",
-      "summary": "三星移动业务负责人崔元俊（Won-Joon Choi）表示，希望未来的Galaxy手机能提供足够有吸引力的升级，让现有用户渴望尽快换机。报道指出，智能手机领域仍有创新，但步伐可以说已不如从前。性能提升日趋有限，即便是入门级机型，就其价格而言体验也相当出色。不过，随着人工智能技术飞速发展，三星希望打造一款能让用户为之兴奋的Galaxy手机。",
-      "publishedRaw": "Mon, 21 Dec 2026 19:24:57 GMT",
-      "ts": 1797881097000,
-      "date": "2026-12-22",
-      "source": "cnBeta",
-      "lang": "zh"
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "summary": "Pricing will remain the same for both models.",
-      "publishedRaw": "Mon, 21 Dec 2026 19:30:00 +0000",
-      "ts": 1797881400000,
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "publishedRaw": "Mon, 21 Dec 2026 21:55:48 +0000",
+      "ts": 1797890148000,
       "date": "2026-12-22",
       "source": "TechCrunch",
       "lang": "en"
     },
     {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the...",
-      "publishedRaw": "2026-12-21T14:00:00-05:00",
-      "ts": 1797879600000,
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of...",
+      "publishedRaw": "2026-12-21T18:05:26-05:00",
+      "ts": 1797894326000,
       "date": "2026-12-22",
       "source": "The Verge",
       "lang": "en"
     },
     {
-      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-      "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-      "publishedRaw": "Mon, 21 Dec 2026 19:11:18 +0000",
-      "ts": 1797880278000,
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "publishedRaw": "Tue, 22 Dec 2026 03:49:39 +0000",
+      "ts": 1797911379000,
       "date": "2026-12-22",
       "source": "Ars Technica",
       "lang": "en"
     },
     {
-      "title": "Timothée Chalamet Uses SNL to Call for AI Guardrails",
-      "link": "https://www.cnet.com/tech/services-and-software/timothee-chalamet-uses-snl-to-call-for-ai-guardrails/",
-      "summary": "The Dune star stopped short of calling for a Butlerian Jihad.",
-      "publishedRaw": "2026-12-21T17:46:05Z",
-      "ts": 1797875165000,
+      "title": "Epic Games’ Terms of Service Change: AI Hypocrisy or Savvy IP Protection?",
+      "link": "https://www.cnet.com/tech/gaming/epic-games-ai-terms-of-service-hypocrisy/",
+      "summary": "The company will block third parties from training AI on its games and expand parents’ legal responsibility for their kids’ spending.",
+      "publishedRaw": "2026-12-22T00:52:42Z",
+      "ts": 1797900762000,
       "date": "2026-12-22",
       "source": "CNET",
-      "lang": "en"
-    },
-    {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as...",
-      "publishedRaw": "Mon, 21 Dec 2026 18:13:37 +0000",
-      "ts": 1797876817000,
-      "date": "2026-12-22",
-      "source": "TechCrunch",
       "lang": "en"
     }
   ],
   "githubHot": [
     {
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan...",
+      "language": "Python",
+      "stars": "53,894",
+      "starsToday": "753",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型、命令行与开发者工具。"
+    },
+    {
       "name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": "8,551",
-      "starsToday": "1919",
+      "stars": "9,677",
+      "starsToday": "1926",
       "source": "GitHub Trending",
       "chineseMeaning": "TypeScript 项目，主要方向：AI / 大模型。"
     },
@@ -576,8 +696,8 @@
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars": "6,331",
-      "starsToday": "1826",
+      "stars": "7,513",
+      "starsToday": "1839",
       "source": "GitHub Trending",
       "chineseMeaning": "Python 项目，可理解为：围绕“An open ecosystem of parametric human models and perc...”的开源项目。"
     },
@@ -586,8 +706,8 @@
       "url": "https://github.com/openhackai/OpenHack",
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
-      "stars": "3,883",
-      "starsToday": "1189",
+      "stars": "4,503",
+      "starsToday": "1134",
       "source": "GitHub Trending",
       "chineseMeaning": "TypeScript 项目，可理解为：围绕“The #1 Open Source Pentest Harness”的开源项目。"
     },
@@ -596,125 +716,128 @@
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook...",
       "language": "Python",
-      "stars": "132,897",
-      "starsToday": "1738",
+      "stars": "133,779",
+      "starsToday": "1640",
       "source": "GitHub Trending",
       "chineseMeaning": "Python 项目，主要方向：多媒体生成与处理。"
-    },
-    {
-      "name": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars": "12,405",
-      "starsToday": "791",
-      "source": "GitHub Trending",
-      "chineseMeaning": "Rust 项目，主要方向：AI / 大模型、数据存储与检索。"
     }
   ],
   "builderSignals": [
     {
-      "title": "@harborframework @modal podcast now out https://t.co/OnakxZsxj1",
-      "summary": "@harborframework @modal podcast now out https://t.co/OnakxZsxj1",
+      "title": "christmas come early! opus 5.6 was previously codenamed model 6, and its notable that mod...",
+      "summary": "christmas come early! opus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat str...",
       "author": "",
-      "link": "https://x.com/swyx/status/2134794224235057294",
-      "publishedRaw": "2026-12-20T23:33:00.000Z",
-      "date": "2026-12-21",
+      "link": "https://x.com/swyx/status/2135134970553528709",
+      "publishedRaw": "2026-12-21T22:07:00.000Z",
+      "date": "2026-12-22",
       "source": "follow-builders X"
     },
     {
-      "title": "aie is all 3 https://t.co/eSkpcgbs3b https://t.co/fr4ivq2Kyz",
-      "summary": "aie is all 3 https://t.co/eSkpcgbs3b https://t.co/fr4ivq2Kyz",
+      "title": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://...",
+      "summary": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At",
       "author": "",
-      "link": "https://x.com/swyx/status/2134672169854697684",
-      "publishedRaw": "2026-12-20T15:28:00.000Z",
-      "date": "2026-12-20",
+      "link": "https://x.com/swyx/status/2135089834607911418",
+      "publishedRaw": "2026-12-21T19:07:39.000Z",
+      "date": "2026-12-22",
       "source": "follow-builders X"
     },
     {
-      "title": "as always there is a relevant @SiliconHBO clip https://t.co/4hbol93ULL https://t.co/p6R2w...",
-      "summary": "as always there is a relevant @SiliconHBO clip https://t.co/4hbol93ULL https://t.co/p6R2wH4r0e",
+      "title": "not quite leader but open source https://t.co/gcjEQtG0Up",
+      "summary": "not quite leader but open source https://t.co/gcjEQtG0Up",
       "author": "",
-      "link": "https://x.com/swyx/status/2134563051043205382",
-      "publishedRaw": "2026-12-20T08:14:24.000Z",
-      "date": "2026-12-20",
+      "link": "https://x.com/swyx/status/2135089256511217704",
+      "publishedRaw": "2026-12-21T19:05:21.000Z",
+      "date": "2026-12-22",
       "source": "follow-builders X"
     },
     {
-      "title": "This doesn’t look like much but it’s delicious (Nagasaki champon) https://t.co/DUcT8XPGyN",
-      "summary": "This doesn’t look like much but it’s delicious (Nagasaki champon) https://t.co/DUcT8XPGyN",
+      "title": "Source for the first chart: https://t.co/drSM4ZbVp7 https://t.co/9SvpgeBwJL",
+      "summary": "Source for the first chart: https://t.co/drSM4ZbVp7 https://t.co/9SvpgeBwJL",
       "author": "",
-      "link": "https://x.com/petergyang/status/2134855654649307275",
-      "publishedRaw": "2026-12-21T03:37:06.000Z",
-      "date": "2026-12-21",
+      "link": "https://x.com/bcherny/status/2135160429538423287",
+      "publishedRaw": "2026-12-21T23:48:10.000Z",
+      "date": "2026-12-22",
       "source": "follow-builders X"
     },
     {
-      "title": "I asked @ahuja_karan (Claude Duet lead) for specific examples of how small business owner...",
-      "summary": "I asked @ahuja_karan (Claude Duet lead) for specific examples of how small business owners are using Duet: \"One owner has 12 restaurants and was runn...",
+      "title": "Over the past few months, I have been thinking more than ever about the era of software t...",
+      "summary": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time sc...",
       "author": "",
-      "link": "https://x.com/petergyang/status/2134816154845904897",
-      "publishedRaw": "2026-12-21T01:00:08.000Z",
-      "date": "2026-12-21",
+      "link": "https://x.com/bcherny/status/2135160262756123032",
+      "publishedRaw": "2026-12-21T23:47:30.000Z",
+      "date": "2026-12-22",
       "source": "follow-builders X"
     }
   ],
   "demandSignals": [
     {
-      "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
-      "summary": "在线试写： https://betterblueblue.github.io/blue-editor/ 刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载，打开首页就能直接写点东西，试试一键排版、左右分屏，切换青瓷、笺纸、刊物、深靛、玄石、松烟 6 套皮肤...",
-      "link": "https://www.v2ex.com/t/1266141",
-      "source": "V2EX · 分享创造",
-      "publishedRaw": "2026-12-21T00:10:50.000Z",
-      "date": "2026-12-21",
+      "title": "年底最让人感动的 prompt",
+      "summary": "发给你的 ai，你会回来感谢我的[爱心] 「2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你...",
+      "link": "https://www.v2ex.com/t/1266501",
+      "source": "V2EX · 分享发现",
+      "publishedRaw": "2026-12-22T01:14:06.000Z",
+      "date": "2026-12-22",
       "points": 0,
-      "comments": 98,
+      "comments": 255,
       "demandType": "操作难题",
       "opportunity": "做一键化工具、教程产品或自动化脚本。",
       "score": 85
     },
     {
-      "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
-      "summary": "plus 只有一个小时的体验时间每周。 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
-      "link": "https://www.v2ex.com/t/1266158",
-      "source": "V2EX · OpenAI",
-      "publishedRaw": "2026-12-21T01:14:12.000Z",
-      "date": "2026-12-21",
+      "title": "你更喜欢哪种馅儿的饺子？有没有哪种馅儿惊艳过你？",
+      "summary": "几年前，吃了个莲菜馅儿的饺子，十分惊喜，一跃成了我的最爱，至到今天还是。",
+      "link": "https://www.v2ex.com/t/1266507",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-22T01:22:27.000Z",
+      "date": "2026-12-22",
       "points": 0,
       "comments": 97,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 85
+    },
+    {
+      "title": "告别 surge/clash 等，做了个 AI 时代的更好看好用的智能代理软件",
+      "summary": "开源的代理客户端我用过不少，内核一个比一个强，但说实话，很多界面和交互还停在上个世纪：出了问题只能翻日志猜，想让某个 App 换条线路得去手改配置，改完也不知道到底生效没有。 所以做了 Linker。我对它的要求就几条：界面和交互要自然，从用户要做的事出发，而不是把配置项堆到页...",
+      "link": "https://www.v2ex.com/t/1266522",
+      "source": "V2EX · 分享创造",
+      "publishedRaw": "2026-12-22T01:56:50.000Z",
+      "date": "2026-12-22",
+      "points": 0,
+      "comments": 90,
       "demandType": "操作难题",
       "opportunity": "做一键化工具、教程产品或自动化脚本。",
       "score": 85
     },
     {
-      "title": "考研失败了,我该怎么办",
-      "summary": "老哥们好,本人男 22 岁, 明年 6 月毕业,就读于山东大学威海 考研大概率考不上了,信息与计算科学跨考 11408,估分也就在 320 左右,考得上海交通大学浦江国际学院的电子信息专硕 调剂的话原本考虑上海科技大学,不过这个分数我感觉悬 现在我目前的打算是自己做点教培之类的...",
-      "link": "https://www.v2ex.com/t/1266312",
-      "source": "V2EX · 职场话题",
-      "publishedRaw": "2026-12-21T06:53:23.000Z",
-      "date": "2026-12-21",
+      "title": "Ask HN: Any way we could have an alternative, non-AI frontpage?",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=51004044",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-22T09:36:14Z",
+      "date": "2026-12-22",
+      "points": 3,
+      "comments": 1,
+      "demandType": "替代方案",
+      "opportunity": "整理竞品替代表、做迁移工具或对比页。",
+      "score": 73
+    },
+    {
+      "title": "Fresh issue inbox (fast lane) — December 2026",
+      "summary": "Fast-lane poller output. Each new issue in the watched pool shows up as a comment here with an `@mention`, which is what triggers the notif...",
+      "link": "https://github.com/inchang-ing/zcode-PR/issues/8",
+      "source": "GitHub Issue · inchang-ing/zcode-PR",
+      "publishedRaw": "2026-12-22T09:23:38Z",
+      "date": "2026-12-22",
       "points": 0,
-      "comments": 89,
+      "comments": 80,
       "demandType": "工具选型",
       "opportunity": "做细分场景榜单、决策助手或模板库。",
-      "score": 85
-    },
-    {
-      "title": "2026 年最值得购买的电子产品: OPPO Pad Mini",
-      "summary": "从 9 月苹果发布 iPhone Duo 以来, 我一直关注 阔折叠和小平板的 设备形态 原因很简单,在目前 AI 生产力如此爆炸的时代,我相信越来越多的人和我一样有着强烈的远程 vibecoding 的需求 在体验过各种远程工具以及各种 ADE 的移动端之后,我发现两个问题...",
-      "link": "https://www.v2ex.com/t/1266222",
-      "source": "V2EX · 分享创造",
-      "publishedRaw": "2026-12-21T02:54:13.000Z",
-      "date": "2026-12-21",
-      "points": 0,
-      "comments": 87,
-      "demandType": "操作难题",
-      "opportunity": "做一键化工具、教程产品或自动化脚本。",
-      "score": 85
+      "score": 60
     }
   ],
   "sourceWarnings": [],
-  "markdown": "# 科技日报 · 2026-12-22\n\n生成时间：2026-12-22 03:36:54（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [苹果 macOS 27.3.1 正式版发布](https://www.ithome.com/1/045/424.htm)\n\n- 来源：IT之家 · 2026-12-22\n- 摘要：IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 macO...\n\n### 2. [darktable 5.8.0 释出](https://www.solidot.org/story?sid=86226)\n\n- 来源：Solidot · 2026-12-22\n- 摘要：照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；W...\n\n### 3. [Anthropic修订《Claude 宪章》 加强对自主AI智能体的约束](https://www.cnbeta.com.tw/articles/tech/1591914.htm)\n\n- 来源：cnBeta · 2026-12-22\n- 摘要：Anthropic周一为旗下AI助手Claude推出新的安全防护措施，旨在随着日益自主的AI系统承担更复杂任务之际，防止其未经授权的行动和有害行为。此次修订凸显出外界日益增长的担忧：越来越独立的AI系统可能与其他机器相互协同并逃避人类控制，研究人员警告称，此类进展可能带来生存性风险。\n\n### 4. [苹果 iOS/iPadOS 27.3.1 正式版发布](https://www.ithome.com/1/045/423.htm)\n\n- 来源：IT之家 · 2026-12-22\n- 摘要：IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来...\n\n### 5. [三星移动业务主管要求下一代Galaxy手机要“让老用户迫不及待想换机”](https://www.cnbeta.com.tw/articles/tech/1591912.htm)\n\n- 来源：cnBeta · 2026-12-22\n- 摘要：三星移动业务负责人崔元俊（Won-Joon Choi）表示，希望未来的Galaxy手机能提供足够有吸引力的升级，让现有用户渴望尽快换机。报道指出，智能手机领域仍有创新，但步伐可以说已不如从前。性能提升日趋有限，即便是入门级机型，就其价格而言体验也相当出色。不过，随着人工智能技术飞速发展，三星希望打造一款能让用户为之兴奋的Galaxy手机。\n\n### 6. [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)\n\n- 来源：TechCrunch · 2026-12-22\n- 摘要：Pricing will remain the same for both models.\n\n### 7. [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)\n\n- 来源：The Verge · 2026-12-22\n- 摘要：On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the....\n\n### 8. [Private companies will land astronauts on the Moon. But who's calling the shots?](https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/)\n\n- 来源：Ars Technica · 2026-12-22\n- 摘要：Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.\n\n### 9. [Timothée Chalamet Uses SNL to Call for AI Guardrails](https://www.cnet.com/tech/services-and-software/timothee-chalamet-uses-snl-to-call-for-ai-guardrails/)\n\n- 来源：CNET · 2026-12-22\n- 摘要：The Dune star stopped short of calling for a Butlerian Jihad.\n\n### 10. [Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)\n\n- 来源：TechCrunch · 2026-12-22\n- 摘要：Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as....\n\n## GitHub 热点（5 个）\n\n### 1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)\n\n- 元信息：TypeScript · Stars 8,551 · Today +1919 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型。\n- 原文简介：Cinematic launch films and motion design from code, directed by your coding agent.\n\n### 2. [google/GNM](https://github.com/google/GNM)\n\n- 元信息：Python · Stars 6,331 · Today +1826 · GitHub Trending\n- 中文释义：Python 项目，可理解为：围绕“An open ecosystem of parametric human models and perc...”的开源项目。\n- 原文简介：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\n\n### 3. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)\n\n- 元信息：TypeScript · Stars 3,883 · Today +1189 · GitHub Trending\n- 中文释义：TypeScript 项目，可理解为：围绕“The #1 Open Source Pentest Harness”的开源项目。\n- 原文简介：The #1 Open Source Pentest Harness\n\n### 4. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)\n\n- 元信息：Python · Stars 132,897 · Today +1738 · GitHub Trending\n- 中文释义：Python 项目，主要方向：多媒体生成与处理。\n- 原文简介：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook...\n\n### 5. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)\n\n- 元信息：Rust · Stars 12,405 · Today +791 · GitHub Trending\n- 中文释义：Rust 项目，主要方向：AI / 大模型、数据存储与检索。\n- 原文简介：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.\n\n## AI Builders 动态（5 条）\n\n### 1. [@harborframework @modal podcast now out https://t.co/OnakxZsxj1](https://x.com/swyx/status/2134794224235057294)\n\n- 来源：follow-builders X · 2026-12-21\n- 摘要：@harborframework @modal podcast now out https://t.co/OnakxZsxj1\n\n### 2. [aie is all 3 https://t.co/eSkpcgbs3b https://t.co/fr4ivq2Kyz](https://x.com/swyx/status/2134672169854697684)\n\n- 来源：follow-builders X · 2026-12-20\n- 摘要：aie is all 3 https://t.co/eSkpcgbs3b https://t.co/fr4ivq2Kyz\n\n### 3. [as always there is a relevant @SiliconHBO clip https://t.co/4hbol93ULL https://t.co/p6R2w...](https://x.com/swyx/status/2134563051043205382)\n\n- 来源：follow-builders X · 2026-12-20\n- 摘要：as always there is a relevant @SiliconHBO clip https://t.co/4hbol93ULL https://t.co/p6R2wH4r0e\n\n### 4. [This doesn’t look like much but it’s delicious (Nagasaki champon) https://t.co/DUcT8XPGyN](https://x.com/petergyang/status/2134855654649307275)\n\n- 来源：follow-builders X · 2026-12-21\n- 摘要：This doesn’t look like much but it’s delicious (Nagasaki champon) https://t.co/DUcT8XPGyN\n\n### 5. [I asked @ahuja_karan (Claude Duet lead) for specific examples of how small business owner...](https://x.com/petergyang/status/2134816154845904897)\n\n- 来源：follow-builders X · 2026-12-21\n- 摘要：I asked @ahuja_karan (Claude Duet lead) for specific examples of how small business owners are using Duet: \"One owner has 12 restaurants and was runn...\n\n## 今日需求雷达（4 条）\n\n### 1. [做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了](https://www.v2ex.com/t/1266141)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 分享创造 · 2026-12-21\n- 原文摘要：在线试写： https://betterblueblue.github.io/blue-editor/ 刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载，打开首页就能直接写点东西，试试一键排版、左右分屏，切换青瓷、笺纸、刊物、深靛、玄石、松烟 6 套皮肤...\n\n### 2. [v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下](https://www.v2ex.com/t/1266158)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · OpenAI · 2026-12-21\n- 原文摘要：plus 只有一个小时的体验时间每周。 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！\n\n### 3. [考研失败了,我该怎么办](https://www.v2ex.com/t/1266312)\n\n- 需求强度：85/100\n- 痛点类型：工具选型\n- 产品机会：做细分场景榜单、决策助手或模板库。\n- 来源：V2EX · 职场话题 · 2026-12-21\n- 原文摘要：老哥们好,本人男 22 岁, 明年 6 月毕业,就读于山东大学威海 考研大概率考不上了,信息与计算科学跨考 11408,估分也就在 320 左右,考得上海交通大学浦江国际学院的电子信息专硕 调剂的话原本考虑上海科技大学,不过这个分数我感觉悬 现在我目前的打算是自己做点教培之类的...\n\n### 4. [2026 年最值得购买的电子产品: OPPO Pad Mini](https://www.v2ex.com/t/1266222)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 分享创造 · 2026-12-21\n- 原文摘要：从 9 月苹果发布 iPhone Duo 以来, 我一直关注 阔折叠和小平板的 设备形态 原因很简单,在目前 AI 生产力如此爆炸的时代,我相信越来越多的人和我一样有着强烈的远程 vibecoding 的需求 在体验过各种远程工具以及各种 ADE 的移动端之后,我发现两个问题...\n\n## 过滤统计\n\n- 推广/优惠码条目：10 条\n- 摘要样板清洗：212 条\n",
+  "markdown": "# 科技日报 · 2026-12-22\n\n生成时间：2026-12-22 17:40:31（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [谷歌改版 YouTube 界面引用户强烈不满：侧边栏无法折叠、常用功能难找](https://www.ithome.com/1/045/813.htm)\n\n- 来源：IT之家 · 2026-12-22\n- 摘要：IT之家 12 月 22 日消息，据科技媒体 neowin 今天报道，谷歌时不时会对 YouTube 的界面进行更新和改版，这些改进的用户反馈通常比较负面。 如今谷歌再度对 YouTube 进行界面调整，将侧边栏改为不能折叠，占用原本用于展示视频缩略图的宝贵空间。导航选项也经过重新编排，一些原本能直接点到的功能如今被放在二级菜单，部分用户还发现侧边栏按钮新...\n- 相关报道：[新版YouTube界面侧边栏无法收起引发大批用户不满](https://www.cnbeta.com.tw/articles/tech/1592040.htm)\n\n### 2. [App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔](https://sspai.com/post/120416)\n\n- 来源：少数派 · 2026-12-22\n- 摘要：在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。\n\n### 3. [Meta 被控上传了 82 TiB 安娜的档案盗版书库](https://www.solidot.org/story?sid=86230)\n\n- 来源：Solidot · 2026-12-22\n- 摘要：根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知规模最大的、未经授权的受版权保护作品文件共享行为，持续时间长达 21 个月（2022 年 10 月至 2024 年 6...\n\n### 4. [灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”](https://www.qbitai.com/2026/12/518786.html)\n\n- 来源：量子位 · 2026-12-22\n- 摘要：不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据\n\n### 5. [刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了](https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-22\n- 摘要：AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。\n- 相关报道：[Claude Opus 5.6 和 Sonnet 5.6 发布，强化编程和复杂任务处理能力](https://www.oschina.net/news/504449/anthropic-claude-opus-5-6-and-sonnet-5-6)、[Anthropic发布Claude 5.6系列：自称追平GPT-6.3 Astra 成本仅三分之一](https://www.cnbeta.com.tw/articles/tech/1591936.htm)、[Anthropic发布Claude Opus 5.6与Sonnet 5.6 新增3D建模功能](https://www.cnbeta.com.tw/articles/tech/1591922.htm)、[Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)、[Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)、[Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837)、[Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)\n\n### 6. [余凯：2026 很糟心，但地平线没有「灰头土脸」](http://www.geekpark.net/news/375780)\n\n- 来源：极客公园 · 2026-12-22\n- 摘要：12 月 18 日的深圳前海，空气里带着一些暖意，但地平线创始人兼 CEO 余凯却先聊了聊「寒冬」。 在 2026 地平线技术生态大会的开场，余凯非常坦诚：「实话实说，2026 年是一个挺糟心的一年。大家来到会场之前，心里可能在想，台上这个余凯是不是灰头土脸的？」 这句话有些自嘲，但背后也是整个汽车产业链在 2026 年的煎熬。这一年，中国乘用车零售销量同...\n\n### 7. [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)\n\n- 来源：TechCrunch · 2026-12-22\n- 摘要：In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.\n\n### 8. [Nvidia scandal propels Congress to crack down on chip exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia)\n\n- 来源：The Verge · 2026-12-22\n- 摘要：Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of....\n\n### 9. [Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.](https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/)\n\n- 来源：Ars Technica · 2026-12-22\n- 摘要：\"This vehicle, it’s operational, and it’s time to really start to scale.\"\n\n### 10. [Epic Games’ Terms of Service Change: AI Hypocrisy or Savvy IP Protection?](https://www.cnet.com/tech/gaming/epic-games-ai-terms-of-service-hypocrisy/)\n\n- 来源：CNET · 2026-12-22\n- 摘要：The company will block third parties from training AI on its games and expand parents’ legal responsibility for their kids’ spending.\n\n## GitHub 热点（5 个）\n\n### 1. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)\n\n- 元信息：Python · Stars 53,894 · Today +753 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、命令行与开发者工具。\n- 原文简介：3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan...\n\n### 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)\n\n- 元信息：TypeScript · Stars 9,677 · Today +1926 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型。\n- 原文简介：Cinematic launch films and motion design from code, directed by your coding agent.\n\n### 3. [google/GNM](https://github.com/google/GNM)\n\n- 元信息：Python · Stars 7,513 · Today +1839 · GitHub Trending\n- 中文释义：Python 项目，可理解为：围绕“An open ecosystem of parametric human models and perc...”的开源项目。\n- 原文简介：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\n\n### 4. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)\n\n- 元信息：TypeScript · Stars 4,503 · Today +1134 · GitHub Trending\n- 中文释义：TypeScript 项目，可理解为：围绕“The #1 Open Source Pentest Harness”的开源项目。\n- 原文简介：The #1 Open Source Pentest Harness\n\n### 5. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)\n\n- 元信息：Python · Stars 133,779 · Today +1640 · GitHub Trending\n- 中文释义：Python 项目，主要方向：多媒体生成与处理。\n- 原文简介：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook...\n\n## AI Builders 动态（5 条）\n\n### 1. [christmas come early! opus 5.6 was previously codenamed model 6, and its notable that mod...](https://x.com/swyx/status/2135134970553528709)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：christmas come early! opus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat str...\n\n### 2. [this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://...](https://x.com/swyx/status/2135089834607911418)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At\n\n### 3. [not quite leader but open source https://t.co/gcjEQtG0Up](https://x.com/swyx/status/2135089256511217704)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：not quite leader but open source https://t.co/gcjEQtG0Up\n\n### 4. [Source for the first chart: https://t.co/drSM4ZbVp7 https://t.co/9SvpgeBwJL](https://x.com/bcherny/status/2135160429538423287)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：Source for the first chart: https://t.co/drSM4ZbVp7 https://t.co/9SvpgeBwJL\n\n### 5. [Over the past few months, I have been thinking more than ever about the era of software t...](https://x.com/bcherny/status/2135160262756123032)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time sc...\n\n## 今日需求雷达（5 条）\n\n### 1. [年底最让人感动的 prompt](https://www.v2ex.com/t/1266501)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 分享发现 · 2026-12-22\n- 原文摘要：发给你的 ai，你会回来感谢我的[爱心] 「2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你...\n\n### 2. [你更喜欢哪种馅儿的饺子？有没有哪种馅儿惊艳过你？](https://www.v2ex.com/t/1266507)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 生活 · 2026-12-22\n- 原文摘要：几年前，吃了个莲菜馅儿的饺子，十分惊喜，一跃成了我的最爱，至到今天还是。\n\n### 3. [告别 surge/clash 等，做了个 AI 时代的更好看好用的智能代理软件](https://www.v2ex.com/t/1266522)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 分享创造 · 2026-12-22\n- 原文摘要：开源的代理客户端我用过不少，内核一个比一个强，但说实话，很多界面和交互还停在上个世纪：出了问题只能翻日志猜，想让某个 App 换条线路得去手改配置，改完也不知道到底生效没有。 所以做了 Linker。我对它的要求就几条：界面和交互要自然，从用户要做的事出发，而不是把配置项堆到页...\n\n### 4. [Ask HN: Any way we could have an alternative, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)\n\n- 需求强度：73/100\n- 痛点类型：替代方案\n- 产品机会：整理竞品替代表、做迁移工具或对比页。\n- 来源：Hacker News Ask HN · 2026-12-22\n\n### 5. [Fresh issue inbox (fast lane) — December 2026](https://github.com/inchang-ing/zcode-PR/issues/8)\n\n- 需求强度：60/100\n- 痛点类型：工具选型\n- 产品机会：做细分场景榜单、决策助手或模板库。\n- 来源：GitHub Issue · inchang-ing/zcode-PR · 2026-12-22\n- 原文摘要：Fast-lane poller output. Each new issue in the watched pool shows up as a comment here with an `@mention`, which is what triggers the notif...\n\n## 过滤统计\n\n- 推广/优惠码条目：10 条\n- 摘要样板清洗：217 条\n",
   "notification": {
     "attempted": true,
     "delivered": true
