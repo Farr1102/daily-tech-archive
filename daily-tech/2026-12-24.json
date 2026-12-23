@@ -1,0 +1,702 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24 00:55:58",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "generatedBy": "github-actions-schedule",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 5,
+  "sourceCounts": {
+    "IT之家": 2,
+    "cnBeta": 2,
+    "TechCrunch": 1,
+    "The Verge": 2,
+    "Ars Technica": 1,
+    "CNET": 2
+  },
+  "sourcesUsed": 6,
+  "availableSources": 17,
+  "relaxedPerSourceCap": false,
+  "filterStats": {
+    "promo": {
+      "count": 5,
+      "bySource": {
+        "Wired": 4,
+        "Solidot": 1
+      },
+      "items": [
+        {
+          "source": "Wired",
+          "title": "How to Get the Best AT&T Trade-In Deal",
+          "link": "https://www.wired.com/story/best-att-trade-in-deals/",
+          "reason": "title matched \\b(?:best|top)\\b[^.]{0,40}\\bdeals?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+          "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
+          "reason": "title matched \\b(?:best|top)\\b[^.]{0,40}\\bdeals?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+          "link": "https://www.wired.com/story/best-aer-deals-december-2026/",
+          "reason": "title matched \\b\\d{1,2}\\s*%\\s*off\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+          "link": "https://www.wired.com/story/best-sonos-deals-december-2026/",
+          "reason": "title matched \\b\\d{1,2}\\s*%\\s*off\\b"
+        },
+        {
+          "source": "Solidot",
+          "title": "日本智能手机竞争法生效一年之后佣金下降",
+          "link": "https://www.solidot.org/story?sid=86225",
+          "reason": "title matched 佣金"
+        }
+      ]
+    },
+    "boilerplate": {
+      "count": 211,
+      "bySource": {
+        "IT之家": 1,
+        "少数派": 10,
+        "GitHub Blog": 10,
+        "InfoQ 中文": 20,
+        "爱范儿": 20,
+        "cnBeta": 150
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "海信昂扬回音壁音响 U500T 发布：真 5.1 声道、总功率 660W，2499 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：《塞尔达传说》真人电影预告公布等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派评 | 近期值得关注的 App",
+          "removed": [
+            "下载少数派客户端[\\s\\S]*$"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Highlights from Git 2.98",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Update on the May 2026 GitHub security incident",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "GitHub availability report: November 2026",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Creative coding from algoraves to quantum computing",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI人才培养实效，听企业说｜头部智能终端企业AI人才体系化升级实践",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "智能体时代企业如何培养“超级员工”？极客时间解码AI人才培养的底层逻辑",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "七成新车搭载 L2，辅助驾驶的下一轮技术升级在哪里",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "刚重掌英伟达，黄仁勋就开始为离场做准备：亲手写下 CEO 接班人计划，部分芯片只租不卖",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "讯飞开放平台语音测评产品白皮书",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "“用自己的猫对抗你们的神！”Mistral CEO 炮轰 Anthropic：当年靠开源学，如今搞限制？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "企业 AI 落地的分水岭，藏在第一个业务问题里 ｜ 技术趋势",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 时代，中国高校将走出怎样一代创业者？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "虚拟机启动不了，还要拆磁盘修？微软重构 Azure VM 故障恢复流程",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 智能体时代的架构即代码：来自 FINOS CALM 的实践启示",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "对话上海海思：从服务大客户到走进开发者｜C位面对面",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "PayPal MCP 网关处理近 200 台服务器 360 万次工具调用",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Uber 如何验证智能体技能能否提升效果",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": ".NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "人类首次！星舰实现「一塔双捕」，火箭完全复用时代正在到来",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
+      "link": "https://www.ithome.com/1/046/607.htm",
+      "summary": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排， 除数据备份与迁移功能外，其他功能都会停止使用 。 IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造， 今年 3 月开启内测 ； 可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等...",
+      "publishedRaw": "Wed, 23 Dec 2026 16:25:56 GMT",
+      "ts": 1798043156000,
+      "date": "2026-12-24",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "三星新款电磁灶可监测锅中水温变化 水将沸腾时自动降低火力防止溢出",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592316.htm",
+      "summary": "在约两周后开幕的2027年国际消费电子展（CES）之前，三星提前预告了将在展会上发布的部分产品。除本周早些时候预告的“下一代电视”之外，三星还宣布推出一款新型电磁灶（电磁炉灶）。这款产品能在用户忙于其他厨房事务、无暇盯着锅时，防止锅中的水意外沸腾溢出。",
+      "publishedRaw": "Wed, 23 Dec 2026 16:51:12 GMT",
+      "ts": 1798044672000,
+      "date": "2026-12-24",
+      "source": "cnBeta",
+      "lang": "zh"
+    },
+    {
+      "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情",
+      "link": "https://www.ithome.com/1/046/606.htm",
+      "summary": "IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“ 听说上面的表情，只有鸿蒙手机才能看到。 ” IT之家注意到，从网页端查看博主的微博确实无法看见这一表情， 不过搭载鸿蒙系统的手机上却可以正常显示 （安卓 / iOS 端也无法正常显示，安卓显示为空白，iO...",
+      "publishedRaw": "Wed, 23 Dec 2026 16:13:41 GMT",
+      "ts": 1798042421000,
+      "date": "2026-12-24",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "微软全面重构驱动程序机制 计划将安全软件移出Windows内核",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592314.htm",
+      "summary": "微软正通过“驱动质量计划”（DQI）提升Windows设备驱动的可靠性与安全性。开发团队为这一目标已努力了相当长时间。微软现在简要回顾了过去三个月里驱动平台发生的大量变化。",
+      "publishedRaw": "Wed, 23 Dec 2026 16:13:15 GMT",
+      "ts": 1798042395000,
+      "date": "2026-12-24",
+      "source": "cnBeta",
+      "lang": "zh"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "publishedRaw": "Wed, 23 Dec 2026 16:43:29 +0000",
+      "ts": 1798044209000,
+      "date": "2026-12-24",
+      "source": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+      "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\"...",
+      "publishedRaw": "2026-12-23T11:46:55-05:00",
+      "ts": 1798044415000,
+      "date": "2026-12-24",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "publishedRaw": "Wed, 23 Dec 2026 16:01:07 +0000",
+      "ts": 1798041667000,
+      "date": "2026-12-24",
+      "source": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "title": "Update Your iPhone Now: iOS 27.3.1 Patches a Flaw Linked to a ‘Sophisticated’ Attack",
+      "link": "https://www.cnet.com/tech/services-and-software/ios-27-3-1-update-fixes/",
+      "summary": "Apple’s latest update skips new features to fix a serious security bug and an iCloud Private Relay IP leak.",
+      "publishedRaw": "2026-12-23T16:28:29Z",
+      "ts": 1798043309000,
+      "date": "2026-12-24",
+      "source": "CNET",
+      "lang": "en"
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of re...",
+      "publishedRaw": "2026-12-23T11:07:21-05:00",
+      "ts": 1798042041000,
+      "date": "2026-12-24",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 23, #821",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-23-puzzle-821/",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition No. 821 on Wednesday, Dec. 23, then all four answers.",
+      "publishedRaw": "2026-12-23T16:20:56Z",
+      "ts": 1798042856000,
+      "date": "2026-12-24",
+      "source": "CNET",
+      "lang": "en"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": "10,633",
+      "starsToday": "2976",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型、网页 / 前端体验、命令行与开发者工具。"
+    },
+    {
+      "name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": "8,841",
+      "starsToday": "1059",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，可理解为：围绕“An open ecosystem of parametric human models and perc...”的开源项目。"
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": "12,450",
+      "starsToday": "494",
+      "source": "GitHub Trending",
+      "chineseMeaning": "C++ 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars": "27,060",
+      "starsToday": "430",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": "42,985",
+      "starsToday": "744",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "uh oh, neuralese is much much stronger than chain of thought. to be expected but the alig...",
+      "summary": "uh oh, neuralese is much much stronger than chain of thought. to be expected but the alignment guys are not going to like what happens next https://t...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2135582415393566933",
+      "publishedRaw": "2026-12-23T03:44:59.000Z",
+      "date": "2026-12-23",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Imagine not having tried 6.3 Astra yet",
+      "summary": "Imagine not having tried 6.3 Astra yet",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2135597714704670741",
+      "publishedRaw": "2026-12-23T04:45:47.000Z",
+      "date": "2026-12-23",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat p...",
+      "summary": "ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. All I'm doing is pressing enter.",
+      "author": "",
+      "link": "https://x.com/petergyang/status/2135543588432011338",
+      "publishedRaw": "2026-12-23T01:10:42.000Z",
+      "date": "2026-12-23",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme...",
+      "summary": "If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme park with arguably the best winter light illuminations. It w...",
+      "author": "",
+      "link": "https://x.com/petergyang/status/2135539874946306558",
+      "publishedRaw": "2026-12-23T00:55:57.000Z",
+      "date": "2026-12-23",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "I don't know how I feel about every lab doubling limits during the holidays. I guess we s...",
+      "summary": "I don't know how I feel about every lab doubling limits during the holidays. I guess we shouldn't complain about free tokens but my hot take is that...",
+      "author": "",
+      "link": "https://x.com/petergyang/status/2135519181600866401",
+      "publishedRaw": "2026-12-22T23:33:43.000Z",
+      "date": "2026-12-23",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "两个月前还在劝大家别换车，昨天老婆给我换了辆 SU7",
+      "summary": "前情提要： 考虑再三，我发现，不换车最省钱 本来我是计划 all in QQQ，骑电动车上下班，能省就省，早日实现财富自由。 由于油价太高，我的老宝马基本上不开。结果就是老婆整天坐着我的电动车，风里来，雨里去。 最近这边下了场雪，一早上摔了两跤，晚上跟老婆说了这件事。 第二天她...",
+      "link": "https://www.v2ex.com/t/1266945",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2026-12-23T06:06:33.000Z",
+      "date": "2026-12-23",
+      "points": 0,
+      "comments": 166,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "相亲对象说我不会来事",
+      "summary": "今年的冬天，不知为何，格外寒冷。 前几年，我的电脑还在卧室里面放着，客厅炉子生上火后，把卧室门打开就行了。今年实在扛不住，早早就把电脑搬了出来。幸好客厅足够大，炉子北边是我小小的工作间，南边摆着沙发与电视。 前几天晚饭后，家里来了位客人，论辈分，我得叫他一声爷爷。爷爷和老爸一边...",
+      "link": "https://www.v2ex.com/t/1266868",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-23T02:41:11.000Z",
+      "date": "2026-12-23",
+      "points": 0,
+      "comments": 150,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "再一次被学历卡了",
+      "summary": "一面线上都聊得很好，这家工资也给的 3 到 4w 然后 14 薪，然后到了发现公司确实很大肉眼可见的很可以，然后就是先填登记表，我简历写的吉林大学四年本科，实际是自考，填写的时候我如实勾选了自考，然后 hr 看了后说和简历不一样，写在脸上的无奈说可能不太行我就知道了寒暄下准备走...",
+      "link": "https://www.v2ex.com/t/1266890",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2026-12-23T03:13:07.000Z",
+      "date": "2026-12-23",
+      "points": 0,
+      "comments": 86,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "Tell HN: Mathematical problem not solved by AI",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=51023443",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-23T14:23:34Z",
+      "date": "2026-12-23",
+      "points": 4,
+      "comments": 2,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 75
+    },
+    {
+      "title": "I have an AI proof stack. I know how to defeat AI",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=51022786",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-23T13:27:11Z",
+      "date": "2026-12-23",
+      "points": 3,
+      "comments": 0,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 71
+    }
+  ],
+  "sourceWarnings": [],
+  "markdown": "# 科技日报 · 2026-12-24\n\n生成时间：2026-12-24 00:55:58（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运](https://www.ithome.com/1/046/607.htm)\n\n- 来源：IT之家 · 2026-12-24\n- 摘要：IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排， 除数据备份与迁移功能外，其他功能都会停止使用 。 IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造， 今年 3 月开启内测 ； 可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等...\n\n### 2. [三星新款电磁灶可监测锅中水温变化 水将沸腾时自动降低火力防止溢出](https://www.cnbeta.com.tw/articles/tech/1592316.htm)\n\n- 来源：cnBeta · 2026-12-24\n- 摘要：在约两周后开幕的2027年国际消费电子展（CES）之前，三星提前预告了将在展会上发布的部分产品。除本周早些时候预告的“下一代电视”之外，三星还宣布推出一款新型电磁灶（电磁炉灶）。这款产品能在用户忙于其他厨房事务、无暇盯着锅时，防止锅中的水意外沸腾溢出。\n\n### 3. [华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情](https://www.ithome.com/1/046/606.htm)\n\n- 来源：IT之家 · 2026-12-24\n- 摘要：IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“ 听说上面的表情，只有鸿蒙手机才能看到。 ” IT之家注意到，从网页端查看博主的微博确实无法看见这一表情， 不过搭载鸿蒙系统的手机上却可以正常显示 （安卓 / iOS 端也无法正常显示，安卓显示为空白，iO...\n\n### 4. [微软全面重构驱动程序机制 计划将安全软件移出Windows内核](https://www.cnbeta.com.tw/articles/tech/1592314.htm)\n\n- 来源：cnBeta · 2026-12-24\n- 摘要：微软正通过“驱动质量计划”（DQI）提升Windows设备驱动的可靠性与安全性。开发团队为这一目标已努力了相当长时间。微软现在简要回顾了过去三个月里驱动平台发生的大量变化。\n\n### 5. [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)\n\n- 来源：TechCrunch · 2026-12-24\n- 摘要：AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.\n\n### 6. [Samsung’s new stove will watch your pot so it doesn’t boil over](https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration)\n\n- 来源：The Verge · 2026-12-24\n- 摘要：Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\"....\n\n### 7. [US AI regulations, from principles to (a lack of) actions](https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/)\n\n- 来源：Ars Technica · 2026-12-24\n- 摘要：Dr. Alondra Nelson talks about how the US might handle AI regulation.\n\n### 8. [Update Your iPhone Now: iOS 27.3.1 Patches a Flaw Linked to a ‘Sophisticated’ Attack](https://www.cnet.com/tech/services-and-software/ios-27-3-1-update-fixes/)\n\n- 来源：CNET · 2026-12-24\n- 摘要：Apple’s latest update skips new features to fix a serious security bug and an iCloud Private Relay IP leak.\n\n### 9. [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)\n\n- 来源：The Verge · 2026-12-24\n- 摘要：Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of re...\n\n### 10. [Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 23, #821](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-23-puzzle-821/)\n\n- 来源：CNET · 2026-12-24\n- 摘要：Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition No. 821 on Wednesday, Dec. 23, then all four answers.\n\n## GitHub 热点（5 个）\n\n### 1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)\n\n- 元信息：Python · Stars 10,633 · Today +2976 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、网页 / 前端体验、命令行与开发者工具。\n- 原文简介：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.\n\n### 2. [google/GNM](https://github.com/google/GNM)\n\n- 元信息：Python · Stars 8,841 · Today +1059 · GitHub Trending\n- 中文释义：Python 项目，可理解为：围绕“An open ecosystem of parametric human models and perc...”的开源项目。\n- 原文简介：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\n\n### 3. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)\n\n- 元信息：C++ · Stars 12,450 · Today +494 · GitHub Trending\n- 中文释义：C++ 项目，主要方向：AI / 大模型。\n- 原文简介：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.\n\n### 4. [google/skills](https://github.com/google/skills)\n\n- 元信息：Python · Stars 27,060 · Today +430 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Agent Skills for Google products and technologies\n\n### 5. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)\n\n- 元信息：Python · Stars 42,985 · Today +744 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：\"Vibe-Trading: Your Personal Trading Agent\"\n\n## AI Builders 动态（5 条）\n\n### 1. [uh oh, neuralese is much much stronger than chain of thought. to be expected but the alig...](https://x.com/swyx/status/2135582415393566933)\n\n- 来源：follow-builders X · 2026-12-23\n- 摘要：uh oh, neuralese is much much stronger than chain of thought. to be expected but the alignment guys are not going to like what happens next https://t...\n\n### 2. [Imagine not having tried 6.3 Astra yet](https://x.com/thsottiaux/status/2135597714704670741)\n\n- 来源：follow-builders X · 2026-12-23\n- 摘要：Imagine not having tried 6.3 Astra yet\n\n### 3. [ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat p...](https://x.com/petergyang/status/2135543588432011338)\n\n- 来源：follow-builders X · 2026-12-23\n- 摘要：ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. All I'm doing is pressing enter.\n\n### 4. [If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme...](https://x.com/petergyang/status/2135539874946306558)\n\n- 来源：follow-builders X · 2026-12-23\n- 摘要：If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme park with arguably the best winter light illuminations. It w...\n\n### 5. [I don't know how I feel about every lab doubling limits during the holidays. I guess we s...](https://x.com/petergyang/status/2135519181600866401)\n\n- 来源：follow-builders X · 2026-12-23\n- 摘要：I don't know how I feel about every lab doubling limits during the holidays. I guess we shouldn't complain about free tokens but my hot take is that...\n\n## 今日需求雷达（5 条）\n\n### 1. [两个月前还在劝大家别换车，昨天老婆给我换了辆 SU7](https://www.v2ex.com/t/1266945)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 问与答 · 2026-12-23\n- 原文摘要：前情提要： 考虑再三，我发现，不换车最省钱 本来我是计划 all in QQQ，骑电动车上下班，能省就省，早日实现财富自由。 由于油价太高，我的老宝马基本上不开。结果就是老婆整天坐着我的电动车，风里来，雨里去。 最近这边下了场雪，一早上摔了两跤，晚上跟老婆说了这件事。 第二天她...\n\n### 2. [相亲对象说我不会来事](https://www.v2ex.com/t/1266868)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 生活 · 2026-12-23\n- 原文摘要：今年的冬天，不知为何，格外寒冷。 前几年，我的电脑还在卧室里面放着，客厅炉子生上火后，把卧室门打开就行了。今年实在扛不住，早早就把电脑搬了出来。幸好客厅足够大，炉子北边是我小小的工作间，南边摆着沙发与电视。 前几天晚饭后，家里来了位客人，论辈分，我得叫他一声爷爷。爷爷和老爸一边...\n\n### 3. [再一次被学历卡了](https://www.v2ex.com/t/1266890)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 问与答 · 2026-12-23\n- 原文摘要：一面线上都聊得很好，这家工资也给的 3 到 4w 然后 14 薪，然后到了发现公司确实很大肉眼可见的很可以，然后就是先填登记表，我简历写的吉林大学四年本科，实际是自考，填写的时候我如实勾选了自考，然后 hr 看了后说和简历不一样，写在脸上的无奈说可能不太行我就知道了寒暄下准备走...\n\n### 4. [Tell HN: Mathematical problem not solved by AI](https://news.ycombinator.com/item?id=51023443)\n\n- 需求强度：75/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：Hacker News Ask HN · 2026-12-23\n\n### 5. [I have an AI proof stack. I know how to defeat AI](https://news.ycombinator.com/item?id=51022786)\n\n- 需求强度：71/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-23\n\n## 过滤统计\n\n- 推广/优惠码条目：5 条\n- 摘要样板清洗：211 条\n",
+  "notification": {
+    "attempted": true,
+    "delivered": true
+  }
+}
