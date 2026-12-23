@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23 01:19:07",
+  "generatedAt": "2026-12-23 17:20:36",
   "timezone": "Asia/Shanghai",
   "timezoneLabel": "北京时间 UTC+8",
   "generatedBy": "github-actions-schedule",
@@ -10,48 +10,32 @@
   "demandSignalCount": 5,
   "sourceCounts": {
     "IT之家": 1,
-    "Solidot": 2,
-    "cnBeta": 2,
-    "TechCrunch": 2,
+    "少数派": 1,
+    "Solidot": 1,
+    "量子位": 1,
+    "爱范儿": 1,
+    "极客公园": 1,
+    "TechCrunch": 1,
     "The Verge": 1,
-    "CNET": 1,
-    "GitHub Blog": 1
+    "Ars Technica": 1,
+    "CNET": 1
   },
-  "sourcesUsed": 7,
+  "sourcesUsed": 10,
   "availableSources": 17,
   "relaxedPerSourceCap": false,
   "filterStats": {
     "promo": {
-      "count": 14,
+      "count": 10,
       "bySource": {
-        "IT之家": 4,
+        "IT之家": 1,
         "Solidot": 1,
-        "Wired": 8,
-        "cnBeta": 1
+        "Wired": 8
       },
       "items": [
         {
           "source": "IT之家",
-          "title": "索尼 PSN 商店开启“假日优惠”游戏促销，《羊蹄山之魂》首次打折到手价 403.28 港币",
-          "link": "https://www.ithome.com/1/045/952.htm",
-          "reason": "title matched 促销"
-        },
-        {
-          "source": "IT之家",
-          "title": "国补后到手价 1274.15 元起：小米 REDMI Note 18 标准版发布，8888mAh 大电池、7 英寸大屏",
-          "link": "https://www.ithome.com/1/045/920.htm",
-          "reason": "title matched 到手价"
-        },
-        {
-          "source": "IT之家",
-          "title": "华为星芒年末促销：OSTA O1 Pro 新老用户均可获赠 66W 冰糖充电器，2027 年 2 月底截止",
-          "link": "https://www.ithome.com/1/045/919.htm",
-          "reason": "title matched 促销"
-        },
-        {
-          "source": "IT之家",
-          "title": "国补到手价 1529.15 元起：小米 REDMI Note 18 Pro 手机发布，天玑 7300e-Ultra 芯片",
-          "link": "https://www.ithome.com/1/045/915.htm",
+          "title": "AOC 推出 AG257QS6 显示器：24.5\" QHD 360Hz HDR400，到手价 2049 元",
+          "link": "https://www.ithome.com/1/046/223.htm",
           "reason": "title matched 到手价"
         },
         {
@@ -107,12 +91,6 @@
           "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
           "link": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
           "reason": "title matched \\b\\d{1,2}\\s*%\\s*off\\b"
-        },
-        {
-          "source": "cnBeta",
-          "title": "宝马5系降价促销22.98万元起售？官方称建议零售价没有调整 以经销商实际说明为准",
-          "link": "https://www.cnbeta.com.tw/articles/tech/1591832.htm",
-          "reason": "title matched 促销"
         }
       ]
     },
@@ -120,25 +98,202 @@
       "count": 212,
       "bySource": {
         "IT之家": 2,
+        "少数派": 10,
         "InfoQ 中文": 20,
         "GitHub Blog": 10,
         "爱范儿": 20,
-        "少数派": 10,
         "cnBeta": 150
       },
       "items": [
         {
           "source": "IT之家",
-          "title": "磐镭 WO7 7525U 迷你主机上市，16GB + 512GB 低至 2209.15 元",
+          "title": "SKN 朱雀 HE 中小手鼠标上市：PAW3950 + 磁-光微动，299 元",
           "removed": [
             "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
           ]
         },
         {
           "source": "IT之家",
-          "title": "小米 REDMI 电视 A Pro 43 2027 发售：43 英寸 4K 165Hz，1499 元",
+          "title": "1T 版 8159 元 12 期免息：华为 Pura X View 阔直板手机京东信用卡大额立减",
           "removed": [
             "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：《塞尔达传说》真人电影预告公布等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派评 | 近期值得关注的 App",
+          "removed": [
+            "下载少数派客户端[\\s\\S]*$"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "一起盘算盘算，2026 到底哪家盘划算？",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "七成新车搭载 L2，辅助驾驶的下一轮技术升级在哪里",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "刚重掌英伟达，黄仁勋就开始为离场做准备：亲手写下 CEO 接班人计划，部分芯片只租不卖",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "讯飞开放平台语音测评产品白皮书",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "“用自己的猫对抗你们的神！”Mistral CEO 炮轰 Anthropic：当年靠开源学，如今搞限制？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "企业 AI 落地的分水岭，藏在第一个业务问题里 ｜ 技术趋势",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 时代，中国高校将走出怎样一代创业者？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "虚拟机启动不了，还要拆磁盘修？微软重构 Azure VM 故障恢复流程",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 智能体时代的架构即代码：来自 FINOS CALM 的实践启示",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "对话上海海思：从服务大客户到走进开发者｜C位面对面",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "PayPal MCP 网关处理近 200 台服务器 360 万次工具调用",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Uber 如何验证智能体技能能否提升效果",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": ".NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件",
+          "removed": [
+            "点击查看原文[>》]?"
           ]
         },
         {
@@ -172,111 +327,6 @@
         {
           "source": "InfoQ 中文",
           "title": "精彩预告｜对话上海海思：从服务大客户到走进开发者",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "当 Demo 不再稀缺：FDE 论坛谈 AI 走进业务的真实门槛",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "Cloudflare 采用无头共识算法 QuePaxa",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "Firefox 159 支持基于滚动的 CSS 动画，至此主流浏览器均已提供基线支持",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "微软在 Azure Local 上正式发布 Foundry Local 和 GitHub Enterprise Local",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "Snowflake 实时分析架构解析：数据摄取、流式转换与高并发查询 ｜ 技术趋势",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "Anthropic，吃完了开源的饭，开始掀桌子",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "Codex开始拆掉“拐杖”：一句“干一周”，模型真能自己跑到底?",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库",
           "removed": [
             "点击查看原文[>》]?"
           ]
@@ -353,126 +403,56 @@
         },
         {
           "source": "爱范儿",
-          "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
+          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
           "source": "爱范儿",
-          "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+          "title": "AIVA ME7：当周更的大模型，遇上急不得的造车",
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
           "source": "爱范儿",
-          "title": "使用 Claude 的最好方法就是卸载 Claude",
+          "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
           "source": "爱范儿",
-          "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
+          "title": "人类首次！星舰实现「一塔双捕」，火箭完全复用时代正在到来",
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
           "source": "爱范儿",
-          "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+          "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
           "source": "爱范儿",
-          "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
           "source": "爱范儿",
-          "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+          "title": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
           "source": "爱范儿",
-          "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "5000 万新手机将装上「二手内存」，但你先别慌",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+          "title": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活",
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
@@ -482,103 +462,171 @@
   },
   "news": [
     {
-      "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
-      "link": "https://www.ithome.com/1/045/998.htm",
-      "summary": "IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 12 月 24 日公布。 领取链接：《 抓抓地牢 》 IT之家附《抓抓地牢》游戏简介： 《抓抓地牢》是一款结合了娃娃机玩法的 Roguelike 卡牌构筑游戏。构建...",
-      "publishedRaw": "Tue, 22 Dec 2026 16:05:18 GMT",
-      "ts": 1797955518000,
+      "title": "微软 Copilot 接入 Claude Opus / Sonnet 5.6 模型，Office 应用内也能用",
+      "link": "https://www.ithome.com/1/046/302.htm",
+      "summary": "IT之家 12 月 23 日消息，Anthropic 昨天（22 日）发布了 Claude Opus 5.6 和 Sonnet 5.6 两款模型，在多项任务上的能力有所提升，其中 3D 渲染和科学研究表现尤为突出。微软随即宣布将两款最新模型 引入 Copilot ，与此前接入的 OpenAI GPT-6.3 Astra 一样，供用户选择使用。 目前，Cla...",
+      "publishedRaw": "Wed, 23 Dec 2026 07:27:45 GMT",
+      "ts": 1798010865000,
       "date": "2026-12-23",
       "source": "IT之家",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "微软Copilot全面接入Anthropic最新Claude Opus 5.6与Sonnet 5.6模型",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1592216.htm",
+          "source": "cnBeta",
+          "date": "2026-12-23",
+          "score": 0.325,
+          "bigram": 0.651,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": []
+        },
+        {
+          "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6",
+          "link": "https://www.cnet.com/tech/services-and-software/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/",
+          "source": "CNET",
+          "date": "2026-12-23",
+          "score": 0.234,
+          "bigram": 0.468,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": [
+            "launch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+      "link": "https://sspai.com/post/119597",
+      "summary": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。",
+      "publishedRaw": "Wed, 23 Dec 2026 14:49:49 +0800",
+      "ts": 1798008589000,
+      "date": "2026-12-23",
+      "source": "少数派",
       "lang": "zh"
     },
     {
-      "title": "化学家将空气中的二氧化碳转变为可回收塑料",
-      "link": "https://www.solidot.org/story?sid=86234",
-      "summary": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项...",
-      "publishedRaw": "Wed, 23 Dec 2026 00:47:46 +0800",
-      "ts": 1797958066000,
+      "title": "SpaceX 首次成功回收 Starship 的两级",
+      "link": "https://www.solidot.org/story?sid=86235",
+      "summary": "SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。SpaceX 首先在火箭发射不到 7 分钟后捕获了助推器 Super Heavy booster，然后在发射 22 小时后捕获了上面级 Ship 43。Ship 43 在完成部署 24 颗 Starlink V3 卫星后继续在轨道上飞行了超过 22 小时，直到与发射基地 St...",
+      "publishedRaw": "Wed, 23 Dec 2026 14:51:58 +0800",
+      "ts": 1798008718000,
       "date": "2026-12-23",
       "source": "Solidot",
-      "lang": "zh"
+      "lang": "zh",
+      "related": [
+        {
+          "title": "SpaceX 完成史上首次“星舰”与助推器双回收 实现前所未有的成功",
+          "link": "https://www.cnbeta.com.tw/articles/science/1592120.htm",
+          "source": "cnBeta",
+          "date": "2026-12-23",
+          "score": 0.485,
+          "bigram": 0.314,
+          "keyword": 0.429,
+          "entity": 1,
+          "reason": "keyword+entity",
+          "topics": []
+        },
+        {
+          "title": "SpaceX recovered Starship and its booster together for the first time",
+          "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "source": "TechCrunch",
+          "date": "2026-12-23",
+          "score": 0.471,
+          "bigram": 0.343,
+          "keyword": 0.333,
+          "entity": 1,
+          "reason": "keyword+entity",
+          "topics": []
+        }
+      ]
     },
     {
-      "title": "美国爱达荷国家实验室新型微型反应堆首次实现临界 面向产业开放测试",
-      "link": "https://www.cnbeta.com.tw/articles/science/1592110.htm",
-      "summary": "美国能源部在爱达荷国家实验室建设的微型反应堆项目“MARVEL”上周首次实现持续链式反应。该反应堆旨在为研究人员和企业提供核技术测试平台。MARVEL的发电功率仅约10千瓦，但其主要产出是关于微型反应堆如何运行、可支持哪些应用的数据。",
-      "publishedRaw": "Tue, 22 Dec 2026 16:43:57 GMT",
-      "ts": 1797957837000,
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "link": "https://www.qbitai.com/2026/12/518946.html",
+      "summary": "虚拟细胞研发的新药正式进入人体试验阶段。",
+      "publishedRaw": "Wed, 23 Dec 2026 04:53:46 +0000",
+      "ts": 1798001626000,
       "date": "2026-12-23",
-      "source": "cnBeta",
-      "lang": "zh"
+      "source": "量子位",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "西湖大学联合阿里达摩院用AI研发帕金森新药 获美国FDA人体试验许可",
+          "link": "https://www.cnbeta.com.tw/articles/science/1592186.htm",
+          "source": "cnBeta",
+          "date": "2026-12-23",
+          "score": 0.868,
+          "bigram": 0.737,
+          "keyword": 1,
+          "entity": 1,
+          "reason": "near-duplicate",
+          "topics": []
+        }
+      ]
     },
     {
-      "title": "研究人员开发出最节能的大模型",
-      "link": "https://www.solidot.org/story?sid=86233",
-      "summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 to...",
-      "publishedRaw": "Wed, 23 Dec 2026 00:26:47 +0800",
-      "ts": 1797956807000,
+      "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "link": "https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。",
+      "publishedRaw": "Wed, 23 Dec 2026 09:00:26 +0000",
+      "ts": 1798016426000,
       "date": "2026-12-23",
-      "source": "Solidot",
+      "source": "爱范儿",
       "lang": "zh"
     },
     {
-      "title": "Aurora Silicon公测版发布 Linux现在可在M1至M6全系苹果芯片Mac上运行",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592108.htm",
-      "summary": "致力于让 Linux 原生支持苹果芯片 Mac 的开源项目 Aurora Silicon 于周二发布了公开测试版。这是该项目的一大进展。项目称，测试版可在包括搭载 M5 和 M6 芯片的 Mac 上运行。",
-      "publishedRaw": "Tue, 22 Dec 2026 16:30:12 GMT",
-      "ts": 1797957012000,
+      "title": "自变量发布椰仔，兑现具身大模型的硬件红利",
+      "link": "http://www.geekpark.net/news/375834",
+      "summary": "一家以通用具身大模型见长的公司，如何利用自己在模型上的优势，把机器人变成一款真正适合为人服务的产品。 作者｜Li Yuan 编辑｜郑玄 去两年，具身智能行业有两场同时进行的竞赛。 一场是让机器人的大脑越来越聪明，另一场是让机器人的身体越来越像人。从双足行走到五指灵巧手，人类身体的每一个细节，都有人在试图复刻。 但这两件事之间，或许存在一种有趣的关系： 当机...",
+      "publishedRaw": "Wed, 23 Dec 2026 15:45:52 +0800",
+      "ts": 1798011952000,
       "date": "2026-12-23",
-      "source": "cnBeta",
+      "source": "极客公园",
       "lang": "zh"
     },
     {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "publishedRaw": "Tue, 22 Dec 2026 16:41:50 +0000",
-      "ts": 1797957710000,
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "publishedRaw": "Tue, 22 Dec 2026 21:13:30 +0000",
+      "ts": 1797974010000,
       "date": "2026-12-23",
       "source": "TechCrunch",
       "lang": "en"
     },
     {
-      "title": "Amazon is now knocking more than 80 percent off select streaming services",
-      "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
-      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now thr...",
-      "publishedRaw": "2026-12-22T11:00:00-05:00",
-      "ts": 1797955200000,
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members...",
+      "publishedRaw": "2026-12-22T17:54:35-05:00",
+      "ts": 1797980075000,
       "date": "2026-12-23",
       "source": "The Verge",
       "lang": "en"
     },
     {
-      "title": "Follow These Tips to Host a Holiday Party Without Dreading the Cleanup",
-      "link": "https://www.cnet.com/home/kitchen-and-household/how-to-host-house-party-cleanup/",
-      "summary": "Hosting a holiday party for friends and family is fun, but cleaning up afterward isn’t. Follow these tips to save time and energy on cleanup.",
-      "publishedRaw": "2026-12-22T16:29:43Z",
-      "ts": 1797956983000,
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "publishedRaw": "Tue, 22 Dec 2026 23:14:44 +0000",
+      "ts": 1797981284000,
+      "date": "2026-12-23",
+      "source": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "title": "Meet Pangram, the AI Detector Dividing the Literary World",
+      "link": "https://www.cnet.com/tech/pangram-ai-detector-dividing-literary-world/",
+      "summary": "Pangram says it incorrectly flags human writing just once in every 10,000 cases. But a growing controversy over its use is raising questions about what happens when an algorithm g...",
+      "publishedRaw": "2026-12-23T02:18:35Z",
+      "ts": 1797992315000,
       "date": "2026-12-23",
       "source": "CNET",
-      "lang": "en"
-    },
-    {
-      "title": "What if your data analytics agent can learn in between requests?",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "summary": "This is a first step toward a self-improving analytics agent.",
-      "publishedRaw": "Tue, 22 Dec 2026 16:00:00 +0000",
-      "ts": 1797955200000,
-      "date": "2026-12-23",
-      "source": "GitHub Blog",
-      "lang": "en"
-    },
-    {
-      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predato...",
-      "publishedRaw": "Tue, 22 Dec 2026 16:36:21 +0000",
-      "ts": 1797957381000,
-      "date": "2026-12-23",
-      "source": "TechCrunch",
       "lang": "en"
     }
   ],
@@ -588,8 +636,8 @@
       "url": "https://github.com/NVIDIA/NOCA",
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
-      "stars": "7,974",
-      "starsToday": "2494",
+      "stars": "9,822",
+      "starsToday": "2518",
       "source": "GitHub Trending",
       "chineseMeaning": "Python 项目，主要方向：AI / 大模型、网页 / 前端体验、命令行与开发者工具。"
     },
@@ -598,8 +646,8 @@
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars": "7,999",
-      "starsToday": "2300",
+      "stars": "8,608",
+      "starsToday": "2312",
       "source": "GitHub Trending",
       "chineseMeaning": "Python 项目，可理解为：围绕“An open ecosystem of parametric human models and perc...”的开源项目。"
     },
@@ -608,148 +656,148 @@
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": "12,023",
+      "stars": "12,349",
       "starsToday": "568",
       "source": "GitHub Trending",
       "chineseMeaning": "C++ 项目，主要方向：AI / 大模型。"
-    },
-    {
-      "name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": "7,356",
-      "starsToday": "457",
-      "source": "GitHub Trending",
-      "chineseMeaning": "Python 项目，主要方向：AI / 大模型、开发框架或工具库。"
     },
     {
       "name": "google/skills",
       "url": "https://github.com/google/skills",
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
-      "stars": "26,614",
-      "starsToday": "109",
+      "stars": "26,917",
+      "starsToday": "117",
       "source": "GitHub Trending",
       "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan...",
+      "language": "Python",
+      "stars": "54,430",
+      "starsToday": "828",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型、命令行与开发者工具。"
     }
   ],
   "builderSignals": [
     {
-      "title": "christmas come early! opus 5.6 was previously codenamed model 6, and its notable that mod...",
-      "summary": "christmas come early! opus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat str...",
+      "title": "uh oh, neuralese is much much stronger than chain of thought. to be expected but the alig...",
+      "summary": "uh oh, neuralese is much much stronger than chain of thought. to be expected but the alignment guys are not going to like what happens next https://t...",
       "author": "",
-      "link": "https://x.com/swyx/status/2135134970553528709",
-      "publishedRaw": "2026-12-21T22:07:00.000Z",
-      "date": "2026-12-22",
+      "link": "https://x.com/swyx/status/2135582415393566933",
+      "publishedRaw": "2026-12-23T03:44:59.000Z",
+      "date": "2026-12-23",
       "source": "follow-builders X"
     },
     {
-      "title": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://...",
-      "summary": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At",
+      "title": "Imagine not having tried 6.3 Astra yet",
+      "summary": "Imagine not having tried 6.3 Astra yet",
       "author": "",
-      "link": "https://x.com/swyx/status/2135089834607911418",
-      "publishedRaw": "2026-12-21T19:07:39.000Z",
-      "date": "2026-12-22",
+      "link": "https://x.com/thsottiaux/status/2135597714704670741",
+      "publishedRaw": "2026-12-23T04:45:47.000Z",
+      "date": "2026-12-23",
       "source": "follow-builders X"
     },
     {
-      "title": "not quite leader but open source https://t.co/gcjEQtG0Up",
-      "summary": "not quite leader but open source https://t.co/gcjEQtG0Up",
+      "title": "ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat p...",
+      "summary": "ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. All I'm doing is pressing enter.",
       "author": "",
-      "link": "https://x.com/swyx/status/2135089256511217704",
-      "publishedRaw": "2026-12-21T19:05:21.000Z",
-      "date": "2026-12-22",
+      "link": "https://x.com/petergyang/status/2135543588432011338",
+      "publishedRaw": "2026-12-23T01:10:42.000Z",
+      "date": "2026-12-23",
       "source": "follow-builders X"
     },
     {
-      "title": "Source for the first chart: https://t.co/drSM4ZbVp7 https://t.co/9SvpgeBwJL",
-      "summary": "Source for the first chart: https://t.co/drSM4ZbVp7 https://t.co/9SvpgeBwJL",
+      "title": "If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme...",
+      "summary": "If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme park with arguably the best winter light illuminations. It w...",
       "author": "",
-      "link": "https://x.com/bcherny/status/2135160429538423287",
-      "publishedRaw": "2026-12-21T23:48:10.000Z",
-      "date": "2026-12-22",
+      "link": "https://x.com/petergyang/status/2135539874946306558",
+      "publishedRaw": "2026-12-23T00:55:57.000Z",
+      "date": "2026-12-23",
       "source": "follow-builders X"
     },
     {
-      "title": "Over the past few months, I have been thinking more than ever about the era of software t...",
-      "summary": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time sc...",
+      "title": "I don't know how I feel about every lab doubling limits during the holidays. I guess we s...",
+      "summary": "I don't know how I feel about every lab doubling limits during the holidays. I guess we shouldn't complain about free tokens but my hot take is that...",
       "author": "",
-      "link": "https://x.com/bcherny/status/2135160262756123032",
-      "publishedRaw": "2026-12-21T23:47:30.000Z",
-      "date": "2026-12-22",
+      "link": "https://x.com/petergyang/status/2135519181600866401",
+      "publishedRaw": "2026-12-22T23:33:43.000Z",
+      "date": "2026-12-23",
       "source": "follow-builders X"
     }
   ],
   "demandSignals": [
     {
-      "title": "I created a Markdown tool and HN flagged it",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
       "summary": "",
-      "link": "https://news.ycombinator.com/item?id=51009480",
+      "link": "https://news.ycombinator.com/item?id=51010557",
       "source": "Hacker News Ask HN",
-      "publishedRaw": "2026-12-22T16:52:24Z",
+      "publishedRaw": "2026-12-22T18:00:00Z",
       "date": "2026-12-23",
-      "points": 1,
-      "comments": 0,
+      "points": 324,
+      "comments": 169,
       "demandType": "潜在需求",
       "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
-      "score": 65
-    },
-    {
-      "title": "年底最让人感动的 prompt",
-      "summary": "发给你的 ai，你会回来感谢我的[爱心] 「2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你...",
-      "link": "https://www.v2ex.com/t/1266501",
-      "source": "V2EX · 分享发现",
-      "publishedRaw": "2026-12-22T01:14:06.000Z",
-      "date": "2026-12-22",
-      "points": 0,
-      "comments": 309,
-      "demandType": "操作难题",
-      "opportunity": "做一键化工具、教程产品或自动化脚本。",
       "score": 85
     },
     {
-      "title": "告别 surge/clash 等，做了个 AI 时代的更好看好用的智能代理软件",
-      "summary": "开源的代理客户端我用过不少，内核一个比一个强，但说实话，很多界面和交互还停在上个世纪：出了问题只能翻日志猜，想让某个 App 换条线路得去手改配置，改完也不知道到底生效没有。 所以做了 Linker。我对它的要求就几条：界面和交互要自然，从用户要做的事出发，而不是把配置项堆到页...",
-      "link": "https://www.v2ex.com/t/1266522",
-      "source": "V2EX · 分享创造",
-      "publishedRaw": "2026-12-22T01:56:50.000Z",
-      "date": "2026-12-22",
-      "points": 0,
-      "comments": 144,
-      "demandType": "操作难题",
-      "opportunity": "做一键化工具、教程产品或自动化脚本。",
-      "score": 85
-    },
-    {
-      "title": "你更喜欢哪种馅儿的饺子？有没有哪种馅儿惊艳过你？",
-      "summary": "几年前，吃了个莲菜馅儿的饺子，十分惊喜，一跃成了我的最爱，至到今天还是。",
-      "link": "https://www.v2ex.com/t/1266507",
+      "title": "相亲对象说我不会来事",
+      "summary": "今年的冬天，不知为何，格外寒冷。 前几年，我的电脑还在卧室里面放着，客厅炉子生上火后，把卧室门打开就行了。今年实在扛不住，早早就把电脑搬了出来。幸好客厅足够大，炉子北边是我小小的工作间，南边摆着沙发与电视。 前几天晚饭后，家里来了位客人，论辈分，我得叫他一声爷爷。爷爷和老爸一边...",
+      "link": "https://www.v2ex.com/t/1266868",
       "source": "V2EX · 生活",
-      "publishedRaw": "2026-12-22T01:22:27.000Z",
-      "date": "2026-12-22",
+      "publishedRaw": "2026-12-23T02:41:11.000Z",
+      "date": "2026-12-23",
       "points": 0,
-      "comments": 108,
-      "demandType": "潜在需求",
-      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "comments": 130,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
       "score": 85
     },
     {
-      "title": "Ask HN: How to review code before merge?",
-      "summary": "",
-      "link": "https://news.ycombinator.com/item?id=51004879",
-      "source": "Hacker News Ask HN",
-      "publishedRaw": "2026-12-22T11:07:46Z",
-      "date": "2026-12-22",
-      "points": 1,
-      "comments": 0,
+      "title": "两个月前还在劝大家别换车，昨天老婆给我换了辆 SU7",
+      "summary": "前情提要： 考虑再三，我发现，不换车最省钱 本来我是计划 all in QQQ，骑电动车上下班，能省就省，早日实现财富自由。 由于油价太高，我的老宝马基本上不开。结果就是老婆整天坐着我的电动车，风里来，雨里去。 最近这边下了场雪，一早上摔了两跤，晚上跟老婆说了这件事。 第二天她...",
+      "link": "https://www.v2ex.com/t/1266945",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2026-12-23T06:06:33.000Z",
+      "date": "2026-12-23",
+      "points": 0,
+      "comments": 128,
       "demandType": "操作难题",
       "opportunity": "做一键化工具、教程产品或自动化脚本。",
-      "score": 65
+      "score": 85
+    },
+    {
+      "title": "普通上班族如何坚持一周五练？",
+      "summary": "选择离你近的健身房。健身房的选择不在于贵，不在于器械好坏，不在于服务品质，最重要的是离你近。不管什么出行方式，一定要在 15 分钟内到达健身房。因为国内有一年四季，特别是一到冬天或者下雨天，外面天气一不好，加上健身房距离远，就很容易泄气偷懒，所以健身房一定要选择近的。 锻炼的时...",
+      "link": "https://www.v2ex.com/t/1266842",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-23T01:55:17.000Z",
+      "date": "2026-12-23",
+      "points": 0,
+      "comments": 77,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "再一次被学历卡了",
+      "summary": "一面线上都聊得很好，这家工资也给的 3 到 4w 然后 14 薪，然后到了发现公司确实很大肉眼可见的很可以，然后就是先填登记表，我简历写的吉林大学四年本科，实际是自考，填写的时候我如实勾选了自考，然后 hr 看了后说和简历不一样，写在脸上的无奈说可能不太行我就知道了寒暄下准备走...",
+      "link": "https://www.v2ex.com/t/1266890",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2026-12-23T03:13:07.000Z",
+      "date": "2026-12-23",
+      "points": 0,
+      "comments": 65,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
     }
   ],
   "sourceWarnings": [],
-  "markdown": "# 科技日报 · 2026-12-23\n\n生成时间：2026-12-23 01:19:07（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [Epic 喜加一：《抓抓地牢》游戏免费领取](https://www.ithome.com/1/045/998.htm)\n\n- 来源：IT之家 · 2026-12-23\n- 摘要：IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 12 月 24 日公布。 领取链接：《 抓抓地牢 》 IT之家附《抓抓地牢》游戏简介： 《抓抓地牢》是一款结合了娃娃机玩法的 Roguelike 卡牌构筑游戏。构建...\n\n### 2. [化学家将空气中的二氧化碳转变为可回收塑料](https://www.solidot.org/story?sid=86234)\n\n- 来源：Solidot · 2026-12-23\n- 摘要：塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项...\n\n### 3. [美国爱达荷国家实验室新型微型反应堆首次实现临界 面向产业开放测试](https://www.cnbeta.com.tw/articles/science/1592110.htm)\n\n- 来源：cnBeta · 2026-12-23\n- 摘要：美国能源部在爱达荷国家实验室建设的微型反应堆项目“MARVEL”上周首次实现持续链式反应。该反应堆旨在为研究人员和企业提供核技术测试平台。MARVEL的发电功率仅约10千瓦，但其主要产出是关于微型反应堆如何运行、可支持哪些应用的数据。\n\n### 4. [研究人员开发出最节能的大模型](https://www.solidot.org/story?sid=86233)\n\n- 来源：Solidot · 2026-12-23\n- 摘要：加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 to...\n\n### 5. [Aurora Silicon公测版发布 Linux现在可在M1至M6全系苹果芯片Mac上运行](https://www.cnbeta.com.tw/articles/tech/1592108.htm)\n\n- 来源：cnBeta · 2026-12-23\n- 摘要：致力于让 Linux 原生支持苹果芯片 Mac 的开源项目 Aurora Silicon 于周二发布了公开测试版。这是该项目的一大进展。项目称，测试版可在包括搭载 M5 和 M6 芯片的 Mac 上运行。\n\n### 6. [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)\n\n- 来源：TechCrunch · 2026-12-23\n- 摘要：Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.\n\n### 7. [Amazon is now knocking more than 80 percent off select streaming services](https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale)\n\n- 来源：The Verge · 2026-12-23\n- 摘要：Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now thr...\n\n### 8. [Follow These Tips to Host a Holiday Party Without Dreading the Cleanup](https://www.cnet.com/home/kitchen-and-household/how-to-host-house-party-cleanup/)\n\n- 来源：CNET · 2026-12-23\n- 摘要：Hosting a holiday party for friends and family is fun, but cleaning up afterward isn’t. Follow these tips to save time and energy on cleanup.\n\n### 9. [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)\n\n- 来源：GitHub Blog · 2026-12-23\n- 摘要：This is a first step toward a self-improving analytics agent.\n\n### 10. [FTC sues Roblox for allegedly deceiving parents about child safety](https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/)\n\n- 来源：TechCrunch · 2026-12-23\n- 摘要：The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predato...\n\n## GitHub 热点（5 个）\n\n### 1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)\n\n- 元信息：Python · Stars 7,974 · Today +2494 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、网页 / 前端体验、命令行与开发者工具。\n- 原文简介：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.\n\n### 2. [google/GNM](https://github.com/google/GNM)\n\n- 元信息：Python · Stars 7,999 · Today +2300 · GitHub Trending\n- 中文释义：Python 项目，可理解为：围绕“An open ecosystem of parametric human models and perc...”的开源项目。\n- 原文简介：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\n\n### 3. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)\n\n- 元信息：C++ · Stars 12,023 · Today +568 · GitHub Trending\n- 中文释义：C++ 项目，主要方向：AI / 大模型。\n- 原文简介：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.\n\n### 4. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)\n\n- 元信息：Python · Stars 7,356 · Today +457 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、开发框架或工具库。\n- 原文简介：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\n\n### 5. [google/skills](https://github.com/google/skills)\n\n- 元信息：Python · Stars 26,614 · Today +109 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Agent Skills for Google products and technologies\n\n## AI Builders 动态（5 条）\n\n### 1. [christmas come early! opus 5.6 was previously codenamed model 6, and its notable that mod...](https://x.com/swyx/status/2135134970553528709)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：christmas come early! opus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat str...\n\n### 2. [this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://...](https://x.com/swyx/status/2135089834607911418)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At\n\n### 3. [not quite leader but open source https://t.co/gcjEQtG0Up](https://x.com/swyx/status/2135089256511217704)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：not quite leader but open source https://t.co/gcjEQtG0Up\n\n### 4. [Source for the first chart: https://t.co/drSM4ZbVp7 https://t.co/9SvpgeBwJL](https://x.com/bcherny/status/2135160429538423287)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：Source for the first chart: https://t.co/drSM4ZbVp7 https://t.co/9SvpgeBwJL\n\n### 5. [Over the past few months, I have been thinking more than ever about the era of software t...](https://x.com/bcherny/status/2135160262756123032)\n\n- 来源：follow-builders X · 2026-12-22\n- 摘要：Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time sc...\n\n## 今日需求雷达（5 条）\n\n### 1. [I created a Markdown tool and HN flagged it](https://news.ycombinator.com/item?id=51009480)\n\n- 需求强度：65/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：Hacker News Ask HN · 2026-12-23\n\n### 2. [年底最让人感动的 prompt](https://www.v2ex.com/t/1266501)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 分享发现 · 2026-12-22\n- 原文摘要：发给你的 ai，你会回来感谢我的[爱心] 「2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你...\n\n### 3. [告别 surge/clash 等，做了个 AI 时代的更好看好用的智能代理软件](https://www.v2ex.com/t/1266522)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 分享创造 · 2026-12-22\n- 原文摘要：开源的代理客户端我用过不少，内核一个比一个强，但说实话，很多界面和交互还停在上个世纪：出了问题只能翻日志猜，想让某个 App 换条线路得去手改配置，改完也不知道到底生效没有。 所以做了 Linker。我对它的要求就几条：界面和交互要自然，从用户要做的事出发，而不是把配置项堆到页...\n\n### 4. [你更喜欢哪种馅儿的饺子？有没有哪种馅儿惊艳过你？](https://www.v2ex.com/t/1266507)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 生活 · 2026-12-22\n- 原文摘要：几年前，吃了个莲菜馅儿的饺子，十分惊喜，一跃成了我的最爱，至到今天还是。\n\n### 5. [Ask HN: How to review code before merge?](https://news.ycombinator.com/item?id=51004879)\n\n- 需求强度：65/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-22\n\n## 过滤统计\n\n- 推广/优惠码条目：14 条\n- 摘要样板清洗：212 条\n",
+  "markdown": "# 科技日报 · 2026-12-23\n\n生成时间：2026-12-23 17:20:36（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [微软 Copilot 接入 Claude Opus / Sonnet 5.6 模型，Office 应用内也能用](https://www.ithome.com/1/046/302.htm)\n\n- 来源：IT之家 · 2026-12-23\n- 摘要：IT之家 12 月 23 日消息，Anthropic 昨天（22 日）发布了 Claude Opus 5.6 和 Sonnet 5.6 两款模型，在多项任务上的能力有所提升，其中 3D 渲染和科学研究表现尤为突出。微软随即宣布将两款最新模型 引入 Copilot ，与此前接入的 OpenAI GPT-6.3 Astra 一样，供用户选择使用。 目前，Cla...\n- 相关报道：[微软Copilot全面接入Anthropic最新Claude Opus 5.6与Sonnet 5.6模型](https://www.cnbeta.com.tw/articles/tech/1592216.htm)、[Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6](https://www.cnet.com/tech/services-and-software/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/)\n\n### 2. [怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」](https://sspai.com/post/119597)\n\n- 来源：少数派 · 2026-12-23\n- 摘要：从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。\n\n### 3. [SpaceX 首次成功回收 Starship 的两级](https://www.solidot.org/story?sid=86235)\n\n- 来源：Solidot · 2026-12-23\n- 摘要：SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。SpaceX 首先在火箭发射不到 7 分钟后捕获了助推器 Super Heavy booster，然后在发射 22 小时后捕获了上面级 Ship 43。Ship 43 在完成部署 24 颗 Starlink V3 卫星后继续在轨道上飞行了超过 22 小时，直到与发射基地 St...\n- 相关报道：[SpaceX 完成史上首次“星舰”与助推器双回收 实现前所未有的成功](https://www.cnbeta.com.tw/articles/science/1592120.htm)、[SpaceX recovered Starship and its booster together for the first time](https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/)\n\n### 4. [西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可](https://www.qbitai.com/2026/12/518946.html)\n\n- 来源：量子位 · 2026-12-23\n- 摘要：虚拟细胞研发的新药正式进入人体试验阶段。\n- 相关报道：[西湖大学联合阿里达摩院用AI研发帕金森新药 获美国FDA人体试验许可](https://www.cnbeta.com.tw/articles/science/1592186.htm)\n\n### 5. [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能](https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-23\n- 摘要：我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。\n\n### 6. [自变量发布椰仔，兑现具身大模型的硬件红利](http://www.geekpark.net/news/375834)\n\n- 来源：极客公园 · 2026-12-23\n- 摘要：一家以通用具身大模型见长的公司，如何利用自己在模型上的优势，把机器人变成一款真正适合为人服务的产品。 作者｜Li Yuan 编辑｜郑玄 去两年，具身智能行业有两场同时进行的竞赛。 一场是让机器人的大脑越来越聪明，另一场是让机器人的身体越来越像人。从双足行走到五指灵巧手，人类身体的每一个细节，都有人在试图复刻。 但这两件事之间，或许存在一种有趣的关系： 当机...\n\n### 7. [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)\n\n- 来源：TechCrunch · 2026-12-23\n- 摘要：The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.\n\n### 8. [Grammarly settles lawsuit from authors over its AI ‘expert review’ feature](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement)\n\n- 来源：The Verge · 2026-12-23\n- 摘要：Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members...\n\n### 9. [NASA schedules emergency spacewalks for space station due to thermal issue](https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/)\n\n- 来源：Ars Technica · 2026-12-23\n- 摘要：Historically, NASA has moved quickly to address issues with the cooling system.\n\n### 10. [Meet Pangram, the AI Detector Dividing the Literary World](https://www.cnet.com/tech/pangram-ai-detector-dividing-literary-world/)\n\n- 来源：CNET · 2026-12-23\n- 摘要：Pangram says it incorrectly flags human writing just once in every 10,000 cases. But a growing controversy over its use is raising questions about what happens when an algorithm g...\n\n## GitHub 热点（5 个）\n\n### 1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)\n\n- 元信息：Python · Stars 9,822 · Today +2518 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、网页 / 前端体验、命令行与开发者工具。\n- 原文简介：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.\n\n### 2. [google/GNM](https://github.com/google/GNM)\n\n- 元信息：Python · Stars 8,608 · Today +2312 · GitHub Trending\n- 中文释义：Python 项目，可理解为：围绕“An open ecosystem of parametric human models and perc...”的开源项目。\n- 原文简介：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\n\n### 3. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)\n\n- 元信息：C++ · Stars 12,349 · Today +568 · GitHub Trending\n- 中文释义：C++ 项目，主要方向：AI / 大模型。\n- 原文简介：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.\n\n### 4. [google/skills](https://github.com/google/skills)\n\n- 元信息：Python · Stars 26,917 · Today +117 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Agent Skills for Google products and technologies\n\n### 5. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)\n\n- 元信息：Python · Stars 54,430 · Today +828 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、命令行与开发者工具。\n- 原文简介：3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan...\n\n## AI Builders 动态（5 条）\n\n### 1. [uh oh, neuralese is much much stronger than chain of thought. to be expected but the alig...](https://x.com/swyx/status/2135582415393566933)\n\n- 来源：follow-builders X · 2026-12-23\n- 摘要：uh oh, neuralese is much much stronger than chain of thought. to be expected but the alignment guys are not going to like what happens next https://t...\n\n### 2. [Imagine not having tried 6.3 Astra yet](https://x.com/thsottiaux/status/2135597714704670741)\n\n- 来源：follow-builders X · 2026-12-23\n- 摘要：Imagine not having tried 6.3 Astra yet\n\n### 3. [ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat p...](https://x.com/petergyang/status/2135543588432011338)\n\n- 来源：follow-builders X · 2026-12-23\n- 摘要：ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. All I'm doing is pressing enter.\n\n### 4. [If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme...](https://x.com/petergyang/status/2135539874946306558)\n\n- 来源：follow-builders X · 2026-12-23\n- 摘要：If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme park with arguably the best winter light illuminations. It w...\n\n### 5. [I don't know how I feel about every lab doubling limits during the holidays. I guess we s...](https://x.com/petergyang/status/2135519181600866401)\n\n- 来源：follow-builders X · 2026-12-23\n- 摘要：I don't know how I feel about every lab doubling limits during the holidays. I guess we shouldn't complain about free tokens but my hot take is that...\n\n## 今日需求雷达（5 条）\n\n### 1. [Anthropic is speedrunning the \"trust\" problem](https://news.ycombinator.com/item?id=51010557)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：Hacker News Ask HN · 2026-12-23\n\n### 2. [相亲对象说我不会来事](https://www.v2ex.com/t/1266868)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 生活 · 2026-12-23\n- 原文摘要：今年的冬天，不知为何，格外寒冷。 前几年，我的电脑还在卧室里面放着，客厅炉子生上火后，把卧室门打开就行了。今年实在扛不住，早早就把电脑搬了出来。幸好客厅足够大，炉子北边是我小小的工作间，南边摆着沙发与电视。 前几天晚饭后，家里来了位客人，论辈分，我得叫他一声爷爷。爷爷和老爸一边...\n\n### 3. [两个月前还在劝大家别换车，昨天老婆给我换了辆 SU7](https://www.v2ex.com/t/1266945)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 问与答 · 2026-12-23\n- 原文摘要：前情提要： 考虑再三，我发现，不换车最省钱 本来我是计划 all in QQQ，骑电动车上下班，能省就省，早日实现财富自由。 由于油价太高，我的老宝马基本上不开。结果就是老婆整天坐着我的电动车，风里来，雨里去。 最近这边下了场雪，一早上摔了两跤，晚上跟老婆说了这件事。 第二天她...\n\n### 4. [普通上班族如何坚持一周五练？](https://www.v2ex.com/t/1266842)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 生活 · 2026-12-23\n- 原文摘要：选择离你近的健身房。健身房的选择不在于贵，不在于器械好坏，不在于服务品质，最重要的是离你近。不管什么出行方式，一定要在 15 分钟内到达健身房。因为国内有一年四季，特别是一到冬天或者下雨天，外面天气一不好，加上健身房距离远，就很容易泄气偷懒，所以健身房一定要选择近的。 锻炼的时...\n\n### 5. [再一次被学历卡了](https://www.v2ex.com/t/1266890)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 问与答 · 2026-12-23\n- 原文摘要：一面线上都聊得很好，这家工资也给的 3 到 4w 然后 14 薪，然后到了发现公司确实很大肉眼可见的很可以，然后就是先填登记表，我简历写的吉林大学四年本科，实际是自考，填写的时候我如实勾选了自考，然后 hr 看了后说和简历不一样，写在脸上的无奈说可能不太行我就知道了寒暄下准备走...\n\n## 过滤统计\n\n- 推广/优惠码条目：10 条\n- 摘要样板清洗：212 条\n",
   "notification": {
     "attempted": true,
     "delivered": true
