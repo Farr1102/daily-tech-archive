@@ -1,0 +1,655 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26 00:56:43",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "generatedBy": "github-actions-schedule",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 3,
+  "sourceCounts": {
+    "IT之家": 2,
+    "Hacker News": 1,
+    "少数派": 2,
+    "Solidot": 2,
+    "量子位": 2,
+    "爱范儿": 1
+  },
+  "sourcesUsed": 6,
+  "availableSources": 17,
+  "relaxedPerSourceCap": false,
+  "filterStats": {
+    "promo": {
+      "count": 2,
+      "bySource": {
+        "Wired": 2
+      },
+      "items": [
+        {
+          "source": "Wired",
+          "title": "How to Get the Best AT&T Trade-In Deal",
+          "link": "https://www.wired.com/story/best-att-trade-in-deals/",
+          "reason": "title matched \\b(?:best|top)\\b[^.]{0,40}\\bdeals?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+          "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
+          "reason": "title matched \\b(?:best|top)\\b[^.]{0,40}\\bdeals?\\b"
+        }
+      ]
+    },
+    "boilerplate": {
+      "count": 211,
+      "bySource": {
+        "IT之家": 1,
+        "少数派": 10,
+        "InfoQ 中文": 20,
+        "GitHub Blog": 10,
+        "爱范儿": 20,
+        "cnBeta": 150
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "本周看什么 | 最近值得一看的 10 部作品",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "37 万人每天用 Quick，亚马逊真的变快了吗？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "场景挖出来了，下一步怎么变成能用的软件？ | 从一句业务想法到跑通一个工作台（下）",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "一个销冠 Agent 项目，看清 FDE 怎么干活",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "数据迁移的隐性成本与应对之道 ｜ 技术实践",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "FDE 不是招进来的，是“长”出来的：17 项能力、4 步路径和 3 个真实项目",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "使用 Maestro 和 MCP 构建移动测试自动化框架",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Highlights from Git 2.98",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Update on the May 2026 GitHub security incident",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "GitHub availability report: November 2026",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Creative coding from algoraves to quantum computing",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "什么样的辅助驾驶，才值得付费？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
+      "link": "https://www.ithome.com/1/047/763.htm",
+      "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信...",
+      "publishedRaw": "Fri, 25 Dec 2026 16:05:15 GMT",
+      "ts": 1798214715000,
+      "date": "2026-12-26",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "Christmas HN Edition?",
+      "link": "https://news.ycombinator.com/item?id=51050983",
+      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little...",
+      "publishedRaw": "Fri, 25 Dec 2026 16:21:43 +0000",
+      "ts": 1798215703000,
+      "date": "2026-12-26",
+      "source": "Hacker News",
+      "lang": "en"
+    },
+    {
+      "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
+      "link": "https://www.ithome.com/1/047/762.htm",
+      "summary": "IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本...",
+      "publishedRaw": "Fri, 25 Dec 2026 15:25:32 GMT",
+      "ts": 1798212332000,
+      "date": "2026-12-25",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "本周看什么 | 最近值得一看的 10 部作品",
+      "link": "https://sspai.com/post/121577",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、",
+      "publishedRaw": "Fri, 25 Dec 2026 18:03:41 +0800",
+      "ts": 1798193021000,
+      "date": "2026-12-25",
+      "source": "少数派",
+      "lang": "zh"
+    },
+    {
+      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+      "link": "https://sspai.com/post/121353",
+      "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份",
+      "publishedRaw": "Fri, 25 Dec 2026 15:00:00 +0800",
+      "ts": 1798182000000,
+      "date": "2026-12-25",
+      "source": "少数派",
+      "lang": "zh"
+    },
+    {
+      "title": "肯德基日本 1700 万 App 会员信息泄漏",
+      "link": "https://www.solidot.org/story?sid=86258",
+      "summary": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，...",
+      "publishedRaw": "Fri, 25 Dec 2026 23:09:44 +0800",
+      "ts": 1798211384000,
+      "date": "2026-12-25",
+      "source": "Solidot",
+      "lang": "zh"
+    },
+    {
+      "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
+      "link": "https://www.solidot.org/story?sid=86257",
+      "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4...",
+      "publishedRaw": "Fri, 25 Dec 2026 22:59:16 +0800",
+      "ts": 1798210756000,
+      "date": "2026-12-25",
+      "source": "Solidot",
+      "lang": "zh"
+    },
+    {
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "link": "https://www.qbitai.com/2026/12/519396.html",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "publishedRaw": "Fri, 25 Dec 2026 03:44:33 +0000",
+      "ts": 1798170273000,
+      "date": "2026-12-25",
+      "source": "量子位",
+      "lang": "zh"
+    },
+    {
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+      "link": "https://www.qbitai.com/2026/12/519330.html",
+      "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
+      "publishedRaw": "Thu, 24 Dec 2026 10:35:52 +0000",
+      "ts": 1798108552000,
+      "date": "2026-12-24",
+      "source": "量子位",
+      "lang": "zh"
+    },
+    {
+      "title": "什么样的辅助驾驶，才值得付费？",
+      "link": "https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。",
+      "publishedRaw": "Fri, 25 Dec 2026 11:58:42 +0000",
+      "ts": 1798199922000,
+      "date": "2026-12-25",
+      "source": "爱范儿",
+      "lang": "zh"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": "77,182",
+      "starsToday": "2386",
+      "source": "GitHub Trending",
+      "chineseMeaning": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+    },
+    {
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": "9,981",
+      "starsToday": "882",
+      "source": "GitHub Trending",
+      "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-le...",
+      "language": "Go",
+      "stars": "61,160",
+      "starsToday": "455",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Go 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize...",
+      "language": "Python",
+      "stars": "30,205",
+      "starsToday": "95",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": "171,388",
+      "starsToday": "1963",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型、网页 / 前端体验。"
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "everyone is doing intro posts so i am trying my hand to announce our handle change to @AI...",
+      "summary": "everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol please clap but also FYI AIE Europe is Feb 17-19 at Ex...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2136273442525884711",
+      "publishedRaw": "2026-12-25T01:30:53.000Z",
+      "date": "2026-12-25",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "@greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share ch...",
+      "summary": "@greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share chart. lots of competition https://t.co/oh9xXtEmNi",
+      "author": "",
+      "link": "https://x.com/swyx/status/2136254440751665297",
+      "publishedRaw": "2026-12-25T00:15:23.000Z",
+      "date": "2026-12-25",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "@greptile @github @dakshgup @ericvishria more on the latest @LatentSpace https://t.co/6Eu...",
+      "summary": "@greptile @github @dakshgup @ericvishria more on the latest @LatentSpace https://t.co/6EuNZI0uza",
+      "author": "",
+      "link": "https://x.com/swyx/status/2136238437384781891",
+      "publishedRaw": "2026-12-24T23:11:47.000Z",
+      "date": "2026-12-25",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town...",
+      "summary": "Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town straight out of Ghibli https://t.co/ZYzjLS9CqL",
+      "author": "",
+      "link": "https://x.com/petergyang/status/2136317603731976501",
+      "publishedRaw": "2026-12-25T04:26:22.000Z",
+      "date": "2026-12-25",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Does anyone know a thoracic surgeon I can talk to about my mom’s cancer? Please feel free...",
+      "summary": "Does anyone know a thoracic surgeon I can talk to about my mom’s cancer? Please feel free to dm me if so",
+      "author": "",
+      "link": "https://x.com/petergyang/status/2136158636242251949",
+      "publishedRaw": "2026-12-24T17:54:41.000Z",
+      "date": "2026-12-25",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?",
+      "summary": "先说我: 在我高中的时候, 我贼喜欢一款步步高电子词典游戏, 叫做 伏魔记, 后来上了大学, 我花了非常多的力气在研究通宵虫写的游戏引擎, 非常魔性, 但是说实话, 搞不定, 只能说当时的程序员真的是面向 bit 编程的, 实在太复杂了. 现在有了 AI 我又重启了这条路, 发...",
+      "link": "https://www.v2ex.com/t/1267469",
+      "source": "V2EX · 🤖Vibe Coding",
+      "publishedRaw": "2026-12-25T01:49:58.000Z",
+      "date": "2026-12-25",
+      "points": 0,
+      "comments": 96,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 85
+    },
+    {
+      "title": "Anthropic 收书、又销毁，到底要干嘛？",
+      "summary": "在东亚收书 850 多吨，然后拆掉书脊，扫描完就销毁原件。达里奥这还搞什么“知识禁运”，我越来越觉得这完全是一个宗教公司了——为自己的偏执和所谓“信仰”做尽坏事，以安全之名打压其他公司，真希望 AI 圈的马太效应能慢一点。 还记得第一次用 Claude 的惊艳，现在怎么全干这些...",
+      "link": "https://www.v2ex.com/t/1267571",
+      "source": "V2EX · AI Agent 智能体",
+      "publishedRaw": "2026-12-25T06:04:09.000Z",
+      "date": "2026-12-25",
+      "points": 0,
+      "comments": 77,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "Ask HN: How to Deal with AI Anxiety",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=51047479",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-25T08:38:57Z",
+      "date": "2026-12-25",
+      "points": 3,
+      "comments": 3,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 75
+    }
+  ],
+  "sourceWarnings": [],
+  "markdown": "# 科技日报 · 2026-12-26\n\n生成时间：2026-12-26 00:56:43（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [Epic 喜加一：249 元大作《死亡循环》游戏免费领取](https://www.ithome.com/1/047/763.htm)\n\n- 来源：IT之家 · 2026-12-26\n- 摘要：IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信...\n\n### 2. [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)\n\n- 来源：Hacker News · 2026-12-26\n- 摘要：I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little....\n\n### 3. [AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米](https://www.ithome.com/1/047/762.htm)\n\n- 来源：IT之家 · 2026-12-25\n- 摘要：IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本...\n\n### 4. [本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)\n\n- 来源：少数派 · 2026-12-25\n- 摘要：☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、\n\n### 5. [城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)\n\n- 来源：少数派 · 2026-12-25\n- 摘要：2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份\n\n### 6. [肯德基日本 1700 万 App 会员信息泄漏](https://www.solidot.org/story?sid=86258)\n\n- 来源：Solidot · 2026-12-25\n- 摘要：肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，...\n\n### 7. [Solaris 11.4 将成为甲骨文唯一支持的版本](https://www.solidot.org/story?sid=86257)\n\n- 来源：Solidot · 2026-12-25\n- 摘要：甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4....\n\n### 8. [范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划](https://www.qbitai.com/2026/12/519396.html)\n\n- 来源：量子位 · 2026-12-25\n- 摘要：范式智能团队发布并开源端侧机器人规划模型 Phai-E1\n\n### 9. [芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场](https://www.qbitai.com/2026/12/519330.html)\n\n- 来源：量子位 · 2026-12-24\n- 摘要：12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会\n\n### 10. [什么样的辅助驾驶，才值得付费？](https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-25\n- 摘要：辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。\n\n## GitHub 热点（5 个）\n\n### 1. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)\n\n- 元信息：Dart · Stars 77,182 · Today +2386 · GitHub Trending\n- 中文释义：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n- 原文简介：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n### 2. [google-gemini/demolab](https://github.com/google-gemini/demolab)\n\n- 元信息：JavaScript · Stars 9,981 · Today +882 · GitHub Trending\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型。\n- 原文简介：Skills, prompts, and scripts used to build and reproduce Gemini model demos\n\n### 3. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)\n\n- 元信息：Go · Stars 61,160 · Today +455 · GitHub Trending\n- 中文释义：Go 项目，主要方向：AI / 大模型。\n- 原文简介：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-le...\n\n### 4. [mlflow/mlflow](https://github.com/mlflow/mlflow)\n\n- 元信息：Python · Stars 30,205 · Today +95 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize...\n\n### 5. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)\n\n- 元信息：Python · Stars 171,388 · Today +1963 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、网页 / 前端体验。\n- 原文简介：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\n\n## AI Builders 动态（5 条）\n\n### 1. [everyone is doing intro posts so i am trying my hand to announce our handle change to @AI...](https://x.com/swyx/status/2136273442525884711)\n\n- 来源：follow-builders X · 2026-12-25\n- 摘要：everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol please clap but also FYI AIE Europe is Feb 17-19 at Ex...\n\n### 2. [@greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share ch...](https://x.com/swyx/status/2136254440751665297)\n\n- 来源：follow-builders X · 2026-12-25\n- 摘要：@greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share chart. lots of competition https://t.co/oh9xXtEmNi\n\n### 3. [@greptile @github @dakshgup @ericvishria more on the latest @LatentSpace https://t.co/6Eu...](https://x.com/swyx/status/2136238437384781891)\n\n- 来源：follow-builders X · 2026-12-25\n- 摘要：@greptile @github @dakshgup @ericvishria more on the latest @LatentSpace https://t.co/6EuNZI0uza\n\n### 4. [Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town...](https://x.com/petergyang/status/2136317603731976501)\n\n- 来源：follow-builders X · 2026-12-25\n- 摘要：Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town straight out of Ghibli https://t.co/ZYzjLS9CqL\n\n### 5. [Does anyone know a thoracic surgeon I can talk to about my mom’s cancer? Please feel free...](https://x.com/petergyang/status/2136158636242251949)\n\n- 来源：follow-builders X · 2026-12-25\n- 摘要：Does anyone know a thoracic surgeon I can talk to about my mom’s cancer? Please feel free to dm me if so\n\n## 今日需求雷达（3 条）\n\n### 1. [你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?](https://www.v2ex.com/t/1267469)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 🤖Vibe Coding · 2026-12-25\n- 原文摘要：先说我: 在我高中的时候, 我贼喜欢一款步步高电子词典游戏, 叫做 伏魔记, 后来上了大学, 我花了非常多的力气在研究通宵虫写的游戏引擎, 非常魔性, 但是说实话, 搞不定, 只能说当时的程序员真的是面向 bit 编程的, 实在太复杂了. 现在有了 AI 我又重启了这条路, 发...\n\n### 2. [Anthropic 收书、又销毁，到底要干嘛？](https://www.v2ex.com/t/1267571)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · AI Agent 智能体 · 2026-12-25\n- 原文摘要：在东亚收书 850 多吨，然后拆掉书脊，扫描完就销毁原件。达里奥这还搞什么“知识禁运”，我越来越觉得这完全是一个宗教公司了——为自己的偏执和所谓“信仰”做尽坏事，以安全之名打压其他公司，真希望 AI 圈的马太效应能慢一点。 还记得第一次用 Claude 的惊艳，现在怎么全干这些...\n\n### 3. [Ask HN: How to Deal with AI Anxiety](https://news.ycombinator.com/item?id=51047479)\n\n- 需求强度：75/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-25\n\n## 过滤统计\n\n- 推广/优惠码条目：2 条\n- 摘要样板清洗：211 条\n",
+  "notification": {
+    "attempted": true,
+    "delivered": true
+  }
+}
