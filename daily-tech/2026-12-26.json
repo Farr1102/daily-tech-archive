@@ -1,22 +1,25 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26 00:56:43",
+  "generatedAt": "2026-12-26 17:13:49",
   "timezone": "Asia/Shanghai",
   "timezoneLabel": "北京时间 UTC+8",
   "generatedBy": "github-actions-schedule",
   "newsCount": 10,
   "githubCount": 5,
   "builderSignalCount": 5,
-  "demandSignalCount": 3,
+  "demandSignalCount": 5,
   "sourceCounts": {
-    "IT之家": 2,
-    "Hacker News": 1,
-    "少数派": 2,
-    "Solidot": 2,
-    "量子位": 2,
-    "爱范儿": 1
+    "IT之家": 1,
+    "少数派": 1,
+    "Solidot": 1,
+    "量子位": 1,
+    "爱范儿": 1,
+    "极客公园": 1,
+    "TechCrunch": 2,
+    "CNET": 1,
+    "Hacker News": 1
   },
-  "sourcesUsed": 6,
+  "sourcesUsed": 9,
   "availableSources": 17,
   "relaxedPerSourceCap": false,
   "filterStats": {
@@ -41,21 +44,22 @@
       ]
     },
     "boilerplate": {
-      "count": 211,
+      "count": 215,
       "bySource": {
-        "IT之家": 1,
         "少数派": 10,
+        "IT之家": 4,
         "InfoQ 中文": 20,
-        "GitHub Blog": 10,
         "爱范儿": 20,
+        "GitHub Blog": 10,
+        "Hacker News": 1,
         "cnBeta": 150
       },
       "items": [
         {
-          "source": "IT之家",
-          "title": "七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”",
+          "source": "少数派",
+          "title": "99 元，给新的一年留一点惊喜",
           "removed": [
-            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
           ]
         },
         {
@@ -122,10 +126,59 @@
           ]
         },
         {
-          "source": "少数派",
-          "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+          "source": "IT之家",
+          "title": "利民 GPU BRACKET LCD 4.58 显卡支架国行发售：集成 LCD 副屏，249 元",
           "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "联合创新推出“D37U3”37 英寸显示器：4K 144Hz VA 面板，2999 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "盛色推出“G52D”23.8 英寸显示器：2K 180Hz，588 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "水月雨「MM3A」五模多用途有源 3 英寸 HiFi 音箱新增京东定制黑色版本，一对定价 699.9 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+          "removed": [
+            "点击查看原文[>》]?"
           ]
         },
         {
@@ -241,101 +294,17 @@
           ]
         },
         {
-          "source": "InfoQ 中文",
-          "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+          "source": "爱范儿",
+          "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
           "removed": [
-            "点击查看原文[>》]?"
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
-          "source": "InfoQ 中文",
-          "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+          "source": "爱范儿",
+          "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
           "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "InfoQ 中文",
-          "title": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
-          "removed": [
-            "点击查看原文[>》]?"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "What if your data analytics agent can learn in between requests?",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "Highlights from Git 2.98",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "These are the Copilot skills GitHub employees use every day",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "Adding custom CodeQL queries to Code Scanning",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "How to use evals to make GitHub Copilot more effective",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "Update on the May 2026 GitHub security incident",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "GitHub availability report: November 2026",
-          "removed": [
-            "The post .+ appeared first on .+$"
-          ]
-        },
-        {
-          "source": "GitHub Blog",
-          "title": "Creative coding from algoraves to quantum computing",
-          "removed": [
-            "The post .+ appeared first on .+$"
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
@@ -400,120 +369,179 @@
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "我玩了一周的「红果游戏」，有点停不下来了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
         }
       ]
     }
   },
   "news": [
     {
-      "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
-      "link": "https://www.ithome.com/1/047/763.htm",
-      "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信...",
-      "publishedRaw": "Fri, 25 Dec 2026 16:05:15 GMT",
-      "ts": 1798214715000,
+      "title": "2026 年日本网络攻击受害事件达 1285 起，同比翻倍",
+      "link": "https://www.ithome.com/1/047/926.htm",
+      "summary": "IT之家 12 月 26 日消息，据共同社报道，信息安全公司趋势科技（Trend Micro）表示，截至 15 日，日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起 ，达到上年的两倍以上（2024 年 645 起，2025 年 594 起）。 该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增...",
+      "publishedRaw": "Sat, 26 Dec 2026 09:00:24 GMT",
+      "ts": 1798275624000,
       "date": "2026-12-26",
       "source": "IT之家",
       "lang": "zh"
     },
     {
-      "title": "Christmas HN Edition?",
-      "link": "https://news.ycombinator.com/item?id=51050983",
-      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little...",
-      "publishedRaw": "Fri, 25 Dec 2026 16:21:43 +0000",
-      "ts": 1798215703000,
+      "title": "99 元，给新的一年留一点惊喜",
+      "link": "https://sspai.com/post/121563",
+      "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。",
+      "publishedRaw": "Sat, 26 Dec 2026 12:01:08 +0800",
+      "ts": 1798257668000,
+      "date": "2026-12-26",
+      "source": "少数派",
+      "lang": "zh"
+    },
+    {
+      "title": "Freenet 1.0 释出",
+      "link": "https://www.solidot.org/story?sid=86260",
+      "summary": "诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。它们能审查内容、利用我们的数据、将用户驱逐出他们所依赖的服务之外。...",
+      "publishedRaw": "Sat, 26 Dec 2026 14:26:46 +0800",
+      "ts": 1798266406000,
+      "date": "2026-12-26",
+      "source": "Solidot",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "Freenet 1.0",
+          "link": "https://freenet.org/about/news/freenet-1-0/",
+          "source": "Hacker News",
+          "date": "2026-12-26",
+          "score": 0.944,
+          "bigram": 0.889,
+          "keyword": 1,
+          "entity": 1,
+          "reason": "near-duplicate",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "link": "https://www.qbitai.com/2026/12/519644.html",
+      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "publishedRaw": "Sat, 26 Dec 2026 06:25:13 +0000",
+      "ts": 1798266313000,
+      "date": "2026-12-26",
+      "source": "量子位",
+      "lang": "zh"
+    },
+    {
+      "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "link": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用",
+      "publishedRaw": "Sat, 26 Dec 2026 01:00:00 +0000",
+      "ts": 1798246800000,
+      "date": "2026-12-26",
+      "source": "爱范儿",
+      "lang": "zh"
+    },
+    {
+      "title": "在迪拜，我摸到了一只很不一样的仿生灵巧手",
+      "link": "http://www.geekpark.net/news/375959",
+      "summary": "具身智能 现在太吵了。 行业里的人各自笃定，声音大的先被听见。最响的那些声音，往往离真实的进展最远。 真正在往前推的人，看的是谁在践行非共识，什么在真的往前走，以及谁心里有一张完整的图，而不是走一步看一步。 这些东西不会上热搜，但它们决定这个行业的下一步。 我们一直探寻这些。 如果你也是—— 欢迎来到极客公园 In The Loop。 👇 作者｜Li Y...",
+      "publishedRaw": "Sat, 26 Dec 2026 13:23:30 +0800",
+      "ts": 1798262610000,
+      "date": "2026-12-26",
+      "source": "极客公园",
+      "lang": "zh"
+    },
+    {
+      "title": "A look back at the European unicorns of 2026",
+      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "publishedRaw": "Fri, 25 Dec 2026 23:45:00 +0000",
+      "ts": 1798242300000,
+      "date": "2026-12-26",
+      "source": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "title": "Today’s NYT Mini Crossword Answers for Saturday, Dec. 26",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-26-2026/",
+      "summary": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Saturday, Dec. 26.",
+      "publishedRaw": "2026-12-26T03:36:48Z",
+      "ts": 1798256208000,
+      "date": "2026-12-26",
+      "source": "CNET",
+      "lang": "en"
+    },
+    {
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "summary": "Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0 Comments URL: https://news.ycombinator.com/item?id=51058253 Points: 29 # Comments: 0",
+      "publishedRaw": "Sat, 26 Dec 2026 07:02:46 +0000",
+      "ts": 1798268566000,
       "date": "2026-12-26",
       "source": "Hacker News",
       "lang": "en"
     },
     {
-      "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
-      "link": "https://www.ithome.com/1/047/762.htm",
-      "summary": "IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本...",
-      "publishedRaw": "Fri, 25 Dec 2026 15:25:32 GMT",
-      "ts": 1798212332000,
-      "date": "2026-12-25",
-      "source": "IT之家",
-      "lang": "zh"
-    },
-    {
-      "title": "本周看什么 | 最近值得一看的 10 部作品",
-      "link": "https://sspai.com/post/121577",
-      "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、",
-      "publishedRaw": "Fri, 25 Dec 2026 18:03:41 +0800",
-      "ts": 1798193021000,
-      "date": "2026-12-25",
-      "source": "少数派",
-      "lang": "zh"
-    },
-    {
-      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
-      "link": "https://sspai.com/post/121353",
-      "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份",
-      "publishedRaw": "Fri, 25 Dec 2026 15:00:00 +0800",
-      "ts": 1798182000000,
-      "date": "2026-12-25",
-      "source": "少数派",
-      "lang": "zh"
-    },
-    {
-      "title": "肯德基日本 1700 万 App 会员信息泄漏",
-      "link": "https://www.solidot.org/story?sid=86258",
-      "summary": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，...",
-      "publishedRaw": "Fri, 25 Dec 2026 23:09:44 +0800",
-      "ts": 1798211384000,
-      "date": "2026-12-25",
-      "source": "Solidot",
-      "lang": "zh"
-    },
-    {
-      "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
-      "link": "https://www.solidot.org/story?sid=86257",
-      "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4...",
-      "publishedRaw": "Fri, 25 Dec 2026 22:59:16 +0800",
-      "ts": 1798210756000,
-      "date": "2026-12-25",
-      "source": "Solidot",
-      "lang": "zh"
-    },
-    {
-      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "link": "https://www.qbitai.com/2026/12/519396.html",
-      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-      "publishedRaw": "Fri, 25 Dec 2026 03:44:33 +0000",
-      "ts": 1798170273000,
-      "date": "2026-12-25",
-      "source": "量子位",
-      "lang": "zh"
-    },
-    {
-      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-      "link": "https://www.qbitai.com/2026/12/519330.html",
-      "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
-      "publishedRaw": "Thu, 24 Dec 2026 10:35:52 +0000",
-      "ts": 1798108552000,
-      "date": "2026-12-24",
-      "source": "量子位",
-      "lang": "zh"
-    },
-    {
-      "title": "什么样的辅助驾驶，才值得付费？",
-      "link": "https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。",
-      "publishedRaw": "Fri, 25 Dec 2026 11:58:42 +0000",
-      "ts": 1798199922000,
-      "date": "2026-12-25",
-      "source": "爱范儿",
-      "lang": "zh"
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race towar...",
+      "publishedRaw": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "ts": 1798241129000,
+      "date": "2026-12-26",
+      "source": "TechCrunch",
+      "lang": "en"
     }
   ],
   "githubHot": [
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": "18,613",
+      "starsToday": "950",
+      "source": "GitHub Trending",
+      "chineseMeaning": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+    },
     {
       "name": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars": "77,182",
-      "starsToday": "2386",
+      "stars": "78,699",
+      "starsToday": "2375",
       "source": "GitHub Trending",
       "chineseMeaning": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
     },
@@ -522,8 +550,8 @@
       "url": "https://github.com/google-gemini/demolab",
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
-      "stars": "9,981",
-      "starsToday": "882",
+      "stars": "10,424",
+      "starsToday": "870",
       "source": "GitHub Trending",
       "chineseMeaning": "JavaScript 项目，主要方向：AI / 大模型。"
     },
@@ -532,8 +560,8 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-le...",
       "language": "Go",
-      "stars": "61,160",
-      "starsToday": "455",
+      "stars": "61,430",
+      "starsToday": "469",
       "source": "GitHub Trending",
       "chineseMeaning": "Go 项目，主要方向：AI / 大模型。"
     },
@@ -542,112 +570,128 @@
       "url": "https://github.com/mlflow/mlflow",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize...",
       "language": "Python",
-      "stars": "30,205",
-      "starsToday": "95",
+      "stars": "30,433",
+      "starsToday": "69",
       "source": "GitHub Trending",
       "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
-    },
-    {
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "stars": "171,388",
-      "starsToday": "1963",
-      "source": "GitHub Trending",
-      "chineseMeaning": "Python 项目，主要方向：AI / 大模型、网页 / 前端体验。"
     }
   ],
   "builderSignals": [
     {
-      "title": "everyone is doing intro posts so i am trying my hand to announce our handle change to @AI...",
-      "summary": "everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol please clap but also FYI AIE Europe is Feb 17-19 at Ex...",
+      "title": "It’s never been easier to build things. All the small stuff that you always wished existe...",
+      "summary": "It’s never been easier to build things. All the small stuff that you always wished existed! ❄️ https://t.co/zJe4nIYEaE",
       "author": "",
-      "link": "https://x.com/swyx/status/2136273442525884711",
-      "publishedRaw": "2026-12-25T01:30:53.000Z",
-      "date": "2026-12-25",
+      "link": "https://x.com/bcherny/status/2136513920458514691",
+      "publishedRaw": "2026-12-25T17:26:27.000Z",
+      "date": "2026-12-26",
       "source": "follow-builders X"
     },
     {
-      "title": "@greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share ch...",
-      "summary": "@greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share chart. lots of competition https://t.co/oh9xXtEmNi",
+      "title": "Got swarmed",
+      "summary": "Got swarmed",
       "author": "",
-      "link": "https://x.com/swyx/status/2136254440751665297",
-      "publishedRaw": "2026-12-25T00:15:23.000Z",
-      "date": "2026-12-25",
+      "link": "https://x.com/thsottiaux/status/2136700672422650068",
+      "publishedRaw": "2026-12-26T05:48:32.000Z",
+      "date": "2026-12-26",
       "source": "follow-builders X"
     },
     {
-      "title": "@greptile @github @dakshgup @ericvishria more on the latest @LatentSpace https://t.co/6Eu...",
-      "summary": "@greptile @github @dakshgup @ericvishria more on the latest @LatentSpace https://t.co/6EuNZI0uza",
+      "title": "Megacooked a christmas dinner",
+      "summary": "Megacooked a christmas dinner",
       "author": "",
-      "link": "https://x.com/swyx/status/2136238437384781891",
-      "publishedRaw": "2026-12-24T23:11:47.000Z",
-      "date": "2026-12-25",
+      "link": "https://x.com/thsottiaux/status/2136700390423064813",
+      "publishedRaw": "2026-12-26T05:47:25.000Z",
+      "date": "2026-12-26",
       "source": "follow-builders X"
     },
     {
-      "title": "Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town...",
-      "summary": "Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town straight out of Ghibli https://t.co/ZYzjLS9CqL",
+      "title": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://...",
+      "summary": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
       "author": "",
-      "link": "https://x.com/petergyang/status/2136317603731976501",
-      "publishedRaw": "2026-12-25T04:26:22.000Z",
-      "date": "2026-12-25",
+      "link": "https://x.com/thsottiaux/status/2136595292728484104",
+      "publishedRaw": "2026-12-25T22:49:48.000Z",
+      "date": "2026-12-26",
       "source": "follow-builders X"
     },
     {
-      "title": "Does anyone know a thoracic surgeon I can talk to about my mom’s cancer? Please feel free...",
-      "summary": "Does anyone know a thoracic surgeon I can talk to about my mom’s cancer? Please feel free to dm me if so",
+      "title": "My New Year's resolution is to keep iterating and improving on a handful of projects vs....",
+      "summary": "My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life. I...",
       "author": "",
-      "link": "https://x.com/petergyang/status/2136158636242251949",
-      "publishedRaw": "2026-12-24T17:54:41.000Z",
-      "date": "2026-12-25",
+      "link": "https://x.com/petergyang/status/2136690975393407070",
+      "publishedRaw": "2026-12-26T05:10:00.000Z",
+      "date": "2026-12-26",
       "source": "follow-builders X"
     }
   ],
   "demandSignals": [
     {
-      "title": "你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?",
-      "summary": "先说我: 在我高中的时候, 我贼喜欢一款步步高电子词典游戏, 叫做 伏魔记, 后来上了大学, 我花了非常多的力气在研究通宵虫写的游戏引擎, 非常魔性, 但是说实话, 搞不定, 只能说当时的程序员真的是面向 bit 编程的, 实在太复杂了. 现在有了 AI 我又重启了这条路, 发...",
-      "link": "https://www.v2ex.com/t/1267469",
-      "source": "V2EX · 🤖Vibe Coding",
-      "publishedRaw": "2026-12-25T01:49:58.000Z",
-      "date": "2026-12-25",
+      "title": "Ask HN: What 75 hard approved books do you recommend for 2027?",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=51055389",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-26T00:02:26Z",
+      "date": "2026-12-26",
+      "points": 11,
+      "comments": 16,
+      "demandType": "工具选型",
+      "opportunity": "做细分场景榜单、决策助手或模板库。",
+      "score": 85
+    },
+    {
+      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=51053043",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-25T19:42:37Z",
+      "date": "2026-12-26",
+      "points": 32,
+      "comments": 23,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "每个人都能很快地做软件给自己用，100% 满足自己的需求，那还有什么必要去用别人做的软件？",
+      "summary": "",
+      "link": "https://www.v2ex.com/t/1267774",
+      "source": "V2EX · 程序员",
+      "publishedRaw": "2026-12-26T05:16:22.000Z",
+      "date": "2026-12-26",
       "points": 0,
-      "comments": 96,
+      "comments": 36,
       "demandType": "潜在需求",
       "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
       "score": 85
     },
     {
-      "title": "Anthropic 收书、又销毁，到底要干嘛？",
-      "summary": "在东亚收书 850 多吨，然后拆掉书脊，扫描完就销毁原件。达里奥这还搞什么“知识禁运”，我越来越觉得这完全是一个宗教公司了——为自己的偏执和所谓“信仰”做尽坏事，以安全之名打压其他公司，真希望 AI 圈的马太效应能慢一点。 还记得第一次用 Claude 的惊艳，现在怎么全干这些...",
-      "link": "https://www.v2ex.com/t/1267571",
-      "source": "V2EX · AI Agent 智能体",
-      "publishedRaw": "2026-12-25T06:04:09.000Z",
-      "date": "2026-12-25",
+      "title": "zed 内存占用明明比 VSCode 更高，怎么就是轻量级呢？",
+      "summary": "打开同样的一个 wails3 项目，没有在控制台运行项目，只是打开而已，都装的正常的语法相关插件，zed 就起了一堆进程占用 2.5 个 G，VSCode 的插件实际上装得还多点，才占用 1 个 G 多点。 让 codex 分析了下 zed 内存占用情况也是正常占用，那么为啥不...",
+      "link": "https://www.v2ex.com/t/1267730",
+      "source": "V2EX · 程序员",
+      "publishedRaw": "2026-12-26T01:10:08.000Z",
+      "date": "2026-12-26",
       "points": 0,
-      "comments": 77,
+      "comments": 33,
       "demandType": "操作难题",
       "opportunity": "做一键化工具、教程产品或自动化脚本。",
       "score": 85
     },
     {
-      "title": "Ask HN: How to Deal with AI Anxiety",
-      "summary": "",
-      "link": "https://news.ycombinator.com/item?id=51047479",
-      "source": "Hacker News Ask HN",
-      "publishedRaw": "2026-12-25T08:38:57Z",
-      "date": "2026-12-25",
-      "points": 3,
-      "comments": 3,
-      "demandType": "操作难题",
-      "opportunity": "做一键化工具、教程产品或自动化脚本。",
-      "score": 75
+      "title": "求分享宝藏软件",
+      "summary": "随着 AI 爆发，出现了很多 Rust 开发的高性能软件，最近发现了几个都特别好用，颜值高，速度快，占用低 DBX 数据库链接软件 Motty ssh 链接客户端 RustyFiles 资源管理器 这几个软件都特别好用，相信随着 AI 发展，会有越来越多的好软件出现，想问问兄弟...",
+      "link": "https://www.v2ex.com/t/1267771",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2026-12-26T04:51:17.000Z",
+      "date": "2026-12-26",
+      "points": 0,
+      "comments": 32,
+      "demandType": "工具选型",
+      "opportunity": "做细分场景榜单、决策助手或模板库。",
+      "score": 85
     }
   ],
   "sourceWarnings": [],
-  "markdown": "# 科技日报 · 2026-12-26\n\n生成时间：2026-12-26 00:56:43（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [Epic 喜加一：249 元大作《死亡循环》游戏免费领取](https://www.ithome.com/1/047/763.htm)\n\n- 来源：IT之家 · 2026-12-26\n- 摘要：IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。 领取链接： 《DEATHLOOP》 IT之家附《死亡循环》游戏简介： 对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信...\n\n### 2. [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)\n\n- 来源：Hacker News · 2026-12-26\n- 摘要：I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little....\n\n### 3. [AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米](https://www.ithome.com/1/047/762.htm)\n\n- 来源：IT之家 · 2026-12-25\n- 摘要：IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本...\n\n### 4. [本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)\n\n- 来源：少数派 · 2026-12-25\n- 摘要：☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、\n\n### 5. [城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)\n\n- 来源：少数派 · 2026-12-25\n- 摘要：2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份\n\n### 6. [肯德基日本 1700 万 App 会员信息泄漏](https://www.solidot.org/story?sid=86258)\n\n- 来源：Solidot · 2026-12-25\n- 摘要：肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，...\n\n### 7. [Solaris 11.4 将成为甲骨文唯一支持的版本](https://www.solidot.org/story?sid=86257)\n\n- 来源：Solidot · 2026-12-25\n- 摘要：甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4....\n\n### 8. [范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划](https://www.qbitai.com/2026/12/519396.html)\n\n- 来源：量子位 · 2026-12-25\n- 摘要：范式智能团队发布并开源端侧机器人规划模型 Phai-E1\n\n### 9. [芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场](https://www.qbitai.com/2026/12/519330.html)\n\n- 来源：量子位 · 2026-12-24\n- 摘要：12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会\n\n### 10. [什么样的辅助驾驶，才值得付费？](https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-25\n- 摘要：辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。\n\n## GitHub 热点（5 个）\n\n### 1. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)\n\n- 元信息：Dart · Stars 77,182 · Today +2386 · GitHub Trending\n- 中文释义：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n- 原文简介：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n### 2. [google-gemini/demolab](https://github.com/google-gemini/demolab)\n\n- 元信息：JavaScript · Stars 9,981 · Today +882 · GitHub Trending\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型。\n- 原文简介：Skills, prompts, and scripts used to build and reproduce Gemini model demos\n\n### 3. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)\n\n- 元信息：Go · Stars 61,160 · Today +455 · GitHub Trending\n- 中文释义：Go 项目，主要方向：AI / 大模型。\n- 原文简介：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-le...\n\n### 4. [mlflow/mlflow](https://github.com/mlflow/mlflow)\n\n- 元信息：Python · Stars 30,205 · Today +95 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize...\n\n### 5. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)\n\n- 元信息：Python · Stars 171,388 · Today +1963 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、网页 / 前端体验。\n- 原文简介：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\n\n## AI Builders 动态（5 条）\n\n### 1. [everyone is doing intro posts so i am trying my hand to announce our handle change to @AI...](https://x.com/swyx/status/2136273442525884711)\n\n- 来源：follow-builders X · 2026-12-25\n- 摘要：everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol please clap but also FYI AIE Europe is Feb 17-19 at Ex...\n\n### 2. [@greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share ch...](https://x.com/swyx/status/2136254440751665297)\n\n- 来源：follow-builders X · 2026-12-25\n- 摘要：@greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share chart. lots of competition https://t.co/oh9xXtEmNi\n\n### 3. [@greptile @github @dakshgup @ericvishria more on the latest @LatentSpace https://t.co/6Eu...](https://x.com/swyx/status/2136238437384781891)\n\n- 来源：follow-builders X · 2026-12-25\n- 摘要：@greptile @github @dakshgup @ericvishria more on the latest @LatentSpace https://t.co/6EuNZI0uza\n\n### 4. [Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town...](https://x.com/petergyang/status/2136317603731976501)\n\n- 来源：follow-builders X · 2026-12-25\n- 摘要：Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town straight out of Ghibli https://t.co/ZYzjLS9CqL\n\n### 5. [Does anyone know a thoracic surgeon I can talk to about my mom’s cancer? Please feel free...](https://x.com/petergyang/status/2136158636242251949)\n\n- 来源：follow-builders X · 2026-12-25\n- 摘要：Does anyone know a thoracic surgeon I can talk to about my mom’s cancer? Please feel free to dm me if so\n\n## 今日需求雷达（3 条）\n\n### 1. [你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?](https://www.v2ex.com/t/1267469)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 🤖Vibe Coding · 2026-12-25\n- 原文摘要：先说我: 在我高中的时候, 我贼喜欢一款步步高电子词典游戏, 叫做 伏魔记, 后来上了大学, 我花了非常多的力气在研究通宵虫写的游戏引擎, 非常魔性, 但是说实话, 搞不定, 只能说当时的程序员真的是面向 bit 编程的, 实在太复杂了. 现在有了 AI 我又重启了这条路, 发...\n\n### 2. [Anthropic 收书、又销毁，到底要干嘛？](https://www.v2ex.com/t/1267571)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · AI Agent 智能体 · 2026-12-25\n- 原文摘要：在东亚收书 850 多吨，然后拆掉书脊，扫描完就销毁原件。达里奥这还搞什么“知识禁运”，我越来越觉得这完全是一个宗教公司了——为自己的偏执和所谓“信仰”做尽坏事，以安全之名打压其他公司，真希望 AI 圈的马太效应能慢一点。 还记得第一次用 Claude 的惊艳，现在怎么全干这些...\n\n### 3. [Ask HN: How to Deal with AI Anxiety](https://news.ycombinator.com/item?id=51047479)\n\n- 需求强度：75/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-25\n\n## 过滤统计\n\n- 推广/优惠码条目：2 条\n- 摘要样板清洗：211 条\n",
+  "markdown": "# 科技日报 · 2026-12-26\n\n生成时间：2026-12-26 17:13:49（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [2026 年日本网络攻击受害事件达 1285 起，同比翻倍](https://www.ithome.com/1/047/926.htm)\n\n- 来源：IT之家 · 2026-12-26\n- 摘要：IT之家 12 月 26 日消息，据共同社报道，信息安全公司趋势科技（Trend Micro）表示，截至 15 日，日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起 ，达到上年的两倍以上（2024 年 645 起，2025 年 594 起）。 该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增...\n\n### 2. [99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)\n\n- 来源：少数派 · 2026-12-26\n- 摘要：我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。\n\n### 3. [Freenet 1.0 释出](https://www.solidot.org/story?sid=86260)\n\n- 来源：Solidot · 2026-12-26\n- 摘要：诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。它们能审查内容、利用我们的数据、将用户驱逐出他们所依赖的服务之外。...\n- 相关报道：[Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)\n\n### 4. [“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡](https://www.qbitai.com/2026/12/519644.html)\n\n- 来源：量子位 · 2026-12-26\n- 摘要：探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。\n\n### 5. [早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻](https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-26\n- 摘要：网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用\n\n### 6. [在迪拜，我摸到了一只很不一样的仿生灵巧手](http://www.geekpark.net/news/375959)\n\n- 来源：极客公园 · 2026-12-26\n- 摘要：具身智能 现在太吵了。 行业里的人各自笃定，声音大的先被听见。最响的那些声音，往往离真实的进展最远。 真正在往前推的人，看的是谁在践行非共识，什么在真的往前走，以及谁心里有一张完整的图，而不是走一步看一步。 这些东西不会上热搜，但它们决定这个行业的下一步。 我们一直探寻这些。 如果你也是—— 欢迎来到极客公园 In The Loop。 👇 作者｜Li Y...\n\n### 7. [A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)\n\n- 来源：TechCrunch · 2026-12-26\n- 摘要：57 new unicorns were born out of Europe in 2026 — more than one a week.\n\n### 8. [Today’s NYT Mini Crossword Answers for Saturday, Dec. 26](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-26-2026/)\n\n- 来源：CNET · 2026-12-26\n- 摘要：Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Saturday, Dec. 26.\n\n### 9. [SonicBoom-v0.2.0, Vulkan and compacted SBoM](https://hardenedvault.com/articles/sonicboom-v0-2-0)\n\n- 来源：Hacker News · 2026-12-26\n- 摘要：Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0 Comments URL: https://news.ycombinator.com/item?id=51058253 Points: 29 # Comments: 0\n\n### 10. [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)\n\n- 来源：TechCrunch · 2026-12-26\n- 摘要：Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race towar...\n\n## GitHub 热点（5 个）\n\n### 1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)\n\n- 元信息：Python · Stars 18,613 · Today +950 · GitHub Trending\n- 中文释义：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n- 原文简介：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n\n### 2. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)\n\n- 元信息：Dart · Stars 78,699 · Today +2375 · GitHub Trending\n- 中文释义：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n- 原文简介：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n### 3. [google-gemini/demolab](https://github.com/google-gemini/demolab)\n\n- 元信息：JavaScript · Stars 10,424 · Today +870 · GitHub Trending\n- 中文释义：JavaScript 项目，主要方向：AI / 大模型。\n- 原文简介：Skills, prompts, and scripts used to build and reproduce Gemini model demos\n\n### 4. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)\n\n- 元信息：Go · Stars 61,430 · Today +469 · GitHub Trending\n- 中文释义：Go 项目，主要方向：AI / 大模型。\n- 原文简介：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-le...\n\n### 5. [mlflow/mlflow](https://github.com/mlflow/mlflow)\n\n- 元信息：Python · Stars 30,433 · Today +69 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize...\n\n## AI Builders 动态（5 条）\n\n### 1. [It’s never been easier to build things. All the small stuff that you always wished existe...](https://x.com/bcherny/status/2136513920458514691)\n\n- 来源：follow-builders X · 2026-12-26\n- 摘要：It’s never been easier to build things. All the small stuff that you always wished existed! ❄️ https://t.co/zJe4nIYEaE\n\n### 2. [Got swarmed](https://x.com/thsottiaux/status/2136700672422650068)\n\n- 来源：follow-builders X · 2026-12-26\n- 摘要：Got swarmed\n\n### 3. [Megacooked a christmas dinner](https://x.com/thsottiaux/status/2136700390423064813)\n\n- 来源：follow-builders X · 2026-12-26\n- 摘要：Megacooked a christmas dinner\n\n### 4. [Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://...](https://x.com/thsottiaux/status/2136595292728484104)\n\n- 来源：follow-builders X · 2026-12-26\n- 摘要：Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD\n\n### 5. [My New Year's resolution is to keep iterating and improving on a handful of projects vs....](https://x.com/petergyang/status/2136690975393407070)\n\n- 来源：follow-builders X · 2026-12-26\n- 摘要：My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life. I...\n\n## 今日需求雷达（5 条）\n\n### 1. [Ask HN: What 75 hard approved books do you recommend for 2027?](https://news.ycombinator.com/item?id=51055389)\n\n- 需求强度：85/100\n- 痛点类型：工具选型\n- 产品机会：做细分场景榜单、决策助手或模板库。\n- 来源：Hacker News Ask HN · 2026-12-26\n\n### 2. [Ask HN: How to use left over tokens of LLM subscriptions](https://news.ycombinator.com/item?id=51053043)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-26\n\n### 3. [每个人都能很快地做软件给自己用，100% 满足自己的需求，那还有什么必要去用别人做的软件？](https://www.v2ex.com/t/1267774)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 程序员 · 2026-12-26\n\n### 4. [zed 内存占用明明比 VSCode 更高，怎么就是轻量级呢？](https://www.v2ex.com/t/1267730)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 程序员 · 2026-12-26\n- 原文摘要：打开同样的一个 wails3 项目，没有在控制台运行项目，只是打开而已，都装的正常的语法相关插件，zed 就起了一堆进程占用 2.5 个 G，VSCode 的插件实际上装得还多点，才占用 1 个 G 多点。 让 codex 分析了下 zed 内存占用情况也是正常占用，那么为啥不...\n\n### 5. [求分享宝藏软件](https://www.v2ex.com/t/1267771)\n\n- 需求强度：85/100\n- 痛点类型：工具选型\n- 产品机会：做细分场景榜单、决策助手或模板库。\n- 来源：V2EX · 问与答 · 2026-12-26\n- 原文摘要：随着 AI 爆发，出现了很多 Rust 开发的高性能软件，最近发现了几个都特别好用，颜值高，速度快，占用低 DBX 数据库链接软件 Motty ssh 链接客户端 RustyFiles 资源管理器 这几个软件都特别好用，相信随着 AI 发展，会有越来越多的好软件出现，想问问兄弟...\n\n## 过滤统计\n\n- 推广/优惠码条目：2 条\n- 摘要样板清洗：215 条\n",
   "notification": {
     "attempted": true,
     "delivered": true
