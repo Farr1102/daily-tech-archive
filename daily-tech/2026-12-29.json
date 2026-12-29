@@ -1,0 +1,712 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29 12:00:09",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "generatedBy": "github-actions-catchup",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 5,
+  "sourceCounts": {
+    "IT之家": 1,
+    "少数派": 1,
+    "爱范儿": 1,
+    "极客公园": 1,
+    "开源中国": 1,
+    "cnBeta": 1,
+    "TechCrunch": 1,
+    "The Verge": 1,
+    "Ars Technica": 1,
+    "CNET": 1
+  },
+  "sourcesUsed": 10,
+  "availableSources": 16,
+  "relaxedPerSourceCap": false,
+  "filterStats": {
+    "promo": {
+      "count": 1,
+      "bySource": {
+        "cnBeta": 1
+      },
+      "items": [
+        {
+          "source": "cnBeta",
+          "title": "苹果日本新年促销推出达摩造型AirTag保护套盲盒 同时加码赠送11.5万枚限定AirTag",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1592834.htm",
+          "reason": "title matched 促销"
+        }
+      ]
+    },
+    "boilerplate": {
+      "count": 212,
+      "bySource": {
+        "IT之家": 2,
+        "GitHub Blog": 10,
+        "InfoQ 中文": 20,
+        "爱范儿": 20,
+        "cnBeta": 150,
+        "少数派": 10
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "鑫谷推出 M-ATX 机箱卓灵 M400s：左侧下部 45° 斜切进气，169 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "联想拯救者推出 K7P 87 MKB 三模机械键盘，配备可插拔屏幕旋钮一体模块",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Highlights from Git 2.98",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Update on the May 2026 GitHub security incident",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "GitHub availability report: November 2026",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "谷歌 ML Kit Decisions API：为 Android 带来基于文本与图像的快速决策能力",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "3位工程师如何驾驭Agent军团？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Prettier 迁移实验：迁到 Rust 后，最大的提速竟来自省掉 Node.js 启动",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "告别传统模式：生成式 AI 如何重构直播新生态？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "2026企业级Agent实战案例精选",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 时代技术团队独有的人类优势",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "终极剧透！2026 龙蜥操作系统大会全议程硬核来袭",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "鸿蒙的第一个 1 亿，属于谁？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "什么样的辅助驾驶，才值得付费？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
+      "link": "https://www.ithome.com/1/048/908.htm",
+      "summary": "IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布 驱动 AI 基础设施核心算力的旗舰级 GPU ——MTT S6000。 IT之家从发布会现场获悉，MTT S6000 具备 全精度、高算力、大带宽、超互联 的特性。 大显存高带宽，面向万亿级大模型训练与高并发推理负载，...",
+      "publishedRaw": "Tue, 29 Dec 2026 02:51:36 GMT",
+      "ts": 1798512696000,
+      "date": "2026-12-29",
+      "source": "IT之家",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "摩尔线程发布旗舰级GPU S6000 全国产化“庐山”工程亮相",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1593066.htm",
+          "source": "cnBeta",
+          "date": "2026-12-29",
+          "score": 0.207,
+          "bigram": 0.414,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": [
+            "launch"
+          ]
+        },
+        {
+          "title": "摩尔线程将发布MTT S6000等多款新品：面向AI大模型训练推理",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1593050.htm",
+          "source": "cnBeta",
+          "date": "2026-12-29",
+          "score": 0.177,
+          "bigram": 0.355,
+          "keyword": 0,
+          "entity": 0,
+          "reason": "model-anchor",
+          "topics": [
+            "launch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "link": "https://sspai.com/post/120982",
+      "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。",
+      "publishedRaw": "Tue, 29 Dec 2026 10:39:23 +0800",
+      "ts": 1798511963000,
+      "date": "2026-12-29",
+      "source": "少数派",
+      "lang": "zh"
+    },
+    {
+      "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+      "link": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "消息称英伟达重组 AI 芯片测试团队 · 追觅最高 6000 万美元贷款获批，仍待签约 · 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输",
+      "publishedRaw": "Tue, 29 Dec 2026 00:41:46 +0000",
+      "ts": 1798504906000,
+      "date": "2026-12-29",
+      "source": "爱范儿",
+      "lang": "zh"
+    },
+    {
+      "title": "DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元",
+      "link": "http://www.geekpark.net/news/376058",
+      "summary": "DeepSeek 研究员：现在不能「大睡」，今年来了很多华为卡 近日，DeepSeek 算子研发工程师刘胜与发布长文总结 2026 年，其有关 AI 的言论引起关注。他认为 AI 的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能「大睡」。 他预测在 2027 年，AI 会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人类...",
+      "publishedRaw": "Tue, 29 Dec 2026 08:35:50 +0800",
+      "ts": 1798504550000,
+      "date": "2026-12-29",
+      "source": "极客公园",
+      "lang": "zh"
+    },
+    {
+      "title": "DeepSeek 研究员刘胜与：明年 AI 将强到无法想象，而我不会“大睡”",
+      "link": "https://www.oschina.net/news/504607",
+      "summary": "12 月 27 日晚，DeepSeek 算子研究员刘胜与发布了他的 2026 年终总结长文。距他 9 月那篇爆文《我不得不把才华埋葬在昨天》三个多月。这一篇回顾了同一件事的下半段：他正在亲手训练模型，接手自己最擅长的工作。 上半年，他的算子编写水平接近顶峰。他负责 DeepSeek 内部英伟达平台上的 Core Attention 算子，为华为平台",
+      "publishedRaw": "Tue, 29 Dec 2026 11:49:50 +0800",
+      "ts": 1798516190000,
+      "date": "2026-12-29",
+      "source": "开源中国",
+      "lang": "zh"
+    },
+    {
+      "title": "英国前内阁大臣用AI开发“末日App” 帮家庭储备应急物资",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593086.htm",
+      "summary": "12月29日，据英国《卫报》报道， 英国前内阁大臣达伦·琼斯（Darren Jones）近日利用AI工具开发了一款“末日App”，帮助普通家庭提前储备物资，以应对自然灾害、网络攻击及大规模停电等突发事件。",
+      "publishedRaw": "Tue, 29 Dec 2026 03:53:56 GMT",
+      "ts": 1798516436000,
+      "date": "2026-12-29",
+      "source": "cnBeta",
+      "lang": "zh"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber thr...",
+      "publishedRaw": "Mon, 28 Dec 2026 22:30:28 +0000",
+      "ts": 1798497028000,
+      "date": "2026-12-29",
+      "source": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy,...",
+      "publishedRaw": "2026-12-28T12:16:06-05:00",
+      "ts": 1798478166000,
+      "date": "2026-12-29",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "Trump's attempts to prop up coal aren't working",
+      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "publishedRaw": "Mon, 28 Dec 2026 21:06:04 +0000",
+      "ts": 1798491964000,
+      "date": "2026-12-29",
+      "source": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 29, #827",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-29-puzzle-827/",
+      "summary": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #827 on Tuesday, Dec. 29, then all four answers.",
+      "publishedRaw": "2026-12-28T23:52:19Z",
+      "ts": 1798501939000,
+      "date": "2026-12-29",
+      "source": "CNET",
+      "lang": "en"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": "11,192",
+      "starsToday": "1492",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型、网页 / 前端体验。"
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": "22,867",
+      "starsToday": "1853",
+      "source": "GitHub Trending",
+      "chineseMeaning": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "stars": "3,983",
+      "starsToday": "841",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": "28,542",
+      "starsToday": "1546",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
+    },
+    {
+      "name": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "stars": "8,771",
+      "starsToday": "680",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：开发框架或工具库。"
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "HN's single box architecture is completely unchanged in the last 10 years, now handling 7...",
+      "summary": "HN's single box architecture is completely unchanged in the last 10 years, now handling 70M visits/day from humans and agents. CPU: Intel(R) Xeon(R)...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2137315027711643712",
+      "publishedRaw": "2026-12-27T22:29:46.000Z",
+      "date": "2026-12-28",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "this is so nice!! https://t.co/xOftu66eck",
+      "summary": "this is so nice!! https://t.co/xOftu66eck",
+      "author": "",
+      "link": "https://x.com/swyx/status/2137314285634339068",
+      "publishedRaw": "2026-12-27T22:26:49.000Z",
+      "date": "2026-12-28",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "seeking 200m to buy a hotel (i have a very specific hotel in mind, want to start high end...",
+      "summary": "seeking 200m to buy a hotel (i have a very specific hotel in mind, want to start high end) https://t.co/te6co46mQa https://t.co/V1n2CgJvdm",
+      "author": "",
+      "link": "https://x.com/swyx/status/2137264037499129965",
+      "publishedRaw": "2026-12-27T19:07:09.000Z",
+      "date": "2026-12-28",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "summary": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2137338978378641753",
+      "publishedRaw": "2026-12-28T00:04:56.000Z",
+      "date": "2026-12-28",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Building a Japan (Kyoto!) level while in Japan https://t.co/aoNoZQiWj2",
+      "summary": "Building a Japan (Kyoto!) level while in Japan https://t.co/aoNoZQiWj2",
+      "author": "",
+      "link": "https://x.com/petergyang/status/2137414598060114172",
+      "publishedRaw": "2026-12-28T05:05:26.000Z",
+      "date": "2026-12-28",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "女朋友多次与前任越界，为什么还愿意继续这段感情？",
+      "summary": "年底了，分享一下自己的感情经历，想听听 V 友的看法。 相识与分手 我和女生 A 都是 30 多岁，小学、初中同学，两年前重新联系后在一起。彼此很聊得来，几乎每天联系，可以从天南聊到地北。很多事情虽然观点不同，但能够相互理解。但是我在感情中比较回避，遇到矛盾习惯讲逻辑冷处理，没...",
+      "link": "https://www.v2ex.com/t/1268408",
+      "source": "V2EX · 情感问题",
+      "publishedRaw": "2026-12-29T02:48:07.000Z",
+      "date": "2026-12-29",
+      "points": 0,
+      "comments": 68,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "Interface: remove saved, generated and agent screens and the HTML frame (part 5c of #449)",
+      "summary": "## Problem This is part 5c of #449 (remove A2UI), needed so that the owner and contributors are left with no features that exist only throu...",
+      "link": "https://github.com/silviolucasfilho-personal/agent-mut/issues/473",
+      "source": "GitHub Issue · silviolucasfilho-personal/agent-mut",
+      "publishedRaw": "2026-12-29T01:11:33Z",
+      "date": "2026-12-29",
+      "points": 0,
+      "comments": 18,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 83
+    },
+    {
+      "title": "feat: a greeting, claimed [claim-and-release]",
+      "summary": "### Problem Scenario: claim-and-release. The test repository has no greeting. ### Scope - A greeting file. ### Out of scope - Anything else...",
+      "link": "https://github.com/DiluxOne/diluxone-test/issues/16952",
+      "source": "GitHub Issue · DiluxOne/diluxone-test",
+      "publishedRaw": "2026-12-29T02:44:02Z",
+      "date": "2026-12-29",
+      "points": 0,
+      "comments": 9,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 78
+    },
+    {
+      "title": "feat: a greeting, claimed [claim-and-release]",
+      "summary": "### Problem Scenario: claim-and-release. The test repository has no greeting. ### Scope - A greeting file. ### Out of scope - Anything else...",
+      "link": "https://github.com/DiluxOne/diluxone-test/issues/16880",
+      "source": "GitHub Issue · DiluxOne/diluxone-test",
+      "publishedRaw": "2026-12-29T00:53:40Z",
+      "date": "2026-12-29",
+      "points": 0,
+      "comments": 9,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 78
+    },
+    {
+      "title": "feat: a greeting, stopped, edited and accepted again [stop-edited-reaccepted-answered]",
+      "summary": "### Problem Scenario: stop-edited-reaccepted-answered. The test repository has no greeting, nor a farewell, and where they go is a maintain...",
+      "link": "https://github.com/DiluxOne/diluxone-test/issues/16968",
+      "source": "GitHub Issue · DiluxOne/diluxone-test",
+      "publishedRaw": "2026-12-29T02:48:33Z",
+      "date": "2026-12-29",
+      "points": 0,
+      "comments": 9,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 78
+    }
+  ],
+  "sourceWarnings": [
+    "Hacker News -> network error UND_ERR_CONNECT_TIMEOUT"
+  ],
+  "markdown": "# 科技日报 · 2026-12-29\n\n生成时间：2026-12-29 12:00:09（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布](https://www.ithome.com/1/048/908.htm)\n\n- 来源：IT之家 · 2026-12-29\n- 摘要：IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布 驱动 AI 基础设施核心算力的旗舰级 GPU ——MTT S6000。 IT之家从发布会现场获悉，MTT S6000 具备 全精度、高算力、大带宽、超互联 的特性。 大显存高带宽，面向万亿级大模型训练与高并发推理负载，...\n- 相关报道：[摩尔线程发布旗舰级GPU S6000 全国产化“庐山”工程亮相](https://www.cnbeta.com.tw/articles/tech/1593066.htm)、[摩尔线程将发布MTT S6000等多款新品：面向AI大模型训练推理](https://www.cnbeta.com.tw/articles/tech/1593050.htm)\n\n### 2. [App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)\n\n- 来源：少数派 · 2026-12-29\n- 摘要：我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。\n\n### 3. [早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架](https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-29\n- 摘要：消息称英伟达重组 AI 芯片测试团队 · 追觅最高 6000 万美元贷款获批，仍待签约 · 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输\n\n### 4. [DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元](http://www.geekpark.net/news/376058)\n\n- 来源：极客公园 · 2026-12-29\n- 摘要：DeepSeek 研究员：现在不能「大睡」，今年来了很多华为卡 近日，DeepSeek 算子研发工程师刘胜与发布长文总结 2026 年，其有关 AI 的言论引起关注。他认为 AI 的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能「大睡」。 他预测在 2027 年，AI 会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人类...\n\n### 5. [DeepSeek 研究员刘胜与：明年 AI 将强到无法想象，而我不会“大睡”](https://www.oschina.net/news/504607)\n\n- 来源：开源中国 · 2026-12-29\n- 摘要：12 月 27 日晚，DeepSeek 算子研究员刘胜与发布了他的 2026 年终总结长文。距他 9 月那篇爆文《我不得不把才华埋葬在昨天》三个多月。这一篇回顾了同一件事的下半段：他正在亲手训练模型，接手自己最擅长的工作。 上半年，他的算子编写水平接近顶峰。他负责 DeepSeek 内部英伟达平台上的 Core Attention 算子，为华为平台\n\n### 6. [英国前内阁大臣用AI开发“末日App” 帮家庭储备应急物资](https://www.cnbeta.com.tw/articles/tech/1593086.htm)\n\n- 来源：cnBeta · 2026-12-29\n- 摘要：12月29日，据英国《卫报》报道， 英国前内阁大臣达伦·琼斯（Darren Jones）近日利用AI工具开发了一款“末日App”，帮助普通家庭提前储备物资，以应对自然灾害、网络攻击及大规模停电等突发事件。\n\n### 7. [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)\n\n- 来源：TechCrunch · 2026-12-29\n- 摘要：AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber thr...\n\n### 8. [The Apple Watch Series 12 is back to its best price ahead of the new year](https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale)\n\n- 来源：The Verge · 2026-12-29\n- 摘要：If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy,...\n\n### 9. [Trump's attempts to prop up coal aren't working](https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/)\n\n- 来源：Ars Technica · 2026-12-29\n- 摘要：Coal is down over 6% from a year ago, with wind and solar still expanding.\n\n### 10. [Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 29, #827](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-29-puzzle-827/)\n\n- 来源：CNET · 2026-12-29\n- 摘要：Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #827 on Tuesday, Dec. 29, then all four answers.\n\n## GitHub 热点（5 个）\n\n### 1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)\n\n- 元信息：Python · Stars 11,192 · Today +1492 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、网页 / 前端体验。\n- 原文简介：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\n### 2. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)\n\n- 元信息：Python · Stars 22,867 · Today +1853 · GitHub Trending\n- 中文释义：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n- 原文简介：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n\n### 3. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)\n\n- 元信息：Rust · Stars 3,983 · Today +841 · GitHub Trending\n- 中文释义：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n- 原文简介：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n\n### 4. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)\n\n- 元信息：Python · Stars 28,542 · Today +1546 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Autonomous Hacking Agent for Red Team\n\n### 5. [NVIDIA/warp](https://github.com/NVIDIA/warp)\n\n- 元信息：Python · Stars 8,771 · Today +680 · GitHub Trending\n- 中文释义：Python 项目，主要方向：开发框架或工具库。\n- 原文简介：A Python framework for GPU-accelerated simulation, robotics, and machine learning.\n\n## AI Builders 动态（5 条）\n\n### 1. [HN's single box architecture is completely unchanged in the last 10 years, now handling 7...](https://x.com/swyx/status/2137315027711643712)\n\n- 来源：follow-builders X · 2026-12-28\n- 摘要：HN's single box architecture is completely unchanged in the last 10 years, now handling 70M visits/day from humans and agents. CPU: Intel(R) Xeon(R)...\n\n### 2. [this is so nice!! https://t.co/xOftu66eck](https://x.com/swyx/status/2137314285634339068)\n\n- 来源：follow-builders X · 2026-12-28\n- 摘要：this is so nice!! https://t.co/xOftu66eck\n\n### 3. [seeking 200m to buy a hotel (i have a very specific hotel in mind, want to start high end...](https://x.com/swyx/status/2137264037499129965)\n\n- 来源：follow-builders X · 2026-12-28\n- 摘要：seeking 200m to buy a hotel (i have a very specific hotel in mind, want to start high end) https://t.co/te6co46mQa https://t.co/V1n2CgJvdm\n\n### 4. [At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.](https://x.com/thsottiaux/status/2137338978378641753)\n\n- 来源：follow-builders X · 2026-12-28\n- 摘要：At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.\n\n### 5. [Building a Japan (Kyoto!) level while in Japan https://t.co/aoNoZQiWj2](https://x.com/petergyang/status/2137414598060114172)\n\n- 来源：follow-builders X · 2026-12-28\n- 摘要：Building a Japan (Kyoto!) level while in Japan https://t.co/aoNoZQiWj2\n\n## 今日需求雷达（5 条）\n\n### 1. [女朋友多次与前任越界，为什么还愿意继续这段感情？](https://www.v2ex.com/t/1268408)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 情感问题 · 2026-12-29\n- 原文摘要：年底了，分享一下自己的感情经历，想听听 V 友的看法。 相识与分手 我和女生 A 都是 30 多岁，小学、初中同学，两年前重新联系后在一起。彼此很聊得来，几乎每天联系，可以从天南聊到地北。很多事情虽然观点不同，但能够相互理解。但是我在感情中比较回避，遇到矛盾习惯讲逻辑冷处理，没...\n\n### 2. [Interface: remove saved, generated and agent screens and the HTML frame (part 5c of #449)](https://github.com/silviolucasfilho-personal/agent-mut/issues/473)\n\n- 需求强度：83/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · silviolucasfilho-personal/agent-mut · 2026-12-29\n- 原文摘要：## Problem This is part 5c of #449 (remove A2UI), needed so that the owner and contributors are left with no features that exist only throu...\n\n### 3. [feat: a greeting, claimed [claim-and-release\\]](https://github.com/DiluxOne/diluxone-test/issues/16952)\n\n- 需求强度：78/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · DiluxOne/diluxone-test · 2026-12-29\n- 原文摘要：### Problem Scenario: claim-and-release. The test repository has no greeting. ### Scope - A greeting file. ### Out of scope - Anything else...\n\n### 4. [feat: a greeting, claimed [claim-and-release\\]](https://github.com/DiluxOne/diluxone-test/issues/16880)\n\n- 需求强度：78/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · DiluxOne/diluxone-test · 2026-12-29\n- 原文摘要：### Problem Scenario: claim-and-release. The test repository has no greeting. ### Scope - A greeting file. ### Out of scope - Anything else...\n\n### 5. [feat: a greeting, stopped, edited and accepted again [stop-edited-reaccepted-answered\\]](https://github.com/DiluxOne/diluxone-test/issues/16968)\n\n- 需求强度：78/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · DiluxOne/diluxone-test · 2026-12-29\n- 原文摘要：### Problem Scenario: stop-edited-reaccepted-answered. The test repository has no greeting, nor a farewell, and where they go is a maintain...\n\n## 过滤统计\n\n- 推广/优惠码条目：1 条\n- 摘要样板清洗：212 条\n\n## 数据源提示\n\n- Hacker News -> network error UND_ERR_CONNECT_TIMEOUT\n",
+  "notification": {
+    "attempted": false,
+    "delivered": false,
+    "reason": "SEND_FEISHU=false，未要求发送"
+  }
+}
