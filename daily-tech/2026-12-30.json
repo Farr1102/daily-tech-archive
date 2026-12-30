@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30 16:17:34",
+  "generatedAt": "2026-12-30 18:04:38",
   "timezone": "Asia/Shanghai",
   "timezoneLabel": "北京时间 UTC+8",
-  "generatedBy": "github-actions-catchup",
+  "generatedBy": "github-actions-schedule",
   "newsCount": 10,
   "githubCount": 5,
   "builderSignalCount": 5,
@@ -12,16 +12,16 @@
     "IT之家": 1,
     "少数派": 1,
     "Solidot": 1,
+    "量子位": 1,
     "爱范儿": 1,
     "极客公园": 1,
-    "开源中国": 1,
     "TechCrunch": 1,
     "The Verge": 1,
     "Ars Technica": 1,
     "CNET": 1
   },
   "sourcesUsed": 10,
-  "availableSources": 17,
+  "availableSources": 16,
   "relaxedPerSourceCap": false,
   "filterStats": {
     "promo": {
@@ -39,29 +39,22 @@
       ]
     },
     "boilerplate": {
-      "count": 213,
+      "count": 211,
       "bySource": {
-        "IT之家": 2,
         "少数派": 10,
         "InfoQ 中文": 20,
-        "爱范儿": 20,
         "MIT Technology Review": 1,
         "GitHub Blog": 10,
+        "爱范儿": 20,
         "cnBeta": 150
       },
       "items": [
         {
-          "source": "IT之家",
-          "title": "华为 Mate X8 典藏版折叠屏手机睿影 Z10 模块相机套装开售，定价 24499 元",
+          "source": "少数派",
+          "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
           "removed": [
-            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
-          ]
-        },
-        {
-          "source": "IT之家",
-          "title": "209 元：动力火车推出未知玩家 T01 机箱，支持 M-ATX / ITX 主板、自带提手",
-          "removed": [
-            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
           ]
         },
         {
@@ -128,10 +121,17 @@
           ]
         },
         {
-          "source": "少数派",
-          "title": "教育的新目标，绝不是换套题来做",
+          "source": "InfoQ 中文",
+          "title": "AI 说“做完了”，客户凭什么付钱？",
           "removed": [
-            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "一个 OPC 的难题，能变成另一个 OPC 的订单吗？",
+          "removed": [
+            "点击查看原文[>》]?"
           ]
         },
         {
@@ -261,17 +261,87 @@
           ]
         },
         {
-          "source": "InfoQ 中文",
-          "title": "3位工程师如何驾驭Agent军团？",
+          "source": "MIT Technology Review",
+          "title": "How will we know when we’ve found life beyond Earth?",
           "removed": [
-            "点击查看原文[>》]?"
+            "(?:Continue reading|Read more)\\b[\\s\\S]*$"
           ]
         },
         {
-          "source": "InfoQ 中文",
-          "title": "Prettier 迁移实验：迁到 Rust 后，最大的提速竟来自省掉 Node.js 启动",
+          "source": "GitHub Blog",
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "removed": [
-            "点击查看原文[>》]?"
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Highlights from Git 2.98",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Update on the May 2026 GitHub security incident",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
         },
         {
@@ -329,76 +399,6 @@
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "建议连夜卸载 Claude，这才叫 AI 安全",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
         }
       ]
     }
@@ -451,13 +451,23 @@
       "lang": "zh"
     },
     {
-      "title": "AI 音乐人在 Spotify 上大量流失听众",
-      "link": "https://www.solidot.org/story?sid=86295",
-      "summary": "对音乐流媒体平台 Spotify 上 18 位AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。与此同时，Spotify 的用户数仍然在增长：根据该公司三季度财报，月活用户数从 6 月底的 7.77 亿增至 9 月底的 7.88 亿。人类音乐人也在流失听众，但下滑幅度没有如此巨大...",
-      "publishedRaw": "Wed, 30 Dec 2026 15:43:47 +0800",
-      "ts": 1798616627000,
+      "title": "原昌宏从围棋中获得 QR 码的灵感",
+      "link": "https://www.solidot.org/story?sid=86296",
+      "summary": "日本工程师原昌宏从围棋中获得二维 QR 码的灵感。他目前是日本电装公司旗下 Denso Wave 的首席工程师。1980 年他开始在电装工作时，其任务是开发条形码读取器。他开发的读取器在便利店、汽车制造和零售业广泛使用，但条形码的局限性也很快凸显出来。使用者抱怨条形码承载的信息量太少，读取太耗时间。原昌宏从 1992 年起花了两年时间去开发一种全新的二维码...",
+      "publishedRaw": "Wed, 30 Dec 2026 17:08:11 +0800",
+      "ts": 1798621691000,
       "date": "2026-12-30",
       "source": "Solidot",
+      "lang": "zh"
+    },
+    {
+      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+      "link": "https://www.qbitai.com/2026/12/520106.html",
+      "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+      "publishedRaw": "Wed, 30 Dec 2026 08:09:17 +0000",
+      "ts": 1798618157000,
+      "date": "2026-12-30",
+      "source": "量子位",
       "lang": "zh"
     },
     {
@@ -478,16 +488,6 @@
       "ts": 1798601068000,
       "date": "2026-12-30",
       "source": "极客公园",
-      "lang": "zh"
-    },
-    {
-      "title": "JimuBI 积木 BI 2.6.0：一句话生成仪表盘，选张表就能出图",
-      "link": "https://www.oschina.net/news/504648",
-      "summary": "周一的经营例会上，屏幕上放着本月销售额。负责人问：“这周的增长是哪些门店带来的？” 运营同事刚切到门店排名，财务又补了一句：“能不能把退款单独列出来，看看扣完退款以后还剩多少？” 第一问要换个角度看数据，第二问可能要多接一张表。以往，这两件事经常被记在会议纪要里，等下次开会再看结果。要是能先在现有数",
-      "publishedRaw": "Wed, 30 Dec 2026 16:03:55 +0800",
-      "ts": 1798617835000,
-      "date": "2026-12-30",
-      "source": "开源中国",
       "lang": "zh"
     },
     {
@@ -537,7 +537,7 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": "13,891",
+      "stars": "14,123",
       "starsToday": "2086",
       "source": "GitHub Trending",
       "chineseMeaning": "Python 项目，主要方向：AI / 大模型、网页 / 前端体验。"
@@ -547,7 +547,7 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": "30,996",
+      "stars": "31,131",
       "starsToday": "2508",
       "source": "GitHub Trending",
       "chineseMeaning": "Python 项目，主要方向：AI / 大模型。"
@@ -557,7 +557,7 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": "24,214",
+      "stars": "24,306",
       "starsToday": "1197",
       "source": "GitHub Trending",
       "chineseMeaning": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
@@ -567,7 +567,7 @@
       "url": "https://github.com/thisnick/agent-wechat",
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
-      "stars": "5,570",
+      "stars": "5,662",
       "starsToday": "1877",
       "source": "GitHub Trending",
       "chineseMeaning": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
@@ -577,7 +577,7 @@
       "url": "https://github.com/shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own...",
       "language": "TypeScript",
-      "stars": "8,415",
+      "stars": "8,565",
       "starsToday": "295",
       "source": "GitHub Trending",
       "chineseMeaning": "TypeScript 项目，主要方向：AI / 大模型。"
@@ -639,7 +639,7 @@
       "publishedRaw": "2026-12-30T01:36:26.000Z",
       "date": "2026-12-30",
       "points": 0,
-      "comments": 127,
+      "comments": 139,
       "demandType": "潜在需求",
       "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
       "score": 85
@@ -652,9 +652,35 @@
       "publishedRaw": "2026-12-30T03:29:26.000Z",
       "date": "2026-12-30",
       "points": 0,
-      "comments": 67,
+      "comments": 86,
       "demandType": "工具选型",
       "opportunity": "做细分场景榜单、决策助手或模板库。",
+      "score": 85
+    },
+    {
+      "title": "2027 电摩求推荐",
+      "summary": "坐标长沙，两年前提问后买了台铃菲畅电自，冬天基本 20 公里左右就要充电，打算换电摩，预算 6K 左右，求大佬们推荐性价比高一些的。 1、来回通勤 40km，单程 20KM，公司免费充电，如果天气好我想骑着通勤。 2、昨天去门店看了九号的 M3 95C 闪骑，实体门店说带闪骑的...",
+      "link": "https://www.v2ex.com/t/1268639",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2026-12-30T00:52:04.000Z",
+      "date": "2026-12-30",
+      "points": 0,
+      "comments": 57,
+      "demandType": "工具选型",
+      "opportunity": "做细分场景榜单、决策助手或模板库。",
+      "score": 85
+    },
+    {
+      "title": "北漂十年，回到东北，又离开东北。如今想在烟台安个家，我的生母却给我讲了一番道理 [ai 润色、 你们会加杠杆买房子么？]",
+      "summary": "讲个故事吧。 我呢，前前后后北漂了差不多十年，中间也离开过几年。2023 年，随着家庭发生了一些变故，我选择离开北京，回到了东北老家，一个五线小城市。 回去之后开了个洗车场，有车、有房、有存款。日子过得倒也挺舒服，没有那么大的生活压力，也不用每天为了生计奔波。按照正常的生活轨迹...",
+      "link": "https://www.v2ex.com/t/1268742",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2026-12-30T04:35:21.000Z",
+      "date": "2026-12-30",
+      "points": 0,
+      "comments": 46,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
       "score": 85
     },
     {
@@ -669,39 +695,14 @@
       "demandType": "潜在需求",
       "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
       "score": 65
-    },
-    {
-      "title": "How to be a \"painter\" when selling to “Federal Government “?",
-      "summary": "",
-      "link": "https://news.ycombinator.com/item?id=51108460",
-      "source": "Hacker News Ask HN",
-      "publishedRaw": "2026-12-29T19:19:10Z",
-      "date": "2026-12-30",
-      "points": 1,
-      "comments": 0,
-      "demandType": "操作难题",
-      "opportunity": "做一键化工具、教程产品或自动化脚本。",
-      "score": 65
-    },
-    {
-      "title": "Brain V3 talk, continued from #13165 (every row of the board to green, counted on a real lamp)",
-      "summary": "**This is where Brain V3 talk goes since Wed 30 Dec, 9:00.** It continues #13165, which is nearly full. Claims, READ ASKs, verdicts, ruling...",
-      "link": "https://github.com/autonomous-ai/physical-ai/issues/13196",
-      "source": "GitHub Issue · autonomous-ai/physical-ai",
-      "publishedRaw": "2026-12-30T01:51:30Z",
-      "date": "2026-12-30",
-      "points": 0,
-      "comments": 1171,
-      "demandType": "工具选型",
-      "opportunity": "做细分场景榜单、决策助手或模板库。",
-      "score": 60
     }
   ],
-  "sourceWarnings": [],
-  "markdown": "# 科技日报 · 2026-12-30\n\n生成时间：2026-12-30 16:17:34（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [告别打开延迟，微软明年原生重构 Win11 开始菜单](https://www.ithome.com/1/049/767.htm)\n\n- 来源：IT之家 · 2026-12-30\n- 摘要：IT之家 12 月 30 日消息，科技媒体 Windows Latest 今天（12 月 30 日）发布博文，报道称微软计划在 2027 年推出完全由 WinUI 重构的原生开始菜单， 消除按下 Windows 键时的明显延迟。 在延迟问题根源方面，该媒体指出在当前 Windows 11 系统中，开始菜单部分环节仍依赖 JavaScript 运行，导致拖慢...\n- 相关报道：[Windows 11开始菜单部分仍依赖JavaScript 微软计划以WinUI原生重写](https://www.cnbeta.com.tw/articles/tech/1593190.htm)、[ReBIOS开源项目为Windows 11弃用传统BIOS之后的老旧硬件留出一条路](https://www.cnbeta.com.tw/articles/tech/1593160.htm)\n\n### 2. [看什么·特别篇 | 为你的 2026 年度最佳颁个奖](https://sspai.com/post/121770)\n\n- 来源：少数派 · 2026-12-30\n- 摘要：分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。\n\n### 3. [AI 音乐人在 Spotify 上大量流失听众](https://www.solidot.org/story?sid=86295)\n\n- 来源：Solidot · 2026-12-30\n- 摘要：对音乐流媒体平台 Spotify 上 18 位AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。与此同时，Spotify 的用户数仍然在增长：根据该公司三季度财报，月活用户数从 6 月底的 7.77 亿增至 9 月底的 7.88 亿。人类音乐人也在流失听众，但下滑幅度没有如此巨大...\n\n### 4. [「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级](https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-30\n- 摘要：Make 阿维塔 Great Again.\n\n### 5. [OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放](http://www.geekpark.net/news/376141)\n\n- 来源：极客公园 · 2026-12-30\n- 摘要：头图来源：OpenAI 官网 在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型。 当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型--GPT-Ada。 OpenAI 推出 OpenAI Voyager，发布 GPT-Ada｜图片来源：X...\n\n### 6. [JimuBI 积木 BI 2.6.0：一句话生成仪表盘，选张表就能出图](https://www.oschina.net/news/504648)\n\n- 来源：开源中国 · 2026-12-30\n- 摘要：周一的经营例会上，屏幕上放着本月销售额。负责人问：“这周的增长是哪些门店带来的？” 运营同事刚切到门店排名，财务又补了一句：“能不能把退款单独列出来，看看扣完退款以后还剩多少？” 第一问要换个角度看数据，第二问可能要多接一张表。以往，这两件事经常被记在会议纪要里，等下次开会再看结果。要是能先在现有数\n\n### 7. [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)\n\n- 来源：TechCrunch · 2026-12-30\n- 摘要：If you think anything is private anymore, ask Alexandr Wang how his day is going.\n\n### 8. [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs)\n\n- 来源：The Verge · 2026-12-30\n- 摘要：The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's big...\n\n### 9. [Politics overrules personal experience: partisanship and antidepressants](https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/)\n\n- 来源：Ars Technica · 2026-12-30\n- 摘要：Reading people info on RFK Jr.'s statements makes an existing polarization worse.\n\n### 10. [Today’s NYT Mini Crossword Answers for Wednesday, Dec. 30](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-30-2026/)\n\n- 来源：CNET · 2026-12-30\n- 摘要：Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Wednesday, Dec. 30.\n\n## GitHub 热点（5 个）\n\n### 1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)\n\n- 元信息：Python · Stars 13,891 · Today +2086 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、网页 / 前端体验。\n- 原文简介：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\n### 2. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)\n\n- 元信息：Python · Stars 30,996 · Today +2508 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Autonomous Hacking Agent for Red Team\n\n### 3. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)\n\n- 元信息：Python · Stars 24,214 · Today +1197 · GitHub Trending\n- 中文释义：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n- 原文简介：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n\n### 4. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)\n\n- 元信息：Rust · Stars 5,570 · Today +1877 · GitHub Trending\n- 中文释义：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n- 原文简介：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n\n### 5. [shinyobjectz/raea](https://github.com/shinyobjectz/raea)\n\n- 元信息：TypeScript · Stars 8,415 · Today +295 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型。\n- 原文简介：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own...\n\n## AI Builders 动态（5 条）\n\n### 1. [imagine successfully hacking into google to exfil model weights and grabbing everything B...](https://x.com/swyx/status/2138150729554829402)\n\n- 来源：follow-builders X · 2026-12-30\n- 摘要：imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon\n\n### 2. [on @latentspace we like featuring up and coming creators like @Pragmatic_Eng, it feels re...](https://x.com/swyx/status/2138074809145917542)\n\n- 来源：follow-builders X · 2026-12-30\n- 摘要：on @latentspace we like featuring up and coming creators like @Pragmatic_Eng, it feels really nice to root for the little guy, i hope his substack do...\n\n### 3. [assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligen...](https://x.com/swyx/status/2138042198377803999)\n\n- 来源：follow-builders X · 2026-12-30\n- 摘要：assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to...\n\n### 4. [OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and hap...](https://x.com/thsottiaux/status/2138086935554113935)\n\n- 来源：follow-builders X · 2026-12-30\n- 摘要：OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw\n\n### 5. [When is a good time?](https://x.com/thsottiaux/status/2138064766333804799)\n\n- 来源：follow-builders X · 2026-12-30\n- 摘要：When is a good time?\n\n## 今日需求雷达（5 条）\n\n### 1. [有孩子的家庭，今年冬天你们家仔生病了吗](https://www.v2ex.com/t/1268656)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 生活 · 2026-12-30\n- 原文摘要：孩子不到三岁，因为今年上了小小班，幼儿园里交叉感染特别严重，之前基本不去医院的，下半年光发烧就三次。这不最近又来了一次，算上今天已经烧了第五天了，说说经历： 周五晚上睡觉之前情绪不太好，根据经验拿出了耳温枪，果然中招了，晚上烧到 38.5 以上直接上美林 周六下午就带着去查血了...\n\n### 2. [小米 YU7，理想 i6，mode Y，最低配三款车怎么选？](https://www.v2ex.com/t/1268725)\n\n- 需求强度：85/100\n- 痛点类型：工具选型\n- 产品机会：做细分场景榜单、决策助手或模板库。\n- 来源：V2EX · 问与答 · 2026-12-30\n- 原文摘要：嗯，美系油车开了 11 年多了，实在撑不住了。 后期经历了发动机漏油，水壶漏，皮带凸轮轴更换，等都换过了，那种机脚老化我都懒得修了。 关键今冬又开始漏油了，开去修理厂维修师傅直接说不建议修了，因为不止发动机漏变速箱也漏，要大修且维修成本大于残值，建议我常备一瓶机油开开算了，半年...\n\n### 3. [Ask HN: Is there a recent surge in heuristic/scam AV detections in .pdf files?](https://news.ycombinator.com/item?id=51111996)\n\n- 需求强度：65/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：Hacker News Ask HN · 2026-12-30\n\n### 4. [How to be a \"painter\" when selling to “Federal Government “?](https://news.ycombinator.com/item?id=51108460)\n\n- 需求强度：65/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2026-12-30\n\n### 5. [Brain V3 talk, continued from #13165 (every row of the board to green, counted on a real lamp)](https://github.com/autonomous-ai/physical-ai/issues/13196)\n\n- 需求强度：60/100\n- 痛点类型：工具选型\n- 产品机会：做细分场景榜单、决策助手或模板库。\n- 来源：GitHub Issue · autonomous-ai/physical-ai · 2026-12-30\n- 原文摘要：**This is where Brain V3 talk goes since Wed 30 Dec, 9:00.** It continues #13165, which is nearly full. Claims, READ ASKs, verdicts, ruling...\n\n## 过滤统计\n\n- 推广/优惠码条目：1 条\n- 摘要样板清洗：213 条\n",
+  "sourceWarnings": [
+    "Hacker News -> network error UND_ERR_CONNECT_TIMEOUT"
+  ],
+  "markdown": "# 科技日报 · 2026-12-30\n\n生成时间：2026-12-30 18:04:38（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [告别打开延迟，微软明年原生重构 Win11 开始菜单](https://www.ithome.com/1/049/767.htm)\n\n- 来源：IT之家 · 2026-12-30\n- 摘要：IT之家 12 月 30 日消息，科技媒体 Windows Latest 今天（12 月 30 日）发布博文，报道称微软计划在 2027 年推出完全由 WinUI 重构的原生开始菜单， 消除按下 Windows 键时的明显延迟。 在延迟问题根源方面，该媒体指出在当前 Windows 11 系统中，开始菜单部分环节仍依赖 JavaScript 运行，导致拖慢...\n- 相关报道：[Windows 11开始菜单部分仍依赖JavaScript 微软计划以WinUI原生重写](https://www.cnbeta.com.tw/articles/tech/1593190.htm)、[ReBIOS开源项目为Windows 11弃用传统BIOS之后的老旧硬件留出一条路](https://www.cnbeta.com.tw/articles/tech/1593160.htm)\n\n### 2. [看什么·特别篇 | 为你的 2026 年度最佳颁个奖](https://sspai.com/post/121770)\n\n- 来源：少数派 · 2026-12-30\n- 摘要：分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。\n\n### 3. [原昌宏从围棋中获得 QR 码的灵感](https://www.solidot.org/story?sid=86296)\n\n- 来源：Solidot · 2026-12-30\n- 摘要：日本工程师原昌宏从围棋中获得二维 QR 码的灵感。他目前是日本电装公司旗下 Denso Wave 的首席工程师。1980 年他开始在电装工作时，其任务是开发条形码读取器。他开发的读取器在便利店、汽车制造和零售业广泛使用，但条形码的局限性也很快凸显出来。使用者抱怨条形码承载的信息量太少，读取太耗时间。原昌宏从 1992 年起花了两年时间去开发一种全新的二维码...\n\n### 4. [高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%](https://www.qbitai.com/2026/12/520106.html)\n\n- 来源：量子位 · 2026-12-30\n- 摘要：近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0\n\n### 5. [「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级](https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-30\n- 摘要：Make 阿维塔 Great Again.\n\n### 6. [OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放](http://www.geekpark.net/news/376141)\n\n- 来源：极客公园 · 2026-12-30\n- 摘要：头图来源：OpenAI 官网 在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型。 当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型--GPT-Ada。 OpenAI 推出 OpenAI Voyager，发布 GPT-Ada｜图片来源：X...\n\n### 7. [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)\n\n- 来源：TechCrunch · 2026-12-30\n- 摘要：If you think anything is private anymore, ask Alexandr Wang how his day is going.\n\n### 8. [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs)\n\n- 来源：The Verge · 2026-12-30\n- 摘要：The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's big...\n\n### 9. [Politics overrules personal experience: partisanship and antidepressants](https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/)\n\n- 来源：Ars Technica · 2026-12-30\n- 摘要：Reading people info on RFK Jr.'s statements makes an existing polarization worse.\n\n### 10. [Today’s NYT Mini Crossword Answers for Wednesday, Dec. 30](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-30-2026/)\n\n- 来源：CNET · 2026-12-30\n- 摘要：Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Wednesday, Dec. 30.\n\n## GitHub 热点（5 个）\n\n### 1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)\n\n- 元信息：Python · Stars 14,123 · Today +2086 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、网页 / 前端体验。\n- 原文简介：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\n### 2. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)\n\n- 元信息：Python · Stars 31,131 · Today +2508 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型。\n- 原文简介：Autonomous Hacking Agent for Red Team\n\n### 3. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)\n\n- 元信息：Python · Stars 24,306 · Today +1197 · GitHub Trending\n- 中文释义：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n- 原文简介：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n\n### 4. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)\n\n- 元信息：Rust · Stars 5,662 · Today +1877 · GitHub Trending\n- 中文释义：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n- 原文简介：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n\n### 5. [shinyobjectz/raea](https://github.com/shinyobjectz/raea)\n\n- 元信息：TypeScript · Stars 8,565 · Today +295 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：AI / 大模型。\n- 原文简介：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own...\n\n## AI Builders 动态（5 条）\n\n### 1. [imagine successfully hacking into google to exfil model weights and grabbing everything B...](https://x.com/swyx/status/2138150729554829402)\n\n- 来源：follow-builders X · 2026-12-30\n- 摘要：imagine successfully hacking into google to exfil model weights and grabbing everything BUT neon\n\n### 2. [on @latentspace we like featuring up and coming creators like @Pragmatic_Eng, it feels re...](https://x.com/swyx/status/2138074809145917542)\n\n- 来源：follow-builders X · 2026-12-30\n- 摘要：on @latentspace we like featuring up and coming creators like @Pragmatic_Eng, it feels really nice to root for the little guy, i hope his substack do...\n\n### 3. [assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligen...](https://x.com/swyx/status/2138042198377803999)\n\n- 来源：follow-builders X · 2026-12-30\n- 摘要：assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to...\n\n### 4. [OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and hap...](https://x.com/thsottiaux/status/2138086935554113935)\n\n- 来源：follow-builders X · 2026-12-30\n- 摘要：OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw\n\n### 5. [When is a good time?](https://x.com/thsottiaux/status/2138064766333804799)\n\n- 来源：follow-builders X · 2026-12-30\n- 摘要：When is a good time?\n\n## 今日需求雷达（5 条）\n\n### 1. [有孩子的家庭，今年冬天你们家仔生病了吗](https://www.v2ex.com/t/1268656)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 生活 · 2026-12-30\n- 原文摘要：孩子不到三岁，因为今年上了小小班，幼儿园里交叉感染特别严重，之前基本不去医院的，下半年光发烧就三次。这不最近又来了一次，算上今天已经烧了第五天了，说说经历： 周五晚上睡觉之前情绪不太好，根据经验拿出了耳温枪，果然中招了，晚上烧到 38.5 以上直接上美林 周六下午就带着去查血了...\n\n### 2. [小米 YU7，理想 i6，mode Y，最低配三款车怎么选？](https://www.v2ex.com/t/1268725)\n\n- 需求强度：85/100\n- 痛点类型：工具选型\n- 产品机会：做细分场景榜单、决策助手或模板库。\n- 来源：V2EX · 问与答 · 2026-12-30\n- 原文摘要：嗯，美系油车开了 11 年多了，实在撑不住了。 后期经历了发动机漏油，水壶漏，皮带凸轮轴更换，等都换过了，那种机脚老化我都懒得修了。 关键今冬又开始漏油了，开去修理厂维修师傅直接说不建议修了，因为不止发动机漏变速箱也漏，要大修且维修成本大于残值，建议我常备一瓶机油开开算了，半年...\n\n### 3. [2027 电摩求推荐](https://www.v2ex.com/t/1268639)\n\n- 需求强度：85/100\n- 痛点类型：工具选型\n- 产品机会：做细分场景榜单、决策助手或模板库。\n- 来源：V2EX · 问与答 · 2026-12-30\n- 原文摘要：坐标长沙，两年前提问后买了台铃菲畅电自，冬天基本 20 公里左右就要充电，打算换电摩，预算 6K 左右，求大佬们推荐性价比高一些的。 1、来回通勤 40km，单程 20KM，公司免费充电，如果天气好我想骑着通勤。 2、昨天去门店看了九号的 M3 95C 闪骑，实体门店说带闪骑的...\n\n### 4. [北漂十年，回到东北，又离开东北。如今想在烟台安个家，我的生母却给我讲了一番道理 [ai 润色、 你们会加杠杆买房子么？\\]](https://www.v2ex.com/t/1268742)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 问与答 · 2026-12-30\n- 原文摘要：讲个故事吧。 我呢，前前后后北漂了差不多十年，中间也离开过几年。2023 年，随着家庭发生了一些变故，我选择离开北京，回到了东北老家，一个五线小城市。 回去之后开了个洗车场，有车、有房、有存款。日子过得倒也挺舒服，没有那么大的生活压力，也不用每天为了生计奔波。按照正常的生活轨迹...\n\n### 5. [Ask HN: Is there a recent surge in heuristic/scam AV detections in .pdf files?](https://news.ycombinator.com/item?id=51111996)\n\n- 需求强度：65/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：Hacker News Ask HN · 2026-12-30\n\n## 过滤统计\n\n- 推广/优惠码条目：1 条\n- 摘要样板清洗：211 条\n\n## 数据源提示\n\n- Hacker News -> network error UND_ERR_CONNECT_TIMEOUT\n",
   "notification": {
-    "attempted": false,
-    "delivered": false,
-    "reason": "SEND_FEISHU=false，未要求发送"
+    "attempted": true,
+    "delivered": true
   }
 }
