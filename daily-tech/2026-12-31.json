@@ -1,0 +1,756 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31 17:57:15",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "generatedBy": "github-actions-schedule",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 5,
+  "sourceCounts": {
+    "IT之家": 1,
+    "少数派": 1,
+    "Solidot": 1,
+    "爱范儿": 1,
+    "极客公园": 1,
+    "开源中国": 1,
+    "TechCrunch": 1,
+    "The Verge": 1,
+    "Ars Technica": 1,
+    "CNET": 1
+  },
+  "sourcesUsed": 10,
+  "availableSources": 17,
+  "relaxedPerSourceCap": false,
+  "filterStats": {
+    "promo": {
+      "count": 0,
+      "bySource": {},
+      "items": []
+    },
+    "boilerplate": {
+      "count": 213,
+      "bySource": {
+        "IT之家": 2,
+        "少数派": 10,
+        "InfoQ 中文": 20,
+        "MIT Technology Review": 1,
+        "GitHub Blog": 10,
+        "爱范儿": 20,
+        "cnBeta": 150
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "TRYX 推出 NOVA 360 ARGB 液冷：320W 解热，3.95\" 720p 方屏，699 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "华硕 Arc Pro B65 Super / B70 专业显卡上市：32GB 显存，16999 / 17999 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "告别 2026，用这些数据回顾这一年",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "城市漫游指南：在神户、在山与海之间散步",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Anthropic岁末大乱斗：Amodei年终宣言如“废话”，开发者困境明年继续",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Anthropic 利用基于结果的策略进行代码审核，将回滚数量减少了三分之二",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Java 近期新闻：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Kiro Crew 保障软件工厂每周千条 PR 稳定交付",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "邀您参与：2026 WorkBuddy企业版年度评选！",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 说“做完了”，客户凭什么付钱？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "一个 OPC 的难题，能变成另一个 OPC 的订单吗？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 时代，我们该如何守住人类的主体性",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "MIT Technology Review",
+          "title": "How will we know when we’ve found life beyond Earth?",
+          "removed": [
+            "(?:Continue reading|Read more)\\b[\\s\\S]*$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Highlights from Git 2.98",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "2027 年，这可能是你最该为 iPhone 做的第一件事",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "影石的第一台微单来了，它能成为中国的富士理光吗？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "2027 汽车国补全解读！最高补 2 万元，第一次买车也能享受",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "匿名上传 1800 万行代码，数学界等了 60 年的「大一统」，要来了？",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "发售近 30 年，玩家把 1997 年初代《GTA》改成了 3D 第三人称",
+      "link": "https://www.ithome.com/1/050/482.htm",
+      "summary": "IT之家 12 月 31 日消息， 在发售近 30 年后，1997 年问世的初代《侠盗猎车手》（Grand Theft Auto，即《GTA 1》）迎来了一款由玩家自制的 3D 重制版本 ，让这款经典的俯视角作品得以用第三人称视角运行。 该项目由 Mod 开发者英达・索拉格拉西亚・阿里・蒂兰达（Indah Solagracia Arie Tiranda）展...",
+      "publishedRaw": "Thu, 31 Dec 2026 09:11:38 GMT",
+      "ts": 1798708298000,
+      "date": "2026-12-31",
+      "source": "IT之家",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "民间开发者将1997年初代《侠盗猎车手》重制为3D版 街头视角取代俯视镜头",
+          "link": "https://www.cnbeta.com.tw/articles/game/1593460.htm",
+          "source": "cnBeta",
+          "date": "2026-12-31",
+          "score": 0.34,
+          "bigram": 0.233,
+          "keyword": 0.3,
+          "entity": 0.667,
+          "reason": "keyword+entity",
+          "topics": [
+            "launch"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "告别 2026，用这些数据回顾这一年",
+      "link": "https://sspai.com/post/121840",
+      "summary": "一起来看看你在这些数字载体上留下的痕迹吧。",
+      "publishedRaw": "Thu, 31 Dec 2026 15:58:46 +0800",
+      "ts": 1798703926000,
+      "date": "2026-12-31",
+      "source": "少数派",
+      "lang": "zh"
+    },
+    {
+      "title": "新浏览器 Ladybird 释出首个 Windows 版本",
+      "link": "https://www.solidot.org/story?sid=86302",
+      "summary": "在发布 macOS 和 Linux 的 Alpha 版本之后，新浏览器 Ladybird 释出首个 Windows 版本。Ladybird 的引擎完全从零开始编写，不使用 Blink、WebKit、Gecko 或其它浏览器引擎的任何代码，常用功能如图像/音频/视频格式、加密、图形等使用第三方库实现。Windows 版本采用与 macOS 和 Linux 版...",
+      "publishedRaw": "Thu, 31 Dec 2026 14:30:42 +0800",
+      "ts": 1798698642000,
+      "date": "2026-12-31",
+      "source": "Solidot",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "从零开始打造的瓢虫浏览器(Ladybird) for Windows版现已发布",
+          "link": "https://www.cnbeta.com.tw/articles/soft/1593432.htm",
+          "source": "cnBeta",
+          "date": "2026-12-31",
+          "score": 0.643,
+          "bigram": 0.586,
+          "keyword": 0.5,
+          "entity": 1,
+          "reason": "keyword+entity",
+          "topics": [
+            "launch"
+          ]
+        },
+        {
+          "title": "Ladybird is now available for Windows",
+          "link": "https://ladybird.org/posts/windows-alpha/",
+          "source": "Hacker News",
+          "date": "2026-12-31",
+          "score": 0.645,
+          "bigram": 0.491,
+          "keyword": 0.667,
+          "entity": 1,
+          "reason": "keyword+entity-strong",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "匿名上传 1800 万行代码，数学界等了 60 年的「大一统」，要来了？",
+      "link": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "回顾今年，关于数学的一切，显得既令人困惑，又无比震撼——又或者，其实并没有那么震撼。",
+      "publishedRaw": "Thu, 31 Dec 2026 02:22:32 +0000",
+      "ts": 1798683752000,
+      "date": "2026-12-31",
+      "source": "爱范儿",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "数学界等了60年的“大一统” 要被1800万行AI代码拿下了？",
+          "link": "https://www.cnbeta.com.tw/articles/science/1593496.htm",
+          "source": "cnBeta",
+          "date": "2026-12-31",
+          "score": 0.76,
+          "bigram": 0.692,
+          "keyword": 0.714,
+          "entity": 1,
+          "reason": "keyword+entity-strong",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍",
+      "link": "http://www.geekpark.net/news/376183",
+      "summary": "Grok「蒸馏」Claude 引争议，马斯克炮轰《纽约时报》 12 月 31 日，《纽约时报》报道称，SpaceX 工程师曾使用 Anthropic 的模型训练 Grok。马斯克随后在 X 上抨击该报，称近期是他下令暂停 SpaceX 和特斯拉使用 Anthropic 的服务，起因是双方对经过 AI 工具处理的数据如何使用存在分歧。 《纽约时报》援引知情人...",
+      "publishedRaw": "Thu, 31 Dec 2026 08:49:46 +0800",
+      "ts": 1798678186000,
+      "date": "2026-12-31",
+      "source": "极客公园",
+      "lang": "zh"
+    },
+    {
+      "title": "SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」",
+      "link": "https://www.oschina.net/news/504675",
+      "summary": "《纽约时报》12 月 30 日刊出一篇调查报道，援引十多名 SpaceX 现任与前任员工的说法：过去一年多，SpaceX 的工程师和数据标注团队持续把 Grok 的输出与 Anthropic 模型的答案做对比，有时直接把 Claude 给出的答案导入 Grok。被 Anthropic 发现后，相关访问权限遭到封禁，涉及数百名参与数据标注和模型训练的员工。 按",
+      "publishedRaw": "Thu, 31 Dec 2026 12:08:47 +0800",
+      "ts": 1798690127000,
+      "date": "2026-12-31",
+      "source": "开源中国",
+      "lang": "zh",
+      "related": [
+        {
+          "title": "马斯克回应蒸馏Claude：那点数据算什么",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1593520.htm",
+          "source": "cnBeta",
+          "date": "2026-12-31",
+          "score": 0.395,
+          "bigram": 0.333,
+          "keyword": 0.429,
+          "entity": 0.5,
+          "reason": "keyword+entity",
+          "topics": []
+        },
+        {
+          "title": "Grok“蒸馏”Claude引争议，马斯克炮轰《纽约时报》",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1593420.htm",
+          "source": "cnBeta",
+          "date": "2026-12-31",
+          "score": 0.372,
+          "bigram": 0.345,
+          "keyword": 0.333,
+          "entity": 0.5,
+          "reason": "keyword+entity",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "title": "Is Kalshi stacked against the little guy?",
+      "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "publishedRaw": "Wed, 30 Dec 2026 18:49:46 +0000",
+      "ts": 1798656586000,
+      "date": "2026-12-31",
+      "source": "TechCrunch",
+      "lang": "en"
+    },
+    {
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of te...",
+      "publishedRaw": "2026-12-30T17:59:07-05:00",
+      "ts": 1798671547000,
+      "date": "2026-12-31",
+      "source": "The Verge",
+      "lang": "en"
+    },
+    {
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "publishedRaw": "Wed, 30 Dec 2026 21:07:58 +0000",
+      "ts": 1798664878000,
+      "date": "2026-12-31",
+      "source": "Ars Technica",
+      "lang": "en"
+    },
+    {
+      "title": "Tesla Door Handle Investigation Expands to 3.7 Million US Vehicles",
+      "link": "https://www.cnet.com/home/electric-vehicles/tesla-door-handle-investigation-expands-to-3-7-million-us-vehicles/",
+      "summary": "NHTSA’s investigation of the Model Y’s doors now also covers the Model S, Model 3, Model X and Cybertruck.",
+      "publishedRaw": "2026-12-30T23:13:27Z",
+      "ts": 1798672407000,
+      "date": "2026-12-31",
+      "source": "CNET",
+      "lang": "en"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": "33,551",
+      "starsToday": "2574",
+      "source": "GitHub Trending",
+      "chineseMeaning": "TypeScript 项目，可理解为：围绕“Cursor plugin specification and official plugins”的开源项目。"
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": "15,381",
+      "starsToday": "2326",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型、网页 / 前端体验。"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": "362,968",
+      "starsToday": "1689",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Shell 项目，主要方向：命令行与开发者工具。"
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "language": "Python",
+      "stars": "47,043",
+      "starsToday": "495",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：多媒体生成与处理。"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars": "134,403",
+      "starsToday": "1065",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Rust 项目，主要方向：AI / 大模型。"
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence lev...",
+      "summary": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to ac...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2138456364330443216",
+      "publishedRaw": "2026-12-31T02:05:02.000Z",
+      "date": "2026-12-31",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, co...",
+      "summary": "track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering: • Evals • Graphs • Security • Frontier AI • Sovereig...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2138431656059109403",
+      "publishedRaw": "2026-12-31T00:26:51.000Z",
+      "date": "2026-12-31",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspa...",
+      "summary": "@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspace has full slides and the talk at aie sydney https://t.co/m...",
+      "author": "",
+      "link": "https://x.com/swyx/status/2138376846370885756",
+      "publishedRaw": "2026-12-30T20:49:03.000Z",
+      "date": "2026-12-31",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "I want to say that we’re sorry. The amount of stuff we shipped in December is something w...",
+      "summary": "I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-...",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2138488687654748540",
+      "publishedRaw": "2026-12-31T04:13:28.000Z",
+      "date": "2026-12-31",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "If you enjoyed this, sign up for free to my newsletter to get my best AI and product guid...",
+      "summary": "If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides. Join 110,000+ subscribers here: https://t.co/yz9xcsfrhF",
+      "author": "",
+      "link": "https://x.com/petergyang/status/2138490568531669016",
+      "publishedRaw": "2026-12-31T04:20:57.000Z",
+      "date": "2026-12-31",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "应该怎么样和低认知父母相处？",
+      "summary": "目前经济未独立，当前大环境下感觉要想取得经济独立还不知道要多久。 父母认知很低，信中医，信玄学，信奉人情世故的同时还没从里面获得任何好处，世界观就是标准的基本盘世界观，拒绝新事物的同时还容易被人拿新瓶装旧酒忽悠。 （总之就是各种你们能想到的 debuff） 这种情况下要怎么样和...",
+      "link": "https://www.v2ex.com/t/1268918",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-31T00:16:26.000Z",
+      "date": "2026-12-31",
+      "points": 0,
+      "comments": 188,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "家人不幸在电信营业厅内滑倒摔伤住院，要求电信赔偿终身免费 2000 兆宽带过分吧。",
+      "summary": "前几天，我家人打算买手机，在当地的电信大楼看手机，（一楼是当地最大的自有营业厅，楼上是政企部门），当时他因为地上有水，地滑，在电信营业厅内不慎滑倒造成多处骨折，因为他年龄比较大，快 50 多岁了，多次手术加上后续治疗住院大概要花 6-10 万左右。我打算去和店里的店长协商赔偿方...",
+      "link": "https://www.v2ex.com/t/1268960",
+      "source": "V2EX · 生活",
+      "publishedRaw": "2026-12-31T02:10:22.000Z",
+      "date": "2026-12-31",
+      "points": 0,
+      "comments": 106,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 85
+    },
+    {
+      "title": "2026 最后一天了，给 2027 的自己定个目标吧",
+      "summary": "明天元旦了，估计大家也不会逛 V2 了，趁着今天上班摸鱼的时间，想想后面的路怎么走 愿 2027 年的你，依然有探索世界的好奇，有重新开始的勇气，也有享受平凡生活的能力。 2026，落笔无悔。 2027，执笔从容。",
+      "link": "https://www.v2ex.com/t/1268957",
+      "source": "V2EX · 职场话题",
+      "publishedRaw": "2026-12-31T02:08:20.000Z",
+      "date": "2026-12-31",
+      "points": 0,
+      "comments": 70,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "怎么追一个刚失恋的女生 or 能去追吗？",
+      "summary": "本人 30 岁，目前在上海工作，传统行业后端，工资不算高。平时比较宅，周末没什么特别的爱好，通常就是在家打游戏。 今年 6 月，我因为一场线下小麻将认识了一个女生。她 26 岁，来自中原地区，我是云贵川的。 刚开始认识她的时候，我没有追她的想法，就是觉得多了一个麻将搭子。后来我...",
+      "link": "https://www.v2ex.com/t/1269072",
+      "source": "V2EX · 情感问题",
+      "publishedRaw": "2026-12-31T06:44:22.000Z",
+      "date": "2026-12-31",
+      "points": 0,
+      "comments": 66,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "Ask HN: What personal tool did you build with coding agents in 2026?",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=51128503",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2026-12-31T04:05:17Z",
+      "date": "2026-12-31",
+      "points": 4,
+      "comments": 3,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 76
+    }
+  ],
+  "sourceWarnings": [],
+  "markdown": "# 科技日报 · 2026-12-31\n\n生成时间：2026-12-31 17:57:15（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [发售近 30 年，玩家把 1997 年初代《GTA》改成了 3D 第三人称](https://www.ithome.com/1/050/482.htm)\n\n- 来源：IT之家 · 2026-12-31\n- 摘要：IT之家 12 月 31 日消息， 在发售近 30 年后，1997 年问世的初代《侠盗猎车手》（Grand Theft Auto，即《GTA 1》）迎来了一款由玩家自制的 3D 重制版本 ，让这款经典的俯视角作品得以用第三人称视角运行。 该项目由 Mod 开发者英达・索拉格拉西亚・阿里・蒂兰达（Indah Solagracia Arie Tiranda）展...\n- 相关报道：[民间开发者将1997年初代《侠盗猎车手》重制为3D版 街头视角取代俯视镜头](https://www.cnbeta.com.tw/articles/game/1593460.htm)\n\n### 2. [告别 2026，用这些数据回顾这一年](https://sspai.com/post/121840)\n\n- 来源：少数派 · 2026-12-31\n- 摘要：一起来看看你在这些数字载体上留下的痕迹吧。\n\n### 3. [新浏览器 Ladybird 释出首个 Windows 版本](https://www.solidot.org/story?sid=86302)\n\n- 来源：Solidot · 2026-12-31\n- 摘要：在发布 macOS 和 Linux 的 Alpha 版本之后，新浏览器 Ladybird 释出首个 Windows 版本。Ladybird 的引擎完全从零开始编写，不使用 Blink、WebKit、Gecko 或其它浏览器引擎的任何代码，常用功能如图像/音频/视频格式、加密、图形等使用第三方库实现。Windows 版本采用与 macOS 和 Linux 版...\n- 相关报道：[从零开始打造的瓢虫浏览器(Ladybird) for Windows版现已发布](https://www.cnbeta.com.tw/articles/soft/1593432.htm)、[Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)\n\n### 4. [匿名上传 1800 万行代码，数学界等了 60 年的「大一统」，要来了？](https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2026-12-31\n- 摘要：回顾今年，关于数学的一切，显得既令人困惑，又无比震撼——又或者，其实并没有那么震撼。\n- 相关报道：[数学界等了60年的“大一统” 要被1800万行AI代码拿下了？](https://www.cnbeta.com.tw/articles/science/1593496.htm)\n\n### 5. [传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍](http://www.geekpark.net/news/376183)\n\n- 来源：极客公园 · 2026-12-31\n- 摘要：Grok「蒸馏」Claude 引争议，马斯克炮轰《纽约时报》 12 月 31 日，《纽约时报》报道称，SpaceX 工程师曾使用 Anthropic 的模型训练 Grok。马斯克随后在 X 上抨击该报，称近期是他下令暂停 SpaceX 和特斯拉使用 Anthropic 的服务，起因是双方对经过 AI 工具处理的数据如何使用存在分歧。 《纽约时报》援引知情人...\n\n### 6. [SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」](https://www.oschina.net/news/504675)\n\n- 来源：开源中国 · 2026-12-31\n- 摘要：《纽约时报》12 月 30 日刊出一篇调查报道，援引十多名 SpaceX 现任与前任员工的说法：过去一年多，SpaceX 的工程师和数据标注团队持续把 Grok 的输出与 Anthropic 模型的答案做对比，有时直接把 Claude 给出的答案导入 Grok。被 Anthropic 发现后，相关访问权限遭到封禁，涉及数百名参与数据标注和模型训练的员工。 按\n- 相关报道：[马斯克回应蒸馏Claude：那点数据算什么](https://www.cnbeta.com.tw/articles/tech/1593520.htm)、[Grok“蒸馏”Claude引争议，马斯克炮轰《纽约时报》](https://www.cnbeta.com.tw/articles/tech/1593420.htm)\n\n### 7. [Is Kalshi stacked against the little guy?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)\n\n- 来源：TechCrunch · 2026-12-31\n- 摘要：Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.\n\n### 8. [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)\n\n- 来源：The Verge · 2026-12-31\n- 摘要：After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of te...\n\n### 9. [Do drummers face higher death risk? An analysis of the Spinal Tap curse](https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/)\n\n- 来源：Ars Technica · 2026-12-31\n- 摘要：\"Dozens of people spontaneously combust each year; it's just not widely reported.\"\n\n### 10. [Tesla Door Handle Investigation Expands to 3.7 Million US Vehicles](https://www.cnet.com/home/electric-vehicles/tesla-door-handle-investigation-expands-to-3-7-million-us-vehicles/)\n\n- 来源：CNET · 2026-12-31\n- 摘要：NHTSA’s investigation of the Model Y’s doors now also covers the Model S, Model 3, Model X and Cybertruck.\n\n## GitHub 热点（5 个）\n\n### 1. [cursor/plugins](https://github.com/cursor/plugins)\n\n- 元信息：TypeScript · Stars 33,551 · Today +2574 · GitHub Trending\n- 中文释义：TypeScript 项目，可理解为：围绕“Cursor plugin specification and official plugins”的开源项目。\n- 原文简介：Cursor plugin specification and official plugins\n\n### 2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)\n\n- 元信息：Python · Stars 15,381 · Today +2326 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、网页 / 前端体验。\n- 原文简介：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\n### 3. [mattpocock/skills](https://github.com/mattpocock/skills)\n\n- 元信息：Shell · Stars 362,968 · Today +1689 · GitHub Trending\n- 中文释义：Shell 项目，主要方向：命令行与开发者工具。\n- 原文简介：Skills for Real Engineers. Straight from my .agents directory.\n\n### 4. [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)\n\n- 元信息：Python · Stars 47,043 · Today +495 · GitHub Trending\n- 中文释义：Python 项目，主要方向：多媒体生成与处理。\n- 原文简介：VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning\n\n### 5. [pbakaus/impeccable](https://github.com/pbakaus/impeccable)\n\n- 元信息：Rust · Stars 134,403 · Today +1065 · GitHub Trending\n- 中文释义：Rust 项目，主要方向：AI / 大模型。\n- 原文简介：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\n\n## AI Builders 动态（5 条）\n\n### 1. [guys, Pangram has a shockingly high false positive rate. They're advertising sentence lev...](https://x.com/swyx/status/2138456364330443216)\n\n- 来源：follow-builders X · 2026-12-31\n- 摘要：guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to ac...\n\n### 2. [track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, co...](https://x.com/swyx/status/2138431656059109403)\n\n- 来源：follow-builders X · 2026-12-31\n- 摘要：track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering: • Evals • Graphs • Security • Frontier AI • Sovereig...\n\n### 3. [@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspa...](https://x.com/swyx/status/2138376846370885756)\n\n- 来源：follow-builders X · 2026-12-31\n- 摘要：@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspace has full slides and the talk at aie sydney https://t.co/m...\n\n### 4. [I want to say that we’re sorry. The amount of stuff we shipped in December is something w...](https://x.com/thsottiaux/status/2138488687654748540)\n\n- 来源：follow-builders X · 2026-12-31\n- 摘要：I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-...\n\n### 5. [If you enjoyed this, sign up for free to my newsletter to get my best AI and product guid...](https://x.com/petergyang/status/2138490568531669016)\n\n- 来源：follow-builders X · 2026-12-31\n- 摘要：If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides. Join 110,000+ subscribers here: https://t.co/yz9xcsfrhF\n\n## 今日需求雷达（5 条）\n\n### 1. [应该怎么样和低认知父母相处？](https://www.v2ex.com/t/1268918)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 生活 · 2026-12-31\n- 原文摘要：目前经济未独立，当前大环境下感觉要想取得经济独立还不知道要多久。 父母认知很低，信中医，信玄学，信奉人情世故的同时还没从里面获得任何好处，世界观就是标准的基本盘世界观，拒绝新事物的同时还容易被人拿新瓶装旧酒忽悠。 （总之就是各种你们能想到的 debuff） 这种情况下要怎么样和...\n\n### 2. [家人不幸在电信营业厅内滑倒摔伤住院，要求电信赔偿终身免费 2000 兆宽带过分吧。](https://www.v2ex.com/t/1268960)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · 生活 · 2026-12-31\n- 原文摘要：前几天，我家人打算买手机，在当地的电信大楼看手机，（一楼是当地最大的自有营业厅，楼上是政企部门），当时他因为地上有水，地滑，在电信营业厅内不慎滑倒造成多处骨折，因为他年龄比较大，快 50 多岁了，多次手术加上后续治疗住院大概要花 6-10 万左右。我打算去和店里的店长协商赔偿方...\n\n### 3. [2026 最后一天了，给 2027 的自己定个目标吧](https://www.v2ex.com/t/1268957)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 职场话题 · 2026-12-31\n- 原文摘要：明天元旦了，估计大家也不会逛 V2 了，趁着今天上班摸鱼的时间，想想后面的路怎么走 愿 2027 年的你，依然有探索世界的好奇，有重新开始的勇气，也有享受平凡生活的能力。 2026，落笔无悔。 2027，执笔从容。\n\n### 4. [怎么追一个刚失恋的女生 or 能去追吗？](https://www.v2ex.com/t/1269072)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 情感问题 · 2026-12-31\n- 原文摘要：本人 30 岁，目前在上海工作，传统行业后端，工资不算高。平时比较宅，周末没什么特别的爱好，通常就是在家打游戏。 今年 6 月，我因为一场线下小麻将认识了一个女生。她 26 岁，来自中原地区，我是云贵川的。 刚开始认识她的时候，我没有追她的想法，就是觉得多了一个麻将搭子。后来我...\n\n### 5. [Ask HN: What personal tool did you build with coding agents in 2026?](https://news.ycombinator.com/item?id=51128503)\n\n- 需求强度：76/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：Hacker News Ask HN · 2026-12-31\n\n## 过滤统计\n\n- 推广/优惠码条目：0 条\n- 摘要样板清洗：213 条\n",
+  "notification": {
+    "attempted": true,
+    "delivered": true
+  }
+}
