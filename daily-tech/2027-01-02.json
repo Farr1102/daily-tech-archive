@@ -1,9 +1,9 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02 15:42:40",
+  "generatedAt": "2027-01-02 17:44:10",
   "timezone": "Asia/Shanghai",
   "timezoneLabel": "北京时间 UTC+8",
-  "generatedBy": "github-actions-catchup",
+  "generatedBy": "github-actions-schedule",
   "newsCount": 10,
   "githubCount": 5,
   "builderSignalCount": 5,
@@ -11,13 +11,14 @@
   "sourceCounts": {
     "IT之家": 2,
     "少数派": 1,
+    "极客公园": 1,
     "cnBeta": 2,
-    "TechCrunch": 2,
+    "TechCrunch": 1,
     "The Verge": 1,
     "Ars Technica": 1,
     "CNET": 1
   },
-  "sourcesUsed": 7,
+  "sourcesUsed": 8,
   "availableSources": 17,
   "relaxedPerSourceCap": false,
   "filterStats": {
@@ -27,24 +28,6 @@
         "Wired": 32
       },
       "items": [
-        {
-          "source": "Wired",
-          "title": "Nike Promo Codes and Discounts: 30% for January 2027",
-          "link": "https://www.wired.com/story/nike-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Udemy Coupon Codes: 20% Off January 2027",
-          "link": "https://www.wired.com/story/udemy-promo-code/",
-          "reason": "title matched \\bcoupons?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Lenovo Coupon Codes: 15% Off in January 2027",
-          "link": "https://www.wired.com/story/lenovo-coupon-code/",
-          "reason": "title matched \\bcoupons?\\b"
-        },
         {
           "source": "Wired",
           "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
@@ -79,6 +62,24 @@
           "source": "Wired",
           "title": "Wayfair Coupons: Up to 80% Off January 2027",
           "link": "https://www.wired.com/story/wayfair-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Nike Promo Codes and Discounts: 30% for January 2027",
+          "link": "https://www.wired.com/story/nike-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Udemy Coupon Codes: 20% Off January 2027",
+          "link": "https://www.wired.com/story/udemy-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Lenovo Coupon Codes: 15% Off in January 2027",
+          "link": "https://www.wired.com/story/lenovo-coupon-code/",
           "reason": "title matched \\bcoupons?\\b"
         },
         {
@@ -119,14 +120,26 @@
         },
         {
           "source": "Wired",
-          "title": "50% Off DoorDash Promo Code | January 2027",
-          "link": "https://www.wired.com/story/doordash-promo-code/",
+          "title": "Peacock Promo Codes: 40% Off January 2027",
+          "link": "https://www.wired.com/story/peacock-promo-code/",
           "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
           "source": "Wired",
-          "title": "Peacock Promo Codes: 40% Off January 2027",
-          "link": "https://www.wired.com/story/peacock-promo-code/",
+          "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+          "link": "https://www.wired.com/story/google-workspace-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Paramount+ Coupon Codes and Deals for January 2027",
+          "link": "https://www.wired.com/story/paramount-plus-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "50% Off DoorDash Promo Code | January 2027",
+          "link": "https://www.wired.com/story/doordash-promo-code/",
           "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
@@ -143,26 +156,14 @@
         },
         {
           "source": "Wired",
-          "title": "Google Workspace Promo Codes: 14% Off for January 2027",
-          "link": "https://www.wired.com/story/google-workspace-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Paramount+ Coupon Codes and Deals for January 2027",
-          "link": "https://www.wired.com/story/paramount-plus-coupon-code/",
-          "reason": "title matched \\bcoupons?\\b"
-        },
-        {
-          "source": "Wired",
-          "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
-          "link": "https://www.wired.com/story/home-depot-promo-code/",
-          "reason": "title matched \\bpromo\\s*codes?\\b"
-        },
-        {
-          "source": "Wired",
           "title": "B&H Photo Promo Codes and Deals This January 2027",
           "link": "https://www.wired.com/story/bh-photo-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Chewy Promo Codes: 50% Off January 2027",
+          "link": "https://www.wired.com/story/chewy-promo-code/",
           "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
@@ -173,8 +174,8 @@
         },
         {
           "source": "Wired",
-          "title": "Chewy Promo Codes: 50% Off January 2027",
-          "link": "https://www.wired.com/story/chewy-promo-code/",
+          "title": "30% Off Canon Promo Codes | January 2026",
+          "link": "https://www.wired.com/story/canon-promo-code/",
           "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
@@ -185,8 +186,8 @@
         },
         {
           "source": "Wired",
-          "title": "30% Off Canon Promo Codes | January 2026",
-          "link": "https://www.wired.com/story/canon-promo-code/",
+          "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+          "link": "https://www.wired.com/story/home-depot-promo-code/",
           "reason": "title matched \\bpromo\\s*codes?\\b"
         },
         {
@@ -222,17 +223,24 @@
       ]
     },
     "boilerplate": {
-      "count": 216,
+      "count": 217,
       "bySource": {
-        "IT之家": 5,
+        "IT之家": 6,
         "少数派": 10,
+        "MIT Technology Review": 1,
         "InfoQ 中文": 20,
         "GitHub Blog": 10,
-        "MIT Technology Review": 1,
         "爱范儿": 20,
         "cnBeta": 150
       },
       "items": [
+        {
+          "source": "IT之家",
+          "title": "飞利浦 15.6 英寸便携显示器 16B1P3300A 开售：1080P 60Hz，549 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
         {
           "source": "IT之家",
           "title": "达摩鲨推出旗舰超大手鼠标 M9 PRO：升级 PAW3955 传感器，459 元",
@@ -337,6 +345,13 @@
           "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
           "removed": [
             "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "MIT Technology Review",
+          "title": "How will we know when we’ve found life beyond Earth?",
+          "removed": [
+            "(?:Continue reading|Read more)\\b[\\s\\S]*$"
           ]
         },
         {
@@ -550,13 +565,6 @@
           ]
         },
         {
-          "source": "MIT Technology Review",
-          "title": "How will we know when we’ve found life beyond Earth?",
-          "removed": [
-            "(?:Continue reading|Read more)\\b[\\s\\S]*$"
-          ]
-        },
-        {
           "source": "爱范儿",
           "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
           "removed": [
@@ -573,13 +581,6 @@
         {
           "source": "爱范儿",
           "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
-          "removed": [
-            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
-          ]
-        },
-        {
-          "source": "爱范儿",
-          "title": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
           "removed": [
             "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
           ]
@@ -639,59 +640,55 @@
       "lang": "zh"
     },
     {
-      "title": "中国拟立法管控失控人工智能模型",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1593826.htm",
-      "summary": "中国近日提出一项人工智能管理新规，拟赋予监管部门在人工智能系统失控或造成人员伤亡时销毁相关模型的权力。这一举措被外界视为可能推动中美之间达成人工智能安全协议。这份草案共81条，旨在防范极端风险，包括人工智能模型脱离人类控制、操纵人类、扩散生物与核武器以及发动自主网络攻击等。",
-      "publishedRaw": "Sat, 02 Jan 2027 07:36:06 GMT",
-      "ts": 1798875366000,
+      "title": "苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道",
+      "link": "http://www.geekpark.net/news/376246",
+      "summary": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰 1 月 1 日，伊隆 &middot; 马斯克（Elon Musk）在 X 平台发布推文，Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条「通往第一的清晰路径」。 昨日，SpaceXSI 今天发布 Grok 5 测试版，定位为面向编程、工程和知识工作...",
+      "publishedRaw": "Sat, 02 Jan 2027 08:15:10 +0800",
+      "ts": 1798848910000,
+      "date": "2027-01-02",
+      "source": "极客公园",
+      "lang": "zh"
+    },
+    {
+      "title": "内存库存升至15周 笔记本需求走弱促使PC厂商削减2027年DRAM订单",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593832.htm",
+      "summary": "经历了艰难的2026年后，PC厂商原本期待新一年有所缓解，但内存库存高企正迫使他们调整采购策略。PC厂商持有的DRAM库存已从2026年第四季度初的7至10周供应量，升至12月的12至15周，远超正常运营水平，这意味着未来的内存订单将明显减少。",
+      "publishedRaw": "Sat, 02 Jan 2027 09:21:27 GMT",
+      "ts": 1798881687000,
       "date": "2027-01-02",
       "source": "cnBeta",
       "lang": "zh"
     },
     {
-      "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
-      "link": "https://www.ithome.com/1/050/862.htm",
-      "summary": "IT之家 1 月 2 日消息，能否拿别家的 AI 改进自家的 AI？硅谷最近围绕这一问题争论不休。最近，埃隆 · 马斯克也加入了讨论。 北京时间 1 日凌晨，马斯克透露，即便用户拿 Grok 5 去研究 与 SpaceX 存在竞争关系的 AI ，SpaceX 也不会对模型加以限制。“重要的是，Grok 5 在帮助大家开展 AI 和超级智能（SI）研发方面，...",
-      "publishedRaw": "Sat, 02 Jan 2027 00:45:32 GMT",
-      "ts": 1798850732000,
+      "title": "Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude",
+      "link": "https://www.ithome.com/1/050/973.htm",
+      "summary": "IT之家 1 月 2 日消息，Anthropic 今日更新了 Claude 帮助中心的《Age assurance on Claude》文档：为应对美国加利福尼亚州、科罗拉多州和纽约州的新监管要求，自 2027 年 1 月 1 日起，这三个州的部分用户在注册新账号后、发出第一条消息前， 可能需要先通过年龄核验 。 需要说明的是，18 岁以上才能使用 Cla...",
+      "publishedRaw": "Sat, 02 Jan 2027 09:06:44 GMT",
+      "ts": 1798880804000,
       "date": "2027-01-02",
       "source": "IT之家",
       "lang": "zh",
       "related": [
         {
-          "title": "苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道",
-          "link": "http://www.geekpark.net/news/376246",
-          "source": "极客公园",
-          "date": "2027-01-02",
-          "score": 0.079,
-          "bigram": 0.158,
-          "keyword": 0,
-          "entity": 0,
-          "reason": "model-anchor",
-          "topics": [
-            "price"
-          ]
-        },
-        {
-          "title": "SpaceX称Grok 5用22万块英伟达GPU训练11天 已\"打满\"火箭制导测试",
-          "link": "https://www.cnbeta.com.tw/articles/tech/1593728.htm",
+          "title": "Anthropic新规：今日起未满18岁禁用Claude",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1593766.htm",
           "source": "cnBeta",
           "date": "2027-01-02",
-          "score": 0.063,
-          "bigram": 0.127,
-          "keyword": 0,
-          "entity": 0,
-          "reason": "model-anchor",
+          "score": 0.645,
+          "bigram": 0.59,
+          "keyword": 0.5,
+          "entity": 1,
+          "reason": "keyword+entity",
           "topics": []
         }
       ]
     },
     {
-      "title": "印度批准星链、Jio与OneWeb卫星通信牌照 开启商用仍待频谱分配",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1593824.htm",
-      "summary": "印度政府已向星链、信实Jio以及由欧洲通信卫星公司支持的OneWeb颁发卫星通信牌照，为卫星宽带服务扫清了一项关键监管障碍。不过，这三家公司尚不能立即开始商业运营，因为它们仍在等待频谱分配，并且需要满足政府提出的安全和技术条件。",
-      "publishedRaw": "Sat, 02 Jan 2027 07:35:36 GMT",
-      "ts": 1798875336000,
+      "title": "欧盟拟修订版权法 让创作者从AI训练中获得报酬",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593830.htm",
+      "summary": "欧盟委员会计划在2027年第二季度提出版权法修订方案，以使现行法律更好地适应当下问题，尤其是人工智能企业如何使用受保护作品，以及创作者如何获得报酬。",
+      "publishedRaw": "Sat, 02 Jan 2027 09:21:07 GMT",
+      "ts": 1798881667000,
       "date": "2027-01-02",
       "source": "cnBeta",
       "lang": "zh"
@@ -735,16 +732,6 @@
       "date": "2027-01-02",
       "source": "CNET",
       "lang": "en"
-    },
-    {
-      "title": "SPACs are back, and robot makers are lining up to use them",
-      "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
-      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
-      "publishedRaw": "Fri, 01 Jan 2027 17:00:00 +0000",
-      "ts": 1798822800000,
-      "date": "2027-01-02",
-      "source": "TechCrunch",
-      "lang": "en"
     }
   ],
   "githubHot": [
@@ -753,7 +740,7 @@
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/...",
       "language": "Rust",
-      "stars": "10,062",
+      "stars": "10,191",
       "starsToday": "1564",
       "source": "GitHub Trending",
       "chineseMeaning": "Rust 项目，可理解为：围绕“UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TP...”的开源项目。"
@@ -763,7 +750,7 @@
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": "365,255",
+      "stars": "365,400",
       "starsToday": "1051",
       "source": "GitHub Trending",
       "chineseMeaning": "Shell 项目，主要方向：命令行与开发者工具。"
@@ -773,7 +760,7 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everythi...",
       "language": "TypeScript",
-      "stars": "228,648",
+      "stars": "228,736",
       "starsToday": "909",
       "source": "GitHub Trending",
       "chineseMeaning": "TypeScript 项目，主要方向：网页 / 前端体验、开发框架或工具库。"
@@ -783,7 +770,7 @@
       "url": "https://github.com/t8y2/motty",
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docke...",
       "language": "Go",
-      "stars": "7,110",
+      "stars": "7,167",
       "starsToday": "124",
       "source": "GitHub Trending",
       "chineseMeaning": "Go 项目，主要方向：AI / 大模型、网页 / 前端体验。"
@@ -793,7 +780,7 @@
       "url": "https://github.com/AlexsJones/llmfit",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
-      "stars": "42,586",
+      "stars": "42,614",
       "starsToday": "45",
       "source": "GitHub Trending",
       "chineseMeaning": "Rust 项目，可理解为：围绕“Hundreds of models & providers. One command to find w...”的开源项目。"
@@ -855,7 +842,7 @@
       "publishedRaw": "2027-01-02T00:47:01.000Z",
       "date": "2027-01-02",
       "points": 0,
-      "comments": 29,
+      "comments": 30,
       "demandType": "操作难题",
       "opportunity": "做一键化工具、教程产品或自动化脚本。",
       "score": 85
@@ -868,23 +855,23 @@
       "publishedRaw": "2027-01-02T04:15:41.000Z",
       "date": "2027-01-02",
       "points": 0,
-      "comments": 16,
+      "comments": 17,
       "demandType": "潜在需求",
       "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
-      "score": 82
+      "score": 83
     },
     {
-      "title": "Connection refused trying to set up zimi",
-      "summary": "### The problem Hi I have set up zimi cloud connect with the zimi app. I haven't set up any other devices yet. When trying to set up the HA...",
-      "link": "https://github.com/home-assistant/core/issues/201055",
-      "source": "GitHub Issue · home-assistant/core",
-      "publishedRaw": "2027-01-02T03:30:00Z",
+      "title": "程序员转行教培怎么样？",
+      "summary": "本人双非硕士学历 本科：电气工程及其自动化 硕士：控制工程 干了 3 年软件开发，现在已经彻底失业，行业也没了。。。 有没有程序员已经转行教培的老哥聊聊好不好转，有哪些坑？ 或者失业的程序员你们都转行去哪里了？？？",
+      "link": "https://www.v2ex.com/t/1269400",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2027-01-02T05:29:50.000Z",
       "date": "2027-01-02",
       "points": 0,
-      "comments": 10,
-      "demandType": "潜在需求",
-      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
-      "score": 79
+      "comments": 17,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 83
     },
     {
       "title": "Ask HN: How to grow as software engineer in 2027?",
@@ -914,10 +901,9 @@
     }
   ],
   "sourceWarnings": [],
-  "markdown": "# 科技日报 · 2027-01-02\n\n生成时间：2027-01-02 15:42:40（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [谷歌 Pixel 11 系列手机调价：最高涨 350 美元，仅两个版本维持原价](https://www.ithome.com/1/050/889.htm)\n\n- 来源：IT之家 · 2027-01-02\n- 摘要：IT之家 1 月 2 日消息，据 Droid Life 于当地时间 1 月 1 日报道，谷歌上调了 Pixel 11 系列手机售价，除两个版本外，其他在售版本的价格都有显著上涨。 IT之家附本次价格调整如下： 机型与版本 现价 折合人民币约 原价 变动 Pixel 11 12GB+256GB 899 美元 6,005 元 899 美元 价格不变 Pixel...\n- 相关报道：[Google上调Pixel 11系列售价 部分机型涨幅达350美元](https://www.cnbeta.com.tw/articles/tech/1593804.htm)、[Google raises Pixel 11 prices by up to $350](https://www.theverge.com/tech/1063999/google-pixel-11-price-hike)\n\n### 2. [App+1 | 光韵：让 Mac 的多屏亮度更好调节](https://sspai.com/post/121503)\n\n- 来源：少数派 · 2027-01-02\n- 摘要：怎么让两块不同的屏幕在日常调节时，观感始终同步？\n\n### 3. [中国拟立法管控失控人工智能模型](https://www.cnbeta.com.tw/articles/tech/1593826.htm)\n\n- 来源：cnBeta · 2027-01-02\n- 摘要：中国近日提出一项人工智能管理新规，拟赋予监管部门在人工智能系统失控或造成人员伤亡时销毁相关模型的权力。这一举措被外界视为可能推动中美之间达成人工智能安全协议。这份草案共81条，旨在防范极端风险，包括人工智能模型脱离人类控制、操纵人类、扩散生物与核武器以及发动自主网络攻击等。\n\n### 4. [马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发](https://www.ithome.com/1/050/862.htm)\n\n- 来源：IT之家 · 2027-01-02\n- 摘要：IT之家 1 月 2 日消息，能否拿别家的 AI 改进自家的 AI？硅谷最近围绕这一问题争论不休。最近，埃隆 · 马斯克也加入了讨论。 北京时间 1 日凌晨，马斯克透露，即便用户拿 Grok 5 去研究 与 SpaceX 存在竞争关系的 AI ，SpaceX 也不会对模型加以限制。“重要的是，Grok 5 在帮助大家开展 AI 和超级智能（SI）研发方面，...\n- 相关报道：[苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道](http://www.geekpark.net/news/376246)、[SpaceX称Grok 5用22万块英伟达GPU训练11天 已\"打满\"火箭制导测试](https://www.cnbeta.com.tw/articles/tech/1593728.htm)\n\n### 5. [印度批准星链、Jio与OneWeb卫星通信牌照 开启商用仍待频谱分配](https://www.cnbeta.com.tw/articles/tech/1593824.htm)\n\n- 来源：cnBeta · 2027-01-02\n- 摘要：印度政府已向星链、信实Jio以及由欧洲通信卫星公司支持的OneWeb颁发卫星通信牌照，为卫星宽带服务扫清了一项关键监管障碍。不过，这三家公司尚不能立即开始商业运营，因为它们仍在等待频谱分配，并且需要满足政府提出的安全和技术条件。\n\n### 6. [How to regain control of your feed if you’re sticking with social media](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)\n\n- 来源：TechCrunch · 2027-01-02\n- 摘要：Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and...\n\n### 7. [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)\n\n- 来源：The Verge · 2027-01-02\n- 摘要：Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plau...\n\n### 8. [Exotic quantum vortexes can be modeled with soap bubbles](https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/)\n\n- 来源：Ars Technica · 2027-01-02\n- 摘要：Math describing a soap solution flowing past an obstacle matches quantum behavior.\n\n### 9. [Today’s NYT Strands Hints, Spangram and Answers for Saturday, Jan. 2, #1035](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-2-puzzle-1035/)\n\n- 来源：CNET · 2027-01-02\n- 摘要：Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1035 on Saturday, Jan. 2.\n\n### 10. [SPACs are back, and robot makers are lining up to use them](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)\n\n- 来源：TechCrunch · 2027-01-02\n- 摘要：Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.\n\n## GitHub 热点（5 个）\n\n### 1. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)\n\n- 元信息：Rust · Stars 10,062 · Today +1564 · GitHub Trending\n- 中文释义：Rust 项目，可理解为：围绕“UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TP...”的开源项目。\n- 原文简介：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/...\n\n### 2. [mattpocock/skills](https://github.com/mattpocock/skills)\n\n- 元信息：Shell · Stars 365,255 · Today +1051 · GitHub Trending\n- 中文释义：Shell 项目，主要方向：命令行与开发者工具。\n- 原文简介：Skills for Real Engineers. Straight from my .agents directory.\n\n### 3. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)\n\n- 元信息：TypeScript · Stars 228,648 · Today +909 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：网页 / 前端体验、开发框架或工具库。\n- 原文简介：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everythi...\n\n### 4. [t8y2/motty](https://github.com/t8y2/motty)\n\n- 元信息：Go · Stars 7,110 · Today +124 · GitHub Trending\n- 中文释义：Go 项目，主要方向：AI / 大模型、网页 / 前端体验。\n- 原文简介：SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docke...\n\n### 5. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)\n\n- 元信息：Rust · Stars 42,586 · Today +45 · GitHub Trending\n- 中文释义：Rust 项目，可理解为：围绕“Hundreds of models & providers. One command to find w...”的开源项目。\n- 原文简介：Hundreds of models & providers. One command to find what runs on your hardware.\n\n## AI Builders 动态（5 条）\n\n### 1. [this essay is going to outlive me literally from @felicis https://t.co/ixKRO163iC https:/...](https://x.com/swyx/status/2139206040801743093)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：this essay is going to outlive me literally from @felicis https://t.co/ixKRO163iC https://t.co/wWxvaJKeNj\n\n### 2. [Grok 5 explains GPUs, brainrot version https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ](https://x.com/swyx/status/2139112765365293434)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：Grok 5 explains GPUs, brainrot version https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ\n\n### 3. [https://t.co/dgzns4Rz25 https://t.co/tzpXYKUwom](https://x.com/swyx/status/2139107492051529793)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：https://t.co/dgzns4Rz25 https://t.co/tzpXYKUwom\n\n### 4. [It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Fu...](https://x.com/thsottiaux/status/2139094543618515440)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.\n\n### 5. [I'm so excited that gaming is forever transformed by Grok 5 and whatever models are comin...](https://x.com/petergyang/status/2139216297150099637)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：I'm so excited that gaming is forever transformed by Grok 5 and whatever models are coming out next. I've always lamented that studios are now mostly...\n\n## 今日需求雷达（5 条）\n\n### 1. [京东 app 遇到无限验证码弹窗,如何解决](https://www.v2ex.com/t/1269361)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 问与答 · 2027-01-02\n- 原文摘要：解决不了就只能注销账户了 这个京东实在是恶心 设备是红米 turbo5 用应用分身里面的不会有验证码 问这个京东客服也问不出来 也不知道碰到了京东的什么点\n\n### 2. [想做跑付生意的人别相信 “国内大厂蒸馏”](https://www.v2ex.com/t/1269386)\n\n- 需求强度：82/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · Claude · 2027-01-02\n- 原文摘要：首先请对方定义什么是大厂，见过太多打着“国内大厂蒸馏”名义收号的骗子的人连国内模型厂的名字都报不全，只听过 deepseek 没听过 minimax 的比比皆是。 真大厂难道搞不定在海外找几十号人注冊账号？真大厂需要偷偷摸摸找民间不知名人士牽头？真大厂会不懂风控一天报废几百个号...\n\n### 3. [Connection refused trying to set up zimi](https://github.com/home-assistant/core/issues/201055)\n\n- 需求强度：79/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：GitHub Issue · home-assistant/core · 2027-01-02\n- 原文摘要：### The problem Hi I have set up zimi cloud connect with the zimi app. I haven't set up any other devices yet. When trying to set up the HA...\n\n### 4. [Ask HN: How to grow as software engineer in 2027?](https://news.ycombinator.com/item?id=51153581)\n\n- 需求强度：73/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2027-01-02\n\n### 5. [How to Set 2027 Goals?](https://news.ycombinator.com/item?id=51152241)\n\n- 需求强度：71/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2027-01-02\n\n## 过滤统计\n\n- 推广/优惠码条目：32 条\n- 摘要样板清洗：216 条\n",
+  "markdown": "# 科技日报 · 2027-01-02\n\n生成时间：2027-01-02 17:44:10（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [谷歌 Pixel 11 系列手机调价：最高涨 350 美元，仅两个版本维持原价](https://www.ithome.com/1/050/889.htm)\n\n- 来源：IT之家 · 2027-01-02\n- 摘要：IT之家 1 月 2 日消息，据 Droid Life 于当地时间 1 月 1 日报道，谷歌上调了 Pixel 11 系列手机售价，除两个版本外，其他在售版本的价格都有显著上涨。 IT之家附本次价格调整如下： 机型与版本 现价 折合人民币约 原价 变动 Pixel 11 12GB+256GB 899 美元 6,005 元 899 美元 价格不变 Pixel...\n- 相关报道：[Google上调Pixel 11系列售价 部分机型涨幅达350美元](https://www.cnbeta.com.tw/articles/tech/1593804.htm)、[Google raises Pixel 11 prices by up to $350](https://www.theverge.com/tech/1063999/google-pixel-11-price-hike)\n\n### 2. [App+1 | 光韵：让 Mac 的多屏亮度更好调节](https://sspai.com/post/121503)\n\n- 来源：少数派 · 2027-01-02\n- 摘要：怎么让两块不同的屏幕在日常调节时，观感始终同步？\n\n### 3. [苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道](http://www.geekpark.net/news/376246)\n\n- 来源：极客公园 · 2027-01-02\n- 摘要：马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰 1 月 1 日，伊隆 &middot; 马斯克（Elon Musk）在 X 平台发布推文，Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条「通往第一的清晰路径」。 昨日，SpaceXSI 今天发布 Grok 5 测试版，定位为面向编程、工程和知识工作...\n\n### 4. [内存库存升至15周 笔记本需求走弱促使PC厂商削减2027年DRAM订单](https://www.cnbeta.com.tw/articles/tech/1593832.htm)\n\n- 来源：cnBeta · 2027-01-02\n- 摘要：经历了艰难的2026年后，PC厂商原本期待新一年有所缓解，但内存库存高企正迫使他们调整采购策略。PC厂商持有的DRAM库存已从2026年第四季度初的7至10周供应量，升至12月的12至15周，远超正常运营水平，这意味着未来的内存订单将明显减少。\n\n### 5. [Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude](https://www.ithome.com/1/050/973.htm)\n\n- 来源：IT之家 · 2027-01-02\n- 摘要：IT之家 1 月 2 日消息，Anthropic 今日更新了 Claude 帮助中心的《Age assurance on Claude》文档：为应对美国加利福尼亚州、科罗拉多州和纽约州的新监管要求，自 2027 年 1 月 1 日起，这三个州的部分用户在注册新账号后、发出第一条消息前， 可能需要先通过年龄核验 。 需要说明的是，18 岁以上才能使用 Cla...\n- 相关报道：[Anthropic新规：今日起未满18岁禁用Claude](https://www.cnbeta.com.tw/articles/tech/1593766.htm)\n\n### 6. [欧盟拟修订版权法 让创作者从AI训练中获得报酬](https://www.cnbeta.com.tw/articles/tech/1593830.htm)\n\n- 来源：cnBeta · 2027-01-02\n- 摘要：欧盟委员会计划在2027年第二季度提出版权法修订方案，以使现行法律更好地适应当下问题，尤其是人工智能企业如何使用受保护作品，以及创作者如何获得报酬。\n\n### 7. [How to regain control of your feed if you’re sticking with social media](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)\n\n- 来源：TechCrunch · 2027-01-02\n- 摘要：Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and...\n\n### 8. [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)\n\n- 来源：The Verge · 2027-01-02\n- 摘要：Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plau...\n\n### 9. [Exotic quantum vortexes can be modeled with soap bubbles](https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/)\n\n- 来源：Ars Technica · 2027-01-02\n- 摘要：Math describing a soap solution flowing past an obstacle matches quantum behavior.\n\n### 10. [Today’s NYT Strands Hints, Spangram and Answers for Saturday, Jan. 2, #1035](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-2-puzzle-1035/)\n\n- 来源：CNET · 2027-01-02\n- 摘要：Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1035 on Saturday, Jan. 2.\n\n## GitHub 热点（5 个）\n\n### 1. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)\n\n- 元信息：Rust · Stars 10,191 · Today +1564 · GitHub Trending\n- 中文释义：Rust 项目，可理解为：围绕“UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TP...”的开源项目。\n- 原文简介：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/...\n\n### 2. [mattpocock/skills](https://github.com/mattpocock/skills)\n\n- 元信息：Shell · Stars 365,400 · Today +1051 · GitHub Trending\n- 中文释义：Shell 项目，主要方向：命令行与开发者工具。\n- 原文简介：Skills for Real Engineers. Straight from my .agents directory.\n\n### 3. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)\n\n- 元信息：TypeScript · Stars 228,736 · Today +909 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：网页 / 前端体验、开发框架或工具库。\n- 原文简介：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everythi...\n\n### 4. [t8y2/motty](https://github.com/t8y2/motty)\n\n- 元信息：Go · Stars 7,167 · Today +124 · GitHub Trending\n- 中文释义：Go 项目，主要方向：AI / 大模型、网页 / 前端体验。\n- 原文简介：SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docke...\n\n### 5. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)\n\n- 元信息：Rust · Stars 42,614 · Today +45 · GitHub Trending\n- 中文释义：Rust 项目，可理解为：围绕“Hundreds of models & providers. One command to find w...”的开源项目。\n- 原文简介：Hundreds of models & providers. One command to find what runs on your hardware.\n\n## AI Builders 动态（5 条）\n\n### 1. [this essay is going to outlive me literally from @felicis https://t.co/ixKRO163iC https:/...](https://x.com/swyx/status/2139206040801743093)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：this essay is going to outlive me literally from @felicis https://t.co/ixKRO163iC https://t.co/wWxvaJKeNj\n\n### 2. [Grok 5 explains GPUs, brainrot version https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ](https://x.com/swyx/status/2139112765365293434)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：Grok 5 explains GPUs, brainrot version https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ\n\n### 3. [https://t.co/dgzns4Rz25 https://t.co/tzpXYKUwom](https://x.com/swyx/status/2139107492051529793)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：https://t.co/dgzns4Rz25 https://t.co/tzpXYKUwom\n\n### 4. [It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Fu...](https://x.com/thsottiaux/status/2139094543618515440)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.\n\n### 5. [I'm so excited that gaming is forever transformed by Grok 5 and whatever models are comin...](https://x.com/petergyang/status/2139216297150099637)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：I'm so excited that gaming is forever transformed by Grok 5 and whatever models are coming out next. I've always lamented that studios are now mostly...\n\n## 今日需求雷达（5 条）\n\n### 1. [京东 app 遇到无限验证码弹窗,如何解决](https://www.v2ex.com/t/1269361)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 问与答 · 2027-01-02\n- 原文摘要：解决不了就只能注销账户了 这个京东实在是恶心 设备是红米 turbo5 用应用分身里面的不会有验证码 问这个京东客服也问不出来 也不知道碰到了京东的什么点\n\n### 2. [想做跑付生意的人别相信 “国内大厂蒸馏”](https://www.v2ex.com/t/1269386)\n\n- 需求强度：83/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · Claude · 2027-01-02\n- 原文摘要：首先请对方定义什么是大厂，见过太多打着“国内大厂蒸馏”名义收号的骗子的人连国内模型厂的名字都报不全，只听过 deepseek 没听过 minimax 的比比皆是。 真大厂难道搞不定在海外找几十号人注冊账号？真大厂需要偷偷摸摸找民间不知名人士牽头？真大厂会不懂风控一天报废几百个号...\n\n### 3. [程序员转行教培怎么样？](https://www.v2ex.com/t/1269400)\n\n- 需求强度：83/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 问与答 · 2027-01-02\n- 原文摘要：本人双非硕士学历 本科：电气工程及其自动化 硕士：控制工程 干了 3 年软件开发，现在已经彻底失业，行业也没了。。。 有没有程序员已经转行教培的老哥聊聊好不好转，有哪些坑？ 或者失业的程序员你们都转行去哪里了？？？\n\n### 4. [Ask HN: How to grow as software engineer in 2027?](https://news.ycombinator.com/item?id=51153581)\n\n- 需求强度：73/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2027-01-02\n\n### 5. [How to Set 2027 Goals?](https://news.ycombinator.com/item?id=51152241)\n\n- 需求强度：71/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：Hacker News Ask HN · 2027-01-02\n\n## 过滤统计\n\n- 推广/优惠码条目：32 条\n- 摘要样板清洗：217 条\n",
   "notification": {
-    "attempted": false,
-    "delivered": false,
-    "reason": "SEND_FEISHU=false，未要求发送"
+    "attempted": true,
+    "delivered": true
   }
 }
