@@ -1,0 +1,863 @@
+{
+  "date": "2027-01-03",
+  "generatedAt": "2027-01-03 00:42:04",
+  "timezone": "Asia/Shanghai",
+  "timezoneLabel": "北京时间 UTC+8",
+  "generatedBy": "github-actions-schedule",
+  "newsCount": 10,
+  "githubCount": 5,
+  "builderSignalCount": 5,
+  "demandSignalCount": 5,
+  "sourceCounts": {
+    "cnBeta": 1,
+    "IT之家": 2,
+    "少数派": 2,
+    "Solidot": 2,
+    "量子位": 2,
+    "爱范儿": 1
+  },
+  "sourcesUsed": 6,
+  "availableSources": 17,
+  "relaxedPerSourceCap": false,
+  "filterStats": {
+    "promo": {
+      "count": 32,
+      "bySource": {
+        "Wired": 32
+      },
+      "items": [
+        {
+          "source": "Wired",
+          "title": "Nike Promo Codes and Discounts: 30% for January 2027",
+          "link": "https://www.wired.com/story/nike-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Udemy Coupon Codes: 20% Off January 2027",
+          "link": "https://www.wired.com/story/udemy-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Lenovo Coupon Codes: 15% Off in January 2027",
+          "link": "https://www.wired.com/story/lenovo-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
+          "link": "https://www.wired.com/story/nomad-discount-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Hoka Coupon Codes: 30% Off in January 2027",
+          "link": "https://www.wired.com/story/hoka-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "20% Off Brooks Promo Code | January 2027",
+          "link": "https://www.wired.com/story/brooks-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "LG Promo Code: 20% Off for January 2027",
+          "link": "https://www.wired.com/story/lg-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "NordVPN Coupons: 75% Off + 3 Months Free in January 2027",
+          "link": "https://www.wired.com/story/nordvpn-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Wayfair Coupons: Up to 80% Off January 2027",
+          "link": "https://www.wired.com/story/wayfair-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Newegg Promo Codes and Coupons for January 2027",
+          "link": "https://www.wired.com/story/newegg-promo-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
+          "link": "https://www.wired.com/story/legalzoom-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
+          "link": "https://www.wired.com/story/hr-block-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Verizon Promo Codes: $200 Verizon Gift Cards | January 2027",
+          "link": "https://www.wired.com/story/verizon-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "HP Coupon Codes and Deals January 2027",
+          "link": "https://www.wired.com/story/hp-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "AT&T Promo Codes: $50 Off This January 2027",
+          "link": "https://www.wired.com/story/att-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "50% Off DoorDash Promo Code | January 2027",
+          "link": "https://www.wired.com/story/doordash-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Peacock Promo Codes: 40% Off January 2027",
+          "link": "https://www.wired.com/story/peacock-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "TurboTax Full Service Coupons This January 2027",
+          "link": "https://www.wired.com/story/turbotax-coupon/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Disney Plus Discount Codes: 52% Off January 2027",
+          "link": "https://www.wired.com/story/disney-plus-discounts/",
+          "reason": "title matched \\bdiscount\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+          "link": "https://www.wired.com/story/google-workspace-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Paramount+ Coupon Codes and Deals for January 2027",
+          "link": "https://www.wired.com/story/paramount-plus-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+          "link": "https://www.wired.com/story/home-depot-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "B&H Photo Promo Codes and Deals This January 2027",
+          "link": "https://www.wired.com/story/bh-photo-coupon/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Dell Coupon Codes: 20% Off for January 2027",
+          "link": "https://www.wired.com/story/dell-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Chewy Promo Codes: 50% Off January 2027",
+          "link": "https://www.wired.com/story/chewy-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "30% Off Canon Promo Codes | January 2026",
+          "link": "https://www.wired.com/story/canon-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Columbia Promo Codes: 15% Off | January 2027",
+          "link": "https://www.wired.com/story/columbia-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "eBay Coupons: 20% Off in January 2027",
+          "link": "https://www.wired.com/story/ebay-coupon-code/",
+          "reason": "title matched \\bcoupons?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Squarespace Promo Codes: 20% Off in January 2027",
+          "link": "https://www.wired.com/story/squarespace-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Whoop Promo Codes: 20% Off This January 2027",
+          "link": "https://www.wired.com/story/whoop-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "20% Off Samsung Promo Code | January 2027",
+          "link": "https://www.wired.com/story/samsung-promo-codes/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        },
+        {
+          "source": "Wired",
+          "title": "Dyson Promo Codes: 25% Off in January 2027",
+          "link": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
+          "reason": "title matched \\bpromo\\s*codes?\\b"
+        }
+      ]
+    },
+    "boilerplate": {
+      "count": 215,
+      "bySource": {
+        "IT之家": 4,
+        "少数派": 10,
+        "MIT Technology Review": 1,
+        "GitHub Blog": 10,
+        "InfoQ 中文": 20,
+        "爱范儿": 20,
+        "cnBeta": 150
+      },
+      "items": [
+        {
+          "source": "IT之家",
+          "title": "小米米家电饭煲 3C 预售：0 氟涂层钛陶瓷胆、1.6/3/4L 可选，199 元起",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "飞利浦 15.6 英寸便携显示器 16B1P3300A 开售：1080P 60Hz，549 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "达摩鲨推出旗舰超大手鼠标 M9 PRO：升级 PAW3955 传感器，459 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "IT之家",
+          "title": "艾利和推出 AK HC5 便携 USB-C 解码小尾巴：搭 AK4499EX DAC，3399 元",
+          "removed": [
+            "(?:^|(?<=[。！？；;：:，,\\s]))(?:京东|天猫|淘宝|拼多多|苏宁|唯品会|亚马逊|抖音商城|小米商城|华为商城|Apple\\s*Store)\\s*[^。！？]{0,40}?\\d+(?:\\.\\d+)?\\s*元\\s*直达链接[。.，,；;、]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "告别 2026，用这些数据回顾这一年",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "城市漫游指南：在神户、在山与海之间散步",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+          "removed": [
+            "Matrix\\s*首页推荐[\\s\\S]*?文章代表作者个人观点[。.]?",
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "少数派",
+          "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+          "removed": [
+            "(?:点击|戳)?(?:查看|阅读)全文[>》]?"
+          ]
+        },
+        {
+          "source": "MIT Technology Review",
+          "title": "How will we know when we’ve found life beyond Earth?",
+          "removed": [
+            "(?:Continue reading|Read more)\\b[\\s\\S]*$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Highlights from Git 2.98",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "removed": [
+            "The post .+ appeared first on .+$"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "AI 系统测试：新场景下的同源技术",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "一个视频，了解软件工厂、前沿软件工程，和 Kiro 最新发布",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Anthropic岁末大乱斗：Amodei年终宣言如“废话”，开发者困境明年继续",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Anthropic 利用基于结果的策略进行代码审核，将回滚数量减少了三分之二",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "InfoQ 中文",
+          "title": "Java 近期新闻：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia",
+          "removed": [
+            "点击查看原文[>》]?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        },
+        {
+          "source": "爱范儿",
+          "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+          "removed": [
+            "[#＃]?\\s*欢迎关注爱范儿官方微信公众号[^。]*。?"
+          ]
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "新发现的“巨型环”成为第三个挑战宇宙学理论的巨大结构",
+      "link": "https://www.cnbeta.com.tw/articles/science/1593844.htm",
+      "summary": "太空中有无数恒星、星系和环状结构，但新发现的一个环状结构可能最终会动摇大爆炸理论。大爆炸理论是物理学中最成功的理论之一，也是当今许多宇宙学模型的基础。",
+      "publishedRaw": "Sat, 02 Jan 2027 16:15:33 GMT",
+      "ts": 1798906533000,
+      "date": "2027-01-03",
+      "source": "cnBeta",
+      "lang": "zh"
+    },
+    {
+      "title": "科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学",
+      "link": "https://www.ithome.com/1/051/009.htm",
+      "summary": "IT之家 1 月 2 日消息，据《纽约时报》当地时间 2026 年 12 月 31 日报道，OpenAI 在 2026 年秋季改变了其 AI 智能体的科研方式。在 9 月宣布“解决”纳维-斯托克斯千禧年难题之后，研究人员不再给 AI 智能体指定具体的数学或计算机科学难题，而是让其在不同领域自主“漫游”、自由探索、自行寻找取得突破的机会。 长期以来，学术界一...",
+      "publishedRaw": "Sat, 02 Jan 2027 15:54:00 GMT",
+      "ts": 1798905240000,
+      "date": "2027-01-02",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "只是想改个耳机设置都做不到：雷蛇用户吐槽 Win11 雷云吃掉约 17GB 内存、一度卡死、体验极差",
+      "link": "https://www.ithome.com/1/051/008.htm",
+      "summary": "IT之家 1 月 2 日消息，据 Wccftech，雷蛇用户 BHendo2K 今日在 Reddit 发帖吐槽，称其本来只是想修改一项耳机设置，结果雷云 4 直接卡死，相关后台进程占用了约 15～20GB 内存，到最后也没能成功修改设置。 如图所示，这台 Win11 电脑的系统内存总占用率当时达 91%，仅 RazerAppEngine 就有 20 个进程...",
+      "publishedRaw": "Sat, 02 Jan 2027 15:38:25 GMT",
+      "ts": 1798904305000,
+      "date": "2027-01-02",
+      "source": "IT之家",
+      "lang": "zh"
+    },
+    {
+      "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+      "link": "https://sspai.com/post/121503",
+      "summary": "怎么让两块不同的屏幕在日常调节时，观感始终同步？",
+      "publishedRaw": "Sat, 02 Jan 2027 11:02:27 +0800",
+      "ts": 1798858947000,
+      "date": "2027-01-02",
+      "source": "少数派",
+      "lang": "zh"
+    },
+    {
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "link": "https://sspai.com/post/122079",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护",
+      "publishedRaw": "Fri, 01 Jan 2027 17:00:00 +0800",
+      "ts": 1798794000000,
+      "date": "2027-01-01",
+      "source": "少数派",
+      "lang": "zh"
+    },
+    {
+      "title": "AI 泡沫会在 2027 年破裂吗？",
+      "link": "https://www.solidot.org/story?sid=86323",
+      "summary": "美国 SEC 前主席 Gary Gensler 与诺贝尔经济学奖得主 Paul Krugman 讨论了 AI 泡沫以及其何时破裂。Gensler 认为到 2027 年底 AI 资本支出热潮将达到顶峰，随后开始回落。他说 AI 是我们这个时代最具变革性的技术，但人类历史上经历过多次类似的变革技术，从 1830 年代的运河到铁路、电气化、计算机时代、互联网等等...",
+      "publishedRaw": "Sat, 02 Jan 2027 22:38:23 +0800",
+      "ts": 1798900703000,
+      "date": "2027-01-02",
+      "source": "Solidot",
+      "lang": "zh"
+    },
+    {
+      "title": "科学家识别两类与抑郁症关联的脑细胞",
+      "link": "https://www.solidot.org/story?sid=86322",
+      "summary": "全世界有逾 2.64 亿人受抑郁症影响。根据发表在《Nature Genetics》期刊上的一项研究，科学家首次识别出两种在抑郁症患者大脑有显著变化的特定脑细胞类型。科学家对 59 名抑郁症患者和 41 名非抑郁症患者死后的脑组织进行了研究，他们利用基因组学技术分析了数千个独立脑细胞中的 DNA 和 RNA，确定哪些细胞的基因活性发生了改变，哪些 DNA...",
+      "publishedRaw": "Sat, 02 Jan 2027 21:54:33 +0800",
+      "ts": 1798898073000,
+      "date": "2027-01-02",
+      "source": "Solidot",
+      "lang": "zh"
+    },
+    {
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "link": "https://www.qbitai.com/2027/01/520632.html",
+      "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "publishedRaw": "Fri, 01 Jan 2027 14:33:22 +0000",
+      "ts": 1798814002000,
+      "date": "2027-01-01",
+      "source": "量子位",
+      "lang": "zh"
+    },
+    {
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "link": "https://www.qbitai.com/2027/01/520518.html",
+      "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "publishedRaw": "Fri, 01 Jan 2027 07:35:00 +0000",
+      "ts": 1798788900000,
+      "date": "2027-01-01",
+      "source": "量子位",
+      "lang": "zh"
+    },
+    {
+      "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+      "link": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算",
+      "publishedRaw": "Fri, 01 Jan 2027 00:35:20 +0000",
+      "ts": 1798763720000,
+      "date": "2027-01-01",
+      "source": "爱范儿",
+      "lang": "zh"
+    }
+  ],
+  "githubHot": [
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/...",
+      "language": "Rust",
+      "stars": "10,870",
+      "starsToday": "1978",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Rust 项目，可理解为：围绕“UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TP...”的开源项目。"
+    },
+    {
+      "name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": "44,285",
+      "starsToday": "832",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，可理解为：围绕“🕵️‍♂️ Collect a dossier on a person by username from...”的开源项目。"
+    },
+    {
+      "name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap...",
+      "language": "Python",
+      "stars": "6,363",
+      "starsToday": "783",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Python 项目，主要方向：AI / 大模型、开发框架或工具库、安全与隐私。"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everythi...",
+      "language": "TypeScript",
+      "stars": "229,097",
+      "starsToday": "1120",
+      "source": "GitHub Trending",
+      "chineseMeaning": "TypeScript 项目，主要方向：网页 / 前端体验、开发框架或工具库。"
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": "9,367",
+      "starsToday": "403",
+      "source": "GitHub Trending",
+      "chineseMeaning": "Go 项目，主要方向：AI / 大模型、自动化工作流。"
+    }
+  ],
+  "builderSignals": [
+    {
+      "title": "this essay is going to outlive me literally from @felicis https://t.co/ixKRO163iC https:/...",
+      "summary": "this essay is going to outlive me literally from @felicis https://t.co/ixKRO163iC https://t.co/wWxvaJKeNj",
+      "author": "",
+      "link": "https://x.com/swyx/status/2139206040801743093",
+      "publishedRaw": "2027-01-02T03:43:59.000Z",
+      "date": "2027-01-02",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "Grok 5 explains GPUs, brainrot version https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ",
+      "summary": "Grok 5 explains GPUs, brainrot version https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ",
+      "author": "",
+      "link": "https://x.com/swyx/status/2139112765365293434",
+      "publishedRaw": "2027-01-01T21:33:20.000Z",
+      "date": "2027-01-02",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "https://t.co/dgzns4Rz25 https://t.co/tzpXYKUwom",
+      "summary": "https://t.co/dgzns4Rz25 https://t.co/tzpXYKUwom",
+      "author": "",
+      "link": "https://x.com/swyx/status/2139107492051529793",
+      "publishedRaw": "2027-01-01T21:12:23.000Z",
+      "date": "2027-01-02",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Fu...",
+      "summary": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+      "author": "",
+      "link": "https://x.com/thsottiaux/status/2139094543618515440",
+      "publishedRaw": "2027-01-01T20:20:56.000Z",
+      "date": "2027-01-02",
+      "source": "follow-builders X"
+    },
+    {
+      "title": "I'm so excited that gaming is forever transformed by Grok 5 and whatever models are comin...",
+      "summary": "I'm so excited that gaming is forever transformed by Grok 5 and whatever models are coming out next. I've always lamented that studios are now mostly...",
+      "author": "",
+      "link": "https://x.com/petergyang/status/2139216297150099637",
+      "publishedRaw": "2027-01-02T04:24:44.000Z",
+      "date": "2027-01-02",
+      "source": "follow-builders X"
+    }
+  ],
+  "demandSignals": [
+    {
+      "title": "Ask HN: Can you recommend a model that won't refuse what I ask it?",
+      "summary": "",
+      "link": "https://news.ycombinator.com/item?id=51161807",
+      "source": "Hacker News Ask HN",
+      "publishedRaw": "2027-01-02T16:35:20Z",
+      "date": "2027-01-03",
+      "points": 1,
+      "comments": 1,
+      "demandType": "工具选型",
+      "opportunity": "做细分场景榜单、决策助手或模板库。",
+      "score": 69
+    },
+    {
+      "title": "京东 app 遇到无限验证码弹窗,如何解决",
+      "summary": "解决不了就只能注销账户了 这个京东实在是恶心 设备是红米 turbo5 用应用分身里面的不会有验证码 问这个京东客服也问不出来 也不知道碰到了京东的什么点",
+      "link": "https://www.v2ex.com/t/1269361",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2027-01-02T00:47:01.000Z",
+      "date": "2027-01-02",
+      "points": 0,
+      "comments": 37,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "想做跑付生意的人别相信 “国内大厂蒸馏”",
+      "summary": "首先请对方定义什么是大厂，见过太多打着“国内大厂蒸馏”名义收号的骗子的人连国内模型厂的名字都报不全，只听过 deepseek 没听过 minimax 的比比皆是。 真大厂难道搞不定在海外找几十号人注冊账号？真大厂需要偷偷摸摸找民间不知名人士牽头？真大厂会不懂风控一天报废几百个号...",
+      "link": "https://www.v2ex.com/t/1269386",
+      "source": "V2EX · Claude",
+      "publishedRaw": "2027-01-02T04:15:41.000Z",
+      "date": "2027-01-02",
+      "points": 0,
+      "comments": 33,
+      "demandType": "潜在需求",
+      "opportunity": "继续观察同类问题频次，寻找可产品化入口。",
+      "score": 85
+    },
+    {
+      "title": "不工作以后太无聊了怎么办",
+      "summary": "做了个人需求的几个小项目后也没有动力继续往下做了，因为要带娃所以空闲时间基本和上班族是错开的，导致也没办法和朋友们一起玩耍。平时送完娃就开始刷抖音、看 B 站。然后接娃带娃日复一日。",
+      "link": "https://www.v2ex.com/t/1269422",
+      "source": "V2EX · 程序员",
+      "publishedRaw": "2027-01-02T07:59:46.000Z",
+      "date": "2027-01-02",
+      "points": 0,
+      "comments": 31,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    },
+    {
+      "title": "程序员转行教培怎么样？",
+      "summary": "本人双非硕士学历 本科：电气工程及其自动化 硕士：控制工程 干了 3 年软件开发，现在已经彻底失业，行业也没了。。。 有没有程序员已经转行教培的老哥聊聊好不好转，有哪些坑？ 或者失业的程序员你们都转行去哪里了？？？",
+      "link": "https://www.v2ex.com/t/1269400",
+      "source": "V2EX · 问与答",
+      "publishedRaw": "2027-01-02T05:29:50.000Z",
+      "date": "2027-01-02",
+      "points": 0,
+      "comments": 25,
+      "demandType": "操作难题",
+      "opportunity": "做一键化工具、教程产品或自动化脚本。",
+      "score": 85
+    }
+  ],
+  "sourceWarnings": [],
+  "markdown": "# 科技日报 · 2027-01-03\n\n生成时间：2027-01-03 00:42:04（北京时间 UTC+8）\n\n## 科技新闻（10 条）\n\n### 1. [新发现的“巨型环”成为第三个挑战宇宙学理论的巨大结构](https://www.cnbeta.com.tw/articles/science/1593844.htm)\n\n- 来源：cnBeta · 2027-01-03\n- 摘要：太空中有无数恒星、星系和环状结构，但新发现的一个环状结构可能最终会动摇大爆炸理论。大爆炸理论是物理学中最成功的理论之一，也是当今许多宇宙学模型的基础。\n\n### 2. [科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学](https://www.ithome.com/1/051/009.htm)\n\n- 来源：IT之家 · 2027-01-02\n- 摘要：IT之家 1 月 2 日消息，据《纽约时报》当地时间 2026 年 12 月 31 日报道，OpenAI 在 2026 年秋季改变了其 AI 智能体的科研方式。在 9 月宣布“解决”纳维-斯托克斯千禧年难题之后，研究人员不再给 AI 智能体指定具体的数学或计算机科学难题，而是让其在不同领域自主“漫游”、自由探索、自行寻找取得突破的机会。 长期以来，学术界一...\n\n### 3. [只是想改个耳机设置都做不到：雷蛇用户吐槽 Win11 雷云吃掉约 17GB 内存、一度卡死、体验极差](https://www.ithome.com/1/051/008.htm)\n\n- 来源：IT之家 · 2027-01-02\n- 摘要：IT之家 1 月 2 日消息，据 Wccftech，雷蛇用户 BHendo2K 今日在 Reddit 发帖吐槽，称其本来只是想修改一项耳机设置，结果雷云 4 直接卡死，相关后台进程占用了约 15～20GB 内存，到最后也没能成功修改设置。 如图所示，这台 Win11 电脑的系统内存总占用率当时达 91%，仅 RazerAppEngine 就有 20 个进程...\n\n### 4. [App+1 | 光韵：让 Mac 的多屏亮度更好调节](https://sspai.com/post/121503)\n\n- 来源：少数派 · 2027-01-02\n- 摘要：怎么让两块不同的屏幕在日常调节时，观感始终同步？\n\n### 5. [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/122079)\n\n- 来源：少数派 · 2027-01-01\n- 摘要：☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护\n\n### 6. [AI 泡沫会在 2027 年破裂吗？](https://www.solidot.org/story?sid=86323)\n\n- 来源：Solidot · 2027-01-02\n- 摘要：美国 SEC 前主席 Gary Gensler 与诺贝尔经济学奖得主 Paul Krugman 讨论了 AI 泡沫以及其何时破裂。Gensler 认为到 2027 年底 AI 资本支出热潮将达到顶峰，随后开始回落。他说 AI 是我们这个时代最具变革性的技术，但人类历史上经历过多次类似的变革技术，从 1830 年代的运河到铁路、电气化、计算机时代、互联网等等...\n\n### 7. [科学家识别两类与抑郁症关联的脑细胞](https://www.solidot.org/story?sid=86322)\n\n- 来源：Solidot · 2027-01-02\n- 摘要：全世界有逾 2.64 亿人受抑郁症影响。根据发表在《Nature Genetics》期刊上的一项研究，科学家首次识别出两种在抑郁症患者大脑有显著变化的特定脑细胞类型。科学家对 59 名抑郁症患者和 41 名非抑郁症患者死后的脑组织进行了研究，他们利用基因组学技术分析了数千个独立脑细胞中的 DNA 和 RNA，确定哪些细胞的基因活性发生了改变，哪些 DNA....\n\n### 8. [爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力](https://www.qbitai.com/2027/01/520632.html)\n\n- 来源：量子位 · 2027-01-01\n- 摘要：全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型\n\n### 9. [OpenAI也在偷偷回传用户隐私数据……](https://www.qbitai.com/2027/01/520518.html)\n\n- 来源：量子位 · 2027-01-01\n- 摘要：敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。\n\n### 10. [早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝](https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign)\n\n- 来源：爱范儿 · 2027-01-01\n- 摘要：飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算\n\n## GitHub 热点（5 个）\n\n### 1. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)\n\n- 元信息：Rust · Stars 10,870 · Today +1978 · GitHub Trending\n- 中文释义：Rust 项目，可理解为：围绕“UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TP...”的开源项目。\n- 原文简介：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/...\n\n### 2. [soxoj/maigret](https://github.com/soxoj/maigret)\n\n- 元信息：Python · Stars 44,285 · Today +832 · GitHub Trending\n- 中文释义：Python 项目，可理解为：围绕“🕵️‍♂️ Collect a dossier on a person by username from...”的开源项目。\n- 原文简介：🕵️‍♂️ Collect a dossier on a person by username from 30K websites\n\n### 3. [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)\n\n- 元信息：Python · Stars 6,363 · Today +783 · GitHub Trending\n- 中文释义：Python 项目，主要方向：AI / 大模型、开发框架或工具库、安全与隐私。\n- 原文简介：Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap...\n\n### 4. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)\n\n- 元信息：TypeScript · Stars 229,097 · Today +1120 · GitHub Trending\n- 中文释义：TypeScript 项目，主要方向：网页 / 前端体验、开发框架或工具库。\n- 原文简介：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everythi...\n\n### 5. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)\n\n- 元信息：Go · Stars 9,367 · Today +403 · GitHub Trending\n- 中文释义：Go 项目，主要方向：AI / 大模型、自动化工作流。\n- 原文简介：🪓 An orchestration engine for background tasks, AI agents, and durable workflows\n\n## AI Builders 动态（5 条）\n\n### 1. [this essay is going to outlive me literally from @felicis https://t.co/ixKRO163iC https:/...](https://x.com/swyx/status/2139206040801743093)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：this essay is going to outlive me literally from @felicis https://t.co/ixKRO163iC https://t.co/wWxvaJKeNj\n\n### 2. [Grok 5 explains GPUs, brainrot version https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ](https://x.com/swyx/status/2139112765365293434)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：Grok 5 explains GPUs, brainrot version https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ\n\n### 3. [https://t.co/dgzns4Rz25 https://t.co/tzpXYKUwom](https://x.com/swyx/status/2139107492051529793)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：https://t.co/dgzns4Rz25 https://t.co/tzpXYKUwom\n\n### 4. [It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Fu...](https://x.com/thsottiaux/status/2139094543618515440)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.\n\n### 5. [I'm so excited that gaming is forever transformed by Grok 5 and whatever models are comin...](https://x.com/petergyang/status/2139216297150099637)\n\n- 来源：follow-builders X · 2027-01-02\n- 摘要：I'm so excited that gaming is forever transformed by Grok 5 and whatever models are coming out next. I've always lamented that studios are now mostly...\n\n## 今日需求雷达（5 条）\n\n### 1. [Ask HN: Can you recommend a model that won't refuse what I ask it?](https://news.ycombinator.com/item?id=51161807)\n\n- 需求强度：69/100\n- 痛点类型：工具选型\n- 产品机会：做细分场景榜单、决策助手或模板库。\n- 来源：Hacker News Ask HN · 2027-01-03\n\n### 2. [京东 app 遇到无限验证码弹窗,如何解决](https://www.v2ex.com/t/1269361)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 问与答 · 2027-01-02\n- 原文摘要：解决不了就只能注销账户了 这个京东实在是恶心 设备是红米 turbo5 用应用分身里面的不会有验证码 问这个京东客服也问不出来 也不知道碰到了京东的什么点\n\n### 3. [想做跑付生意的人别相信 “国内大厂蒸馏”](https://www.v2ex.com/t/1269386)\n\n- 需求强度：85/100\n- 痛点类型：潜在需求\n- 产品机会：继续观察同类问题频次，寻找可产品化入口。\n- 来源：V2EX · Claude · 2027-01-02\n- 原文摘要：首先请对方定义什么是大厂，见过太多打着“国内大厂蒸馏”名义收号的骗子的人连国内模型厂的名字都报不全，只听过 deepseek 没听过 minimax 的比比皆是。 真大厂难道搞不定在海外找几十号人注冊账号？真大厂需要偷偷摸摸找民间不知名人士牽头？真大厂会不懂风控一天报废几百个号...\n\n### 4. [不工作以后太无聊了怎么办](https://www.v2ex.com/t/1269422)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 程序员 · 2027-01-02\n- 原文摘要：做了个人需求的几个小项目后也没有动力继续往下做了，因为要带娃所以空闲时间基本和上班族是错开的，导致也没办法和朋友们一起玩耍。平时送完娃就开始刷抖音、看 B 站。然后接娃带娃日复一日。\n\n### 5. [程序员转行教培怎么样？](https://www.v2ex.com/t/1269400)\n\n- 需求强度：85/100\n- 痛点类型：操作难题\n- 产品机会：做一键化工具、教程产品或自动化脚本。\n- 来源：V2EX · 问与答 · 2027-01-02\n- 原文摘要：本人双非硕士学历 本科：电气工程及其自动化 硕士：控制工程 干了 3 年软件开发，现在已经彻底失业，行业也没了。。。 有没有程序员已经转行教培的老哥聊聊好不好转，有哪些坑？ 或者失业的程序员你们都转行去哪里了？？？\n\n## 过滤统计\n\n- 推广/优惠码条目：32 条\n- 摘要样板清洗：215 条\n",
+  "notification": {
+    "attempted": true,
+    "delivered": true
+  }
+}
